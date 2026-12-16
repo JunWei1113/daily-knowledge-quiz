@@ -613,6 +613,20 @@
       "correctIndex": 1,
       "explanation": "反覆練習能讓騎車的動作協調成為程序記憶。日常說的「肌肉記憶」在這裡指學會的動作技能，不是肌肉本身記住了步驟。",
       "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10881966/"
+    },
+    {
+      "id": "q048",
+      "category": "科學、自然與地理",
+      "date": "2026-12-16",
+      "question": "宇宙裡有大量恆星，為什麼夜空不會每個方向都亮得像白天？",
+      "options": [
+        "地球的大氣會在夜間擋住幾乎所有星光",
+        "宇宙的年齡有限，許多遙遠天體的光還沒到達我們",
+        "太陽下山後，遠方的恆星也會暫時停止發光"
+      ],
+      "correctIndex": 1,
+      "explanation": "光傳播需要時間，恆星也並非自古就在發光。宇宙的年齡有限，限制了有多少光能在此刻抵達我們；宇宙膨脹造成的紅移也讓部分光線離開可見光範圍。",
+      "sourceUrl": "https://starchild.gsfc.nasa.gov/docs/StarChild/questions/question52.html"
     }
   ]
 }
