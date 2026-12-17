@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "questions": [
     {
       "id": "q001",
@@ -627,6 +627,412 @@
       "correctIndex": 1,
       "explanation": "光傳播需要時間，恆星也並非自古就在發光。宇宙的年齡有限，限制了有多少光能在此刻抵達我們；宇宙膨脹造成的紅移也讓部分光線離開可見光範圍。",
       "sourceUrl": "https://starchild.gsfc.nasa.gov/docs/StarChild/questions/question52.html"
+    },
+    {
+      "id": "q049",
+      "category": "文化與語言",
+      "date": "2026-12-17",
+      "question": "古代文人所說的「狸奴」通常指什麼動物？",
+      "options": [
+        "家犬",
+        "家貓",
+        "家兔"
+      ],
+      "correctIndex": 1,
+      "explanation": "狸奴是古代對貓的稱呼，並非特定毛色或品種。",
+      "sourceUrl": "https://www.shidianguji.com/zh/book/CADAL02035808/chapter/1l7l4yva9iyhy"
+    },
+    {
+      "id": "q050",
+      "category": "文化與語言",
+      "date": "2026-12-17",
+      "question": "依清代《貓苑》記載，背部黑色、腹部及腿爪皆白的貓稱為什麼？",
+      "options": [
+        "烏雲蓋雪",
+        "金被銀床",
+        "掛印拖槍"
+      ],
+      "correctIndex": 0,
+      "explanation": "《貓苑》以黑背、白腹與白色腿爪描述這種毛色組合。",
+      "sourceUrl": "https://www.shidianguji.com/zh/book/CADAL02035808/chapter/1l7l4yva9iyhy"
+    },
+    {
+      "id": "q051",
+      "category": "文化與語言",
+      "date": "2026-12-17",
+      "question": "《貓苑》中，黃身白腹的貓有何雅稱？",
+      "options": [
+        "雪裡拖槍",
+        "金簪插銀瓶",
+        "金被銀床"
+      ],
+      "correctIndex": 2,
+      "explanation": "金與銀分別形容黃色身體與白色腹部。",
+      "sourceUrl": "https://www.shidianguji.com/zh/book/CADAL02035808/chapter/1l7l4yva9iyhy"
+    },
+    {
+      "id": "q052",
+      "category": "文化與語言",
+      "date": "2026-12-17",
+      "question": "《貓苑》如何稱呼通身白色、僅尾巴黑色的貓？",
+      "options": [
+        "金被銀床",
+        "雪裡拖槍",
+        "垂珠"
+      ],
+      "correctIndex": 1,
+      "explanation": "白色身體如雪，黑色尾巴如拖在身後的長槍。",
+      "sourceUrl": "https://www.shidianguji.com/zh/book/CADAL02035808/chapter/1l7l4yva9iyhy"
+    },
+    {
+      "id": "q053",
+      "category": "文化與語言",
+      "date": "2026-12-17",
+      "question": "《貓苑》所稱的「垂珠」是哪種毛色？",
+      "options": [
+        "全身黑色，尾尖一點白",
+        "全身白色，尾尖一點黃",
+        "黃背白腹"
+      ],
+      "correctIndex": 0,
+      "explanation": "垂珠指黑身而尾端有一小點白色的貓。",
+      "sourceUrl": "https://www.shidianguji.com/zh/book/CADAL02035808/chapter/1l7l4yva9iyhy"
+    },
+    {
+      "id": "q054",
+      "category": "文化與語言",
+      "date": "2026-12-17",
+      "question": "依《貓苑》，白身而只有尾巴呈黃色的貓稱為什麼？",
+      "options": [
+        "烏雲蓋雪",
+        "掛印拖槍",
+        "金簪插銀瓶"
+      ],
+      "correctIndex": 2,
+      "explanation": "黃色尾巴與白色身體構成金簪與銀瓶的比喻。",
+      "sourceUrl": "https://www.shidianguji.com/zh/book/CADAL02035808/chapter/1l7l4yva9iyhy"
+    },
+    {
+      "id": "q055",
+      "category": "文化與語言",
+      "date": "2026-12-17",
+      "question": "依《貓苑》，白身黑尾的貓若額頭另外有一團黑斑，有何雅稱？",
+      "options": [
+        "金被銀床",
+        "掛印拖槍",
+        "金簪插銀瓶"
+      ],
+      "correctIndex": 1,
+      "explanation": "額頭黑斑被比作印記，黑尾則比作拖槍，與單純白身黑尾的雪裡拖槍有別。",
+      "sourceUrl": "https://www.shidianguji.com/zh/book/CADAL02035808/chapter/1l7l4yva9iyhy"
+    },
+    {
+      "id": "q056",
+      "category": "文化與語言",
+      "date": "2026-12-17",
+      "question": "宋代迎接新貓時，有時會準備鹽或魚作為禮物，這種習俗稱為什麼？",
+      "options": [
+        "聘貓",
+        "冠貓",
+        "祭貓"
+      ],
+      "correctIndex": 0,
+      "explanation": "宋人有以禮物迎接貓咪的習俗，稱為聘貓或納貓。",
+      "sourceUrl": "https://www.expo-museum.cn/sbbwg/n281/n282/n330/n331/u1ai27540.html"
+    },
+    {
+      "id": "q057",
+      "category": "文化與語言",
+      "date": "2026-12-17",
+      "question": "寫下《十一月四日風雨大作》、詩中曾提及與狸奴相伴的是哪位宋代詩人？",
+      "options": [
+        "蘇軾",
+        "李清照",
+        "陸游"
+      ],
+      "correctIndex": 2,
+      "explanation": "陸游的詩歌記錄了自己與貓相伴的日常。",
+      "sourceUrl": "https://zh.wikisource.org/zh-hant/十一月四日風雨大作"
+    },
+    {
+      "id": "q058",
+      "category": "動物與生態",
+      "date": "2026-09-01",
+      "question": "章魚血液中，主要負責攜帶氧氣的是哪種蛋白質？",
+      "options": [
+        "血紅蛋白",
+        "血藍蛋白",
+        "膠原蛋白"
+      ],
+      "correctIndex": 1,
+      "explanation": "章魚使用含銅的血藍蛋白運送氧氣，與人類主要使用血紅蛋白不同。",
+      "sourceUrl": "https://ocean.si.edu/ocean-life/invertebrates/octopuses-squids-and-relatives"
+    },
+    {
+      "id": "q059",
+      "category": "科學、自然與地理",
+      "date": "2026-12-05",
+      "question": "除了氣候資料，樹木年輪中的傷痕還可以協助研究什麼歷史事件？",
+      "options": [
+        "森林火災",
+        "海洋潮汐時刻",
+        "月球表面撞擊"
+      ],
+      "correctIndex": 0,
+      "explanation": "樹木可能留下火災造成的傷痕，研究者可利用年輪估計過往火災發生時間。",
+      "sourceUrl": "https://www.usgs.gov/programs/climate-research-and-development-program/news/value-tree-rings-a-natural-history-a"
+    },
+    {
+      "id": "q060",
+      "category": "科學、自然與地理",
+      "date": "2026-12-05",
+      "question": "研究者比對多棵樹的年輪寬窄序列來判定各輪的年份，這種方法稱為什麼？",
+      "options": [
+        "放射性碳校正",
+        "地震波反演",
+        "交叉定年"
+      ],
+      "correctIndex": 2,
+      "explanation": "交叉定年比對不同樹木的生長模式，有助避免將缺輪或假輪誤判為正確年份。",
+      "sourceUrl": "https://www.usgs.gov/programs/climate-research-and-development-program/news/value-tree-rings-a-natural-history-a"
+    },
+    {
+      "id": "q061",
+      "category": "科學、自然與地理",
+      "date": "2026-12-03",
+      "question": "從地球觀察月球，偶爾能看見月面邊緣不同區域，這種看似搖擺的現象稱為什麼？",
+      "options": [
+        "月食",
+        "天平動",
+        "極光"
+      ],
+      "correctIndex": 1,
+      "explanation": "月球天平動使地球觀察者在不同時間能見到略有差異的月面邊緣。",
+      "sourceUrl": "https://science.nasa.gov/moon/viewing-tips/"
+    },
+    {
+      "id": "q062",
+      "category": "科學、自然與地理",
+      "date": "2026-12-16",
+      "question": "遍布天空、源於早期宇宙而人眼無法直接看見的輻射是什麼？",
+      "options": [
+        "宇宙微波背景",
+        "地球極光",
+        "太陽可見光"
+      ],
+      "correctIndex": 0,
+      "explanation": "宇宙微波背景來自早期宇宙，主要位於微波波段，無法由人眼直接看見。",
+      "sourceUrl": "https://science.nasa.gov/solar-system/skywatching/night-sky-network/looking-beyond-the-stars-septembers-night-sky-notes/"
+    },
+    {
+      "id": "q063",
+      "category": "動物與生態",
+      "date": "2026-12-08",
+      "question": "研究鳥類磁感應時，哪種眼睛中的蛋白質是可能的磁感測機制之一？",
+      "options": [
+        "肌動蛋白",
+        "血藍蛋白",
+        "隱花色素"
+      ],
+      "correctIndex": 2,
+      "explanation": "隱花色素與自由基對反應是鳥類磁感應的研究假說，完整機制仍有待確認。",
+      "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8171495/"
+    },
+    {
+      "id": "q064",
+      "category": "動物與生態",
+      "date": "2026-12-08",
+      "question": "許多候鳥的磁羅盤可利用磁力線與地面之間的哪項資訊來判別方向？",
+      "options": [
+        "地表氣溫",
+        "磁場傾角",
+        "空氣含氧量"
+      ],
+      "correctIndex": 1,
+      "explanation": "鳥類的磁傾角羅盤能利用磁力線相對水平面的角度等線索導航。",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/25587420/"
+    },
+    {
+      "id": "q065",
+      "category": "科技、資訊與工程",
+      "date": "2026-08-13",
+      "question": "GPS衛星時鐘需要考慮哪項物理理論，才能維持精準定位？",
+      "options": [
+        "相對論",
+        "浮力原理",
+        "熱力學第二定律"
+      ],
+      "correctIndex": 0,
+      "explanation": "衛星運動與所在重力環境使時鐘速率和地面不同，GPS需校正相關相對論效應。",
+      "sourceUrl": "https://www.nist.gov/atomic-clocks/a-powerful-tool-for-science/putting-einstein-test"
+    },
+    {
+      "id": "q066",
+      "category": "科技、資訊與工程",
+      "date": "2026-08-18",
+      "question": "HTTPS連線中的伺服器數位憑證主要協助確認什麼？",
+      "options": [
+        "使用者的螢幕尺寸",
+        "網頁下載速度",
+        "伺服器的身分"
+      ],
+      "correctIndex": 2,
+      "explanation": "瀏覽器可透過可信憑證驗證伺服器身分，降低冒充網站的風險。",
+      "sourceUrl": "https://developer.mozilla.org/en-US/docs/Web/Security/Defenses/Transport_Layer_Security"
+    },
+    {
+      "id": "q067",
+      "category": "科技、資訊與工程",
+      "date": "2026-08-19",
+      "question": "在其他條件相同時，QR Code使用較高的錯誤更正等級通常有什麼影響？",
+      "options": [
+        "減少容錯能力",
+        "提高容錯能力",
+        "取消所有定位圖案"
+      ],
+      "correctIndex": 1,
+      "explanation": "較高的錯誤更正等級能復原更多受損資料，但需要更多冗餘資訊。",
+      "sourceUrl": "https://www.qrcode.com/en/about/error_correction.html"
+    },
+    {
+      "id": "q068",
+      "category": "歷史與建築",
+      "date": "2026-12-09",
+      "question": "印加結繩記錄中的數值通常採用哪種進位制？",
+      "options": [
+        "十進位",
+        "二進位",
+        "六十進位"
+      ],
+      "correctIndex": 0,
+      "explanation": "結繩上的結與位置可依十進位數位表達數量。",
+      "sourceUrl": "https://www.nist.gov/nist-museum/standardizing-empire"
+    },
+    {
+      "id": "q069",
+      "category": "歷史與建築",
+      "date": "2026-12-09",
+      "question": "除了繩結，印加結繩還有哪些特徵可能傳達資訊？",
+      "options": [
+        "繩子的品牌標籤",
+        "繩子發出的音高",
+        "繩子的顏色與結構"
+      ],
+      "correctIndex": 2,
+      "explanation": "研究者也觀察繩索顏色、編捻與附接方式，這些特徵可能有額外意義。",
+      "sourceUrl": "https://www.nist.gov/nist-museum/standardizing-empire"
+    },
+    {
+      "id": "q070",
+      "category": "人體",
+      "date": "2026-12-14",
+      "question": "內耳的橢圓囊與球囊主要協助感知什麼？",
+      "options": [
+        "聲音的音高",
+        "直線加速度與重力",
+        "血液中的氧氣濃度"
+      ],
+      "correctIndex": 1,
+      "explanation": "橢圓囊與球囊屬於耳石器官，可感知頭部相對重力的方向及直線運動。",
+      "sourceUrl": "https://www.nidcd.nih.gov/health/balance-disorders"
+    },
+    {
+      "id": "q071",
+      "category": "人體",
+      "date": "2026-12-14",
+      "question": "良性陣發性姿勢性眩暈（BPPV）可能由什麼現象引起？",
+      "options": [
+        "耳石脫落進入半規管",
+        "鼻腔黏膜正常交替充血",
+        "鼓膜正常振動"
+      ],
+      "correctIndex": 0,
+      "explanation": "脫落的耳石進入半規管後，可干擾頭部旋轉感測並引發姿勢相關眩暈。",
+      "sourceUrl": "https://www.nidcd.nih.gov/health/balance-disorders"
+    },
+    {
+      "id": "q072",
+      "category": "人體",
+      "date": "2026-12-14",
+      "question": "耳石器官中的耳石微粒主要由何種物質構成？",
+      "options": [
+        "氯化鈉",
+        "葡萄糖",
+        "碳酸鈣"
+      ],
+      "correctIndex": 2,
+      "explanation": "耳石是細小的碳酸鈣顆粒，參與重力及加速度的感測。",
+      "sourceUrl": "https://www.nidcd.nih.gov/health/balance-disorders"
+    },
+    {
+      "id": "q073",
+      "category": "法律",
+      "date": "2026-12-06",
+      "question": "依台灣消費者保護法第19條，適用七日解除權的通訊交易，消費者可以如何行使權利？",
+      "options": [
+        "一定要先取得賣家同意",
+        "退回商品或以書面通知解除契約",
+        "只能以電話口頭通知且須說明理由"
+      ],
+      "correctIndex": 1,
+      "explanation": "在符合適用條件時，可於收受商品或服務後七日內退回商品或以書面通知解除契約，不需說明理由。",
+      "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=j0170001"
+    },
+    {
+      "id": "q074",
+      "category": "法律",
+      "date": "2026-12-06",
+      "question": "下列哪類商品在符合法定例外與事先告知條件時，可能排除網購七日解除權？",
+      "options": [
+        "依消費者要求製作的客製商品",
+        "所有普通未拆封文具",
+        "所有價格低於一千元的商品"
+      ],
+      "correctIndex": 0,
+      "explanation": "客製化給付屬法定合理例外之一，業者須符合相關規定及告知條件。",
+      "sourceUrl": "https://cpc.ey.gov.tw/Page/4432D6D5FA6677B9/68d2a0cd-6f61-4e46-80e0-cba38adc776f"
+    },
+    {
+      "id": "q075",
+      "category": "藝術",
+      "date": "2026-12-04",
+      "question": "19世紀的藍曬法（cyanotype）以哪類物質作為感光材料？",
+      "options": [
+        "銀片與天然群青",
+        "植物葉綠素",
+        "感光鐵鹽"
+      ],
+      "correctIndex": 2,
+      "explanation": "藍曬是一種利用感光鐵鹽形成藍色影像的技法，曾用於圖面複製。",
+      "sourceUrl": "https://www.loc.gov/pictures/item/tgm002839/"
+    },
+    {
+      "id": "q076",
+      "category": "音樂",
+      "date": "2026-12-15",
+      "question": "標準逐半音上升的謝巴德音階經過幾步會回到原本的頻譜？",
+      "options": [
+        "6步",
+        "12步",
+        "24步"
+      ],
+      "correctIndex": 1,
+      "explanation": "典型謝巴德音階經過十二個半音後頻率成分及其振幅排列回到起點，但聽感仍像持續上升。",
+      "sourceUrl": "https://www.cs.cmu.edu/~15322/book/ch15/07.html"
+    },
+    {
+      "id": "q077",
+      "category": "心理學",
+      "date": "2026-12-11",
+      "question": "依間隔學習研究，希望記憶保留更長時間時，適當的學習間隔通常有何趨勢？",
+      "options": [
+        "適當間隔可能隨目標保留時間增加",
+        "無論目標皆固定為一分鐘",
+        "完全不需要間隔"
+      ],
+      "correctIndex": 0,
+      "explanation": "研究指出適合的學習間隔會受到希望保留記憶多久的影響，並非固定公式。",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/16719566/"
     }
   ]
 }
