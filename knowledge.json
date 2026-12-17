@@ -1,0 +1,683 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-17",
+  "articles": [
+    {
+      "id": "K001",
+      "title": "微波爐駐波",
+      "category": "科學、自然與地理",
+      "date": "2026-08-14",
+      "summary": "微波在爐內反射，可能形成能量較強與較弱的區域。",
+      "content": "食物放在不同位置，受熱程度可能不同。轉盤讓食物經過不同區域，有助減少局部過熱或加熱不足。",
+      "status": "公開整理版",
+      "sources": []
+    },
+    {
+      "id": "K002",
+      "title": "冰為什麼浮在水面？",
+      "category": "科學、自然與地理",
+      "date": "2026-08-17",
+      "summary": "冰的密度低於液態水，所以能浮在水面。",
+      "content": "湖面形成冰層後，可以減少下方水體和冷空氣直接交換熱量。這有助於理解冰對水域環境的影響。",
+      "status": "公開整理版",
+      "sources": []
+    },
+    {
+      "id": "K003",
+      "title": "洋蔥為什麼使人流淚？",
+      "category": "科學、自然與地理",
+      "date": "2026-08-24",
+      "summary": "切開洋蔥會破壞細胞，使刺激性的揮發物形成並釋出。",
+      "content": "這些物質接觸眼睛可能引起流淚；先冷藏洋蔥再切，有時能減少刺激。",
+      "status": "公開整理版",
+      "sources": []
+    },
+    {
+      "id": "K004",
+      "title": "南極為什麼也是沙漠？",
+      "category": "科學、自然與地理",
+      "date": "2026-08-30",
+      "summary": "沙漠的主要特徵是降水稀少，而不是炎熱或遍布沙子。",
+      "content": "因此即使氣溫很低，降水不足的區域也可能屬於沙漠。南極是理解寒冷沙漠的例子。",
+      "status": "公開整理版",
+      "sources": []
+    },
+    {
+      "id": "K005",
+      "title": "潮汐鎖定",
+      "category": "科學、自然與地理",
+      "date": "2026-12-03",
+      "summary": "當天體的自轉週期等於繞行另一個天體的週期，便會以近似固定的一面朝向對方。",
+      "content": "月球是典型例子。從地球觀察月球，仍可因天平動看見略有不同的月面邊緣。",
+      "status": "公開整理版",
+      "sources": [
+        {
+          "title": "題庫原有參考來源",
+          "url": "https://science.nasa.gov/moon/viewing-tips/"
+        }
+      ]
+    },
+    {
+      "id": "K006",
+      "title": "樹木年輪如何記錄古代氣候？",
+      "category": "科學、自然與地理",
+      "date": "2026-12-05",
+      "summary": "許多樹木會隨年形成生長輪，其寬度受到水分、溫度等條件影響。",
+      "content": "研究者比較不同樹木的年輪序列，透過交叉定年辨認假輪或缺輪，並重建過去氣候。年輪也可保留火災傷痕，協助考古木材定年；不能只憑單一窄輪就判定乾旱。",
+      "status": "公開整理版",
+      "sources": [
+        {
+          "title": "題庫原有參考來源",
+          "url": "https://www.usgs.gov/programs/climate-research-and-development-program/news/value-tree-rings-a-natural-history-a"
+        }
+      ]
+    },
+    {
+      "id": "K007",
+      "title": "河流襲奪：河流也會搶走鄰居的水",
+      "category": "科學、自然與地理",
+      "date": "2026-12-12",
+      "summary": "當河流原有的部分水源改流到另一條河流，稱為河流襲奪。",
+      "content": "侵蝕較快的河流可能向上游延伸，突破分水嶺。這能改變集水區與淡水魚的分布。急彎與廢棄河谷可能是線索，但不能單憑地形外觀判定。百科所引2018年研究在沂蒙山區記錄約25平方公里集水區轉移的案例。",
+      "status": "公開整理版",
+      "sources": [
+        {
+          "title": "Nature Communications（2018）",
+          "url": "https://www.nature.com/articles/s41467-018-06238-6"
+        },
+        {
+          "title": "Nature Reviews Earth & Environment（2024）",
+          "url": "https://www.nature.com/articles/s43017-023-00511-z"
+        }
+      ]
+    },
+    {
+      "id": "K008",
+      "title": "章魚的三顆心臟與藍色血液",
+      "category": "動物與生態",
+      "date": "2026-09-01",
+      "summary": "章魚具有兩顆鰓心與一顆體心。",
+      "content": "鰓心協助血液通過鰓，體心將血液送往身體。章魚以含銅的血藍蛋白運送氧氣，和人類使用含鐵的血紅蛋白不同。",
+      "status": "公開整理版",
+      "sources": [
+        {
+          "title": "題庫原有參考來源",
+          "url": "https://ocean.si.edu/ocean-life/invertebrates/octopuses-squids-and-relatives"
+        }
+      ]
+    },
+    {
+      "id": "K009",
+      "title": "樹木請螞蟻當保鑣",
+      "category": "動物與生態",
+      "date": "2026-11-24",
+      "summary": "部分植物會提供螞蟻食物或棲身處，螞蟻則協助防禦植食動物。",
+      "content": "雙方各自獲得好處，屬於生態學的互利關係；並非所有植物與螞蟻都具有這種關係。",
+      "status": "公開整理版",
+      "sources": []
+    },
+    {
+      "id": "K010",
+      "title": "候鳥的天然指南針：磁感應",
+      "category": "動物與生態",
+      "date": "2026-12-08",
+      "summary": "許多候鳥可感知地球磁場，利用磁力線傾角等線索辨認方向，部分物種還可利用磁場資訊推測位置。",
+      "content": "眼睛中的隱花色素及自由基對反應是可能機制，尚未有完整定論。實驗曾顯示改變黃昏磁場會影響部分遷徙鳥的飛行方向。候鳥亦可能結合星光、太陽與地標導航。",
+      "status": "公開整理版",
+      "sources": [
+        {
+          "title": "康乃爾鳥類學實驗室",
+          "url": "https://www.allaboutbirds.org/news/the-basics-migration-navigation/"
+        },
+        {
+          "title": "Science 2004",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15087541/"
+        },
+        {
+          "title": "Nature 2004",
+          "url": "https://www.nature.com/articles/nature02534"
+        },
+        {
+          "title": "2024年磁場定位研究",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39532133/"
+        },
+        {
+          "title": "題庫原有參考來源",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8171495/"
+        },
+        {
+          "title": "題庫原有參考來源",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25587420/"
+        }
+      ]
+    },
+    {
+      "id": "K011",
+      "title": "重開機與記憶體洩漏",
+      "category": "科技、資訊與工程",
+      "date": "2026-08-12",
+      "summary": "程式若未釋放不再使用的記憶體，可能累積占用。",
+      "content": "重新啟動可清除程序狀態，暫時改善問題，但要永久解決仍須修正造成洩漏的原因。",
+      "status": "公開整理版",
+      "sources": []
+    },
+    {
+      "id": "K012",
+      "title": "GPS定位原理",
+      "category": "科技、資訊與工程",
+      "date": "2026-08-13",
+      "summary": "GPS利用衛星訊號的傳播時間等資訊進行定位。",
+      "content": "衛星時鐘與地面時鐘的速率受到相對論效應影響，因此精確定位也需要相關校正。",
+      "status": "公開整理版",
+      "sources": [
+        {
+          "title": "題庫原有參考來源",
+          "url": "https://www.nist.gov/atomic-clocks/a-powerful-tool-for-science/putting-einstein-test"
+        }
+      ]
+    },
+    {
+      "id": "K013",
+      "title": "資料庫索引",
+      "category": "科技、資訊與工程",
+      "date": "2026-08-15",
+      "summary": "索引可以減少搜尋資料的成本。",
+      "content": "新增或更新資料時可能需要同步維護索引，因此索引也會增加寫入成本。設計時需在查詢速度與維護代價間取捨。",
+      "status": "公開整理版",
+      "sources": []
+    },
+    {
+      "id": "K014",
+      "title": "HTTPS",
+      "category": "科技、資訊與工程",
+      "date": "2026-08-18",
+      "summary": "HTTPS利用TLS保護傳輸內容的機密性與完整性。",
+      "content": "數位憑證有助驗證伺服器身分。加密連線本身不代表網站提供的所有內容都可信。",
+      "status": "公開整理版",
+      "sources": [
+        {
+          "title": "題庫原有參考來源",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/Security/Defenses/Transport_Layer_Security"
+        }
+      ]
+    },
+    {
+      "id": "K015",
+      "title": "QR Code錯誤更正",
+      "category": "科技、資訊與工程",
+      "date": "2026-08-19",
+      "summary": "QR Code含有錯誤更正所需的冗餘資料，部分內容受損時仍可能復原。",
+      "content": "容錯能力與版本及錯誤更正等級有關；較高更正等級通常需要更多冗餘。",
+      "status": "公開整理版",
+      "sources": [
+        {
+          "title": "題庫原有參考來源",
+          "url": "https://www.qrcode.com/en/about/error_correction.html"
+        }
+      ]
+    },
+    {
+      "id": "K016",
+      "title": "二進位",
+      "category": "科技、資訊與工程",
+      "date": "2026-08-20",
+      "summary": "二進位使用0和1來表示數值。",
+      "content": "數位電路可利用兩種狀態來表示這兩個數字，因此二進位適合用於數位系統。",
+      "status": "公開整理版",
+      "sources": []
+    },
+    {
+      "id": "K017",
+      "title": "刪除檔案後能否復原？",
+      "category": "科技、資訊與工程",
+      "date": "2026-08-21",
+      "summary": "一般檔案刪除可能只移除檔案索引，而非立即抹除所有資料。",
+      "content": "資料是否能復原取決於儲存方式與後續變動，不應假設所有刪除檔案都一定能救回。",
+      "status": "公開整理版",
+      "sources": []
+    },
+    {
+      "id": "K018",
+      "title": "偽隨機",
+      "category": "科技、資訊與工程",
+      "date": "2026-08-23",
+      "summary": "偽隨機演算法透過種子產生看似隨機的數列。",
+      "content": "涉及安全性的用途需要適合密碼學的安全亂數機制，不應直接使用一般偽隨機函式。",
+      "status": "公開整理版",
+      "sources": []
+    },
+    {
+      "id": "K019",
+      "title": "有損壓縮",
+      "category": "科技、資訊與工程",
+      "date": "2026-08-25",
+      "summary": "有損壓縮捨棄部分原始資訊來減少檔案大小。",
+      "content": "反覆進行有損轉碼可能降低品質，因此壓縮後的檔案不一定適合作為唯一原始備份。",
+      "status": "公開整理版",
+      "sources": []
+    },
+    {
+      "id": "K020",
+      "title": "快取 Cache",
+      "category": "科技、資訊與工程",
+      "date": "2026-08-26",
+      "summary": "快取透過保留常用資料來加快存取。",
+      "content": "若原始資料已改變而快取沒有同步更新，使用者可能讀到過期內容。",
+      "status": "公開整理版",
+      "sources": []
+    },
+    {
+      "id": "K021",
+      "title": "密碼雜湊",
+      "category": "科技、資訊與工程",
+      "date": "2026-08-27",
+      "summary": "密碼驗證資訊宜以單向雜湊方式儲存，而非保留明文密碼。",
+      "content": "應搭配鹽值與專門設計的慢速密碼雜湊函式。鹽值使相同密碼的儲存結果也可不同。",
+      "status": "公開整理版",
+      "sources": []
+    },
+    {
+      "id": "K022",
+      "title": "資料、資訊與數據",
+      "category": "科技、資訊與工程",
+      "date": "2026-09-16",
+      "summary": "原始紀錄經整理、解讀後，可以形成具有意義的資訊。",
+      "content": "不同學科對資料、資訊及數據的定義可能略有差異。",
+      "status": "公開整理版",
+      "sources": []
+    },
+    {
+      "id": "K023",
+      "title": "鳥站在電線上為什麼通常不會觸電？",
+      "category": "科技、資訊與工程",
+      "date": "2026-09-23",
+      "summary": "鳥的雙腳若接觸同一條導線，兩腳間電位差通常很小。",
+      "content": "這不表示鳥完全不導電，也不代表電線安全；接觸不同電位的物體仍可能形成危險。",
+      "status": "歷史摘要",
+      "sources": []
+    },
+    {
+      "id": "K024",
+      "title": "飛機窗戶的小孔",
+      "category": "交通與生活",
+      "date": "2026-08-16",
+      "summary": "飛機窗戶的小孔有助調節窗層間的壓差。",
+      "content": "一般外層窗承受主要壓差，小孔不是讓乘客直接呼吸外部空氣的設計。",
+      "status": "公開整理版",
+      "sources": []
+    },
+    {
+      "id": "K025",
+      "title": "大圓航線",
+      "category": "交通與生活",
+      "date": "2026-08-22",
+      "summary": "球面上兩點之間的最短路徑是大圓的較短弧。",
+      "content": "將球面投影到平面地圖時，大圓航線可能呈現彎曲的樣子。",
+      "status": "公開整理版",
+      "sources": []
+    },
+    {
+      "id": "K026",
+      "title": "蜂蜜保存與水活性",
+      "category": "交通與生活",
+      "date": "2026-11-29",
+      "summary": "蜂蜜的高糖、低水活性與酸性環境有助抑制微生物。",
+      "content": "蜂蜜結晶不等於腐敗。糖漬及鹽漬食品也利用降低水活性來保存。",
+      "status": "公開整理版",
+      "sources": []
+    },
+    {
+      "id": "K027",
+      "title": "火車錐形踏面",
+      "category": "交通與生活",
+      "date": "2026-11-30",
+      "summary": "輪對橫向移動時，錐形踏面可讓左右車輪的有效滾動半徑不同。",
+      "content": "這種設計有助輪對通過彎道與自我導正。",
+      "status": "公開整理版",
+      "sources": []
+    },
+    {
+      "id": "K028",
+      "title": "梅納反應：烤吐司為什麼更香？",
+      "category": "食物與食品科學",
+      "date": "2026-12-13",
+      "summary": "梅納反應是還原糖與胺基酸或蛋白質胺基之間的一系列非酵素反應，會產生香氣與褐色色素。",
+      "content": "加熱通常加速反應，水分、酸鹼值與時間也會影響結果。烤吐司、煎雞肉和烘焙咖啡都可能涉及此反應。焦糖化是糖受熱反應，並不必須有胺基酸；兩者可同時發生。",
+      "status": "公開整理版",
+      "sources": [
+        {
+          "title": "美國國家醫學圖書館 MeSH",
+          "url": "https://www.ncbi.nlm.nih.gov/mesh/68015416"
+        },
+        {
+          "title": "食品科學綜述",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40509409/"
+        },
+        {
+          "title": "美國化學學會教材",
+          "url": "https://www.acs.org/content/dam/acsorg/events/culinary-chemistry/Slides/2014-10-16-candy-chemistry-final.pdf"
+        }
+      ]
+    },
+    {
+      "id": "K029",
+      "title": "古羅馬混凝土",
+      "category": "歷史與建築",
+      "date": "2026-08-28",
+      "summary": "部分古羅馬混凝土具有長期耐久性。",
+      "content": "石灰成分及火山材料與其特性有關；不能將所有古羅馬混凝土視為同一配方。",
+      "status": "公開整理版",
+      "sources": []
+    },
+    {
+      "id": "K030",
+      "title": "印加帝國的結繩記錄",
+      "category": "歷史與建築",
+      "date": "2026-12-09",
+      "summary": "印加結繩（Quipu）透過主繩、垂繩與繩結記錄資訊。繩結的種類、位置及數量可表示十進位數值。",
+      "content": "結繩曾用於人口、物資與稅務管理；顏色及繩索結構也可能區分資訊。部分非數字內容仍未完全解讀，顯示資訊記錄並不一定依賴紙張。",
+      "status": "公開整理版",
+      "sources": [
+        {
+          "title": "題庫原有參考來源",
+          "url": "https://www.nist.gov/nist-museum/standardizing-empire"
+        },
+        {
+          "title": "哈佛大學圖書館",
+          "url": "https://library.harvard.edu/about/news/2023-04-12/long-w-2-there-was-quipu-accounting-systems-incan-and-andean-peoples"
+        },
+        {
+          "title": "拉爾科博物館",
+          "url": "https://www.museolarco.org/en/exhibition/permanent-exhibition/online-exhibition/textiles-from-ancient-peru/inca-quipus/"
+        }
+      ]
+    },
+    {
+      "id": "K031",
+      "title": "媽媽的詞源",
+      "category": "文化與語言",
+      "date": "2026-08-29",
+      "summary": "許多語言的母親稱呼包含嬰兒容易發出的唇音。",
+      "content": "類似的發音不必然表示這些詞有共同詞源。",
+      "status": "公開整理版",
+      "sources": []
+    },
+    {
+      "id": "K032",
+      "title": "語言中的絕對方位",
+      "category": "文化與語言",
+      "date": "2026-12-01",
+      "summary": "有些語言較常用東西南北等固定方向來描述位置，而不是左右。",
+      "content": "例如把杯子描述為在盤子的東側。這種表達習慣需要持續留意環境方向。",
+      "status": "公開整理版",
+      "sources": []
+    },
+    {
+      "id": "K033",
+      "title": "旁觀者效應",
+      "category": "心理學",
+      "date": "2026-11-28",
+      "summary": "多人在場時，責任分散、多元無知及評價顧慮等因素可能降低個人主動協助的意願。",
+      "content": "緊急求助時，明確指定一個人提供協助，有助減少責任分散。",
+      "status": "公開整理版",
+      "sources": []
+    },
+    {
+      "id": "K034",
+      "title": "間隔效應",
+      "category": "心理學",
+      "date": "2026-12-11",
+      "summary": "將相同學習時間分散到不同時段，通常比一次集中學習有利於長期記憶。",
+      "content": "分散學習可讓人重新提取記憶，而非只依靠連續閱讀的熟悉感。可嘗試三天各學10分鐘並進行自我測驗；適當間隔會隨目標保留時間而變化。",
+      "status": "公開整理版",
+      "sources": [
+        {
+          "title": "題庫原有參考來源",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16719566/"
+        }
+      ]
+    },
+    {
+      "id": "K035",
+      "title": "雙簧管與樂團調音",
+      "category": "音樂",
+      "date": "2026-08-31",
+      "summary": "交響樂團通常由雙簧管提供調音用的A音。",
+      "content": "常見基準音高為440 Hz，但不同樂團可能採用不同標準。",
+      "status": "公開整理版",
+      "sources": []
+    },
+    {
+      "id": "K036",
+      "title": "十二平均律",
+      "category": "音樂",
+      "date": "2026-09-11",
+      "summary": "十二平均律將一個八度分為十二個等比半音。",
+      "content": "相鄰半音的頻率比是2的十二次方根；十二步後頻率加倍。",
+      "status": "公開整理版",
+      "sources": []
+    },
+    {
+      "id": "K037",
+      "title": "謝巴德音階：永遠上升的音高錯覺",
+      "category": "音樂",
+      "date": "2026-12-15",
+      "summary": "謝巴德音由相隔八度的頻率成分疊加而成。高頻成分逐漸減弱、低頻逐漸增強，中間頻段維持較強，營造不斷上升的聽感。",
+      "content": "典型逐半音音階經十二步後回到相同頻譜。Risset的連續滑音版本亦可用於聲音設計，營造持續攀升的張力。",
+      "status": "公開整理版",
+      "sources": [
+        {
+          "title": "題庫原有參考來源",
+          "url": "https://www.cs.cmu.edu/~15322/book/ch15/07.html"
+        },
+        {
+          "title": "Shepard 1964 原始論文",
+          "url": "https://doi.org/10.1121/1.1919362"
+        }
+      ]
+    },
+    {
+      "id": "K038",
+      "title": "天然群青",
+      "category": "藝術",
+      "date": "2026-11-02",
+      "summary": "天然群青顏料源自青金石，歷史上價格昂貴。",
+      "content": "合成群青降低了取得這種色彩的成本。",
+      "status": "公開整理版",
+      "sources": []
+    },
+    {
+      "id": "K039",
+      "title": "蛋彩畫",
+      "category": "藝術",
+      "date": "2026-11-25",
+      "summary": "傳統蛋彩畫常使用蛋黃等作為顏料的結合媒介。",
+      "content": "蛋彩通常乾燥較快，適合細緻分層。",
+      "status": "公開整理版",
+      "sources": []
+    },
+    {
+      "id": "K040",
+      "title": "意外誕生的普魯士藍",
+      "category": "藝術",
+      "date": "2026-12-04",
+      "summary": "約1704至1706年間，柏林顏料製作者嘗試製作紅色顏料，卻意外得到深藍色鐵配位化合物。",
+      "content": "普魯士藍是早期廣泛使用的合成顏料。1842年發展的藍曬法利用光化學反應形成普魯士藍，後來用於工程圖複製；顏料成分也可協助研究作品年代。",
+      "status": "公開整理版",
+      "sources": [
+        {
+          "title": "賓州大學建築保存實驗室",
+          "url": "https://acl.design.upenn.edu/object/re-020-34/"
+        },
+        {
+          "title": "Art History 期刊研究",
+          "url": "https://doi.org/10.1111/1467-8365.12695"
+        },
+        {
+          "title": "題庫原有參考來源",
+          "url": "https://www.loc.gov/pictures/item/tgm002839/"
+        }
+      ]
+    },
+    {
+      "id": "K041",
+      "title": "比較利益：為什麼全能的人也需要分工？",
+      "category": "經濟",
+      "date": "2026-12-07",
+      "summary": "比較利益取決於相對較低的機會成本，不是單純生產速度較快。",
+      "content": "假設甲一小時可做6份餐點或12杯飲料，乙可做4份餐點或4杯飲料：甲做一份餐點放棄2杯飲料，乙只放棄1杯，因此乙在餐點上有比較利益，甲在飲料上有比較利益。分工仍須考慮交易與協調成本。",
+      "status": "公開整理版",
+      "sources": [
+        {
+          "title": "IMF：International Trade",
+          "url": "https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/trade"
+        },
+        {
+          "title": "聖路易聯邦準備銀行",
+          "url": "https://www.stlouisfed.org/publications/page-one-economics/2013/11/01/the-global-economy-its-a-small-world-after-all"
+        }
+      ]
+    },
+    {
+      "id": "K042",
+      "title": "標價與契約成立",
+      "category": "法律",
+      "date": "2026-11-08",
+      "summary": "標價與買賣契約成立是不同概念，實體店和網購流程可能不同。",
+      "content": "目前百科僅保留歷史摘要，原始法律細節尚待確認，不能據此判定個別交易是否成立。",
+      "status": "歷史摘要",
+      "sources": []
+    },
+    {
+      "id": "K043",
+      "title": "網購七日猶豫期不是試用期",
+      "category": "法律",
+      "date": "2026-12-06",
+      "summary": "台灣消保法第19條原則上允許通訊或訪問交易的消費者在收受商品或服務後七日內退回商品或以書面通知解除契約，不必說明理由。",
+      "content": "一般實體店沒有同樣的法定無條件退貨權。必要檢查不同於任意試用；客製品、易腐敗食品、已拆封個人衛生用品等在符合法定例外及告知條件時可能排除解除權。建議保留交易與書面通知紀錄。",
+      "status": "公開整理版",
+      "sources": [
+        {
+          "title": "題庫原有參考來源",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=j0170001"
+        },
+        {
+          "title": "行政院消費者保護處：解除權與條件",
+          "url": "https://cpc.ey.gov.tw/Page/4432D6D5FA6677B9/2cd52250-9cc5-4c34-99ee-a350985d0b37"
+        },
+        {
+          "title": "題庫原有參考來源",
+          "url": "https://cpc.ey.gov.tw/Page/4432D6D5FA6677B9/68d2a0cd-6f61-4e46-80e0-cba38adc776f"
+        }
+      ]
+    },
+    {
+      "id": "K044",
+      "title": "鼻週期",
+      "category": "人體",
+      "date": "2026-12-02",
+      "summary": "鼻腔兩側黏膜會交替充血與消退，造成兩側通氣量週期性變化。",
+      "content": "因此即使沒有感冒，也可能感覺一側鼻孔比較通暢。",
+      "status": "公開整理版",
+      "sources": []
+    },
+    {
+      "id": "K045",
+      "title": "為什麼轉圈停下後仍覺得世界在轉？",
+      "category": "人體",
+      "date": "2026-12-14",
+      "summary": "內耳的三條半規管感知頭部旋轉。開始或停止旋轉時，內淋巴液因慣性相對管壁移動，刺激感覺毛細胞。",
+      "content": "突然停止時可能產生反方向旋轉的錯覺。橢圓囊及球囊內含碳酸鈣耳石，可感知重力與直線加速度。耳石脫落進入半規管可能引起良性陣發性姿勢性眩暈，與一般轉圈後短暫暈眩不同。",
+      "status": "公開整理版",
+      "sources": [
+        {
+          "title": "題庫原有參考來源",
+          "url": "https://www.nidcd.nih.gov/health/balance-disorders"
+        },
+        {
+          "title": "NCBI Bookshelf：How does our sense of balance work?",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK279394/"
+        },
+        {
+          "title": "Neuroscience：The Semicircular Canals",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK10863/"
+        }
+      ]
+    },
+    {
+      "id": "K046",
+      "title": "馬拉松42.195公里",
+      "category": "運動",
+      "date": "2026-10-31",
+      "summary": "現代全程馬拉松的標準距離為42.195公里。",
+      "content": "目前百科僅確認此歷史知識點，其他沿革尚待補登。",
+      "status": "歷史摘要",
+      "sources": []
+    },
+    {
+      "id": "K047",
+      "title": "肌肉記憶",
+      "category": "運動",
+      "date": "2026-11-26",
+      "summary": "日常所說的肌肉記憶可指經練習形成的動作技能，例如騎腳踏車。",
+      "content": "程序記憶可讓人不必逐步回想就執行熟悉動作。這段補充整理自既有題庫解析；百科原始完整內容尚待確認。",
+      "status": "題庫補充／歷史摘要",
+      "sources": [
+        {
+          "title": "題庫原有參考來源",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10881966/"
+        }
+      ]
+    },
+    {
+      "id": "K048",
+      "title": "奧伯斯悖論：宇宙有無數星星，夜空為何仍然黑暗？",
+      "category": "科學、自然與地理",
+      "date": "2026-12-16",
+      "summary": "若宇宙無限、永恆靜止而且均勻充滿恆星，每個視線方向最終應遇到恆星表面，夜空理論上會很亮。",
+      "content": "實際宇宙年齡約138億年，遠處光線未必已抵達，恆星發光歷史有限；膨脹造成的紅移也減弱可見光亮度。宇宙微波背景遍布天空，但人眼無法直接看見。黑暗夜空並不單獨證明整個宇宙空間有限。",
+      "status": "公開整理版",
+      "sources": [
+        {
+          "title": "題庫原有參考來源",
+          "url": "https://science.nasa.gov/solar-system/skywatching/night-sky-network/looking-beyond-the-stars-septembers-night-sky-notes/"
+        },
+        {
+          "title": "Georgia State University：Olbers’ Paradox",
+          "url": "https://www.hyperphysics.phy-astr.gsu.edu/hbase/Astro/olbers.html"
+        },
+        {
+          "title": "題庫原有參考來源",
+          "url": "https://starchild.gsfc.nasa.gov/docs/StarChild/questions/question52.html"
+        }
+      ]
+    },
+    {
+      "id": "K049",
+      "title": "古代中國的貓咪雅稱與養貓文化",
+      "category": "文化與語言",
+      "date": "2026-12-17",
+      "summary": "古人養貓除了捕鼠，也將牠們視為生活中的陪伴者，並依毛色與花紋取文學性的雅稱。",
+      "content": "狸奴：家貓的親暱稱呼，不限毛色。\n烏雲蓋雪：黑背、白腹、白腿爪。\n踏雪：黑身白足；「踏雪尋梅」完整名稱的古籍依據尚待查證。\n金被銀床：黃身白腹。\n雪裡拖槍：白身黑尾。\n垂珠：黑身、尾尖一點白。\n金簪插銀瓶：白身黃尾。\n掛印拖槍：白身黑尾，額頭另有黑斑。\n宋代有聘貓、納貓習俗，有時以鹽或魚為禮。陸游《贈貓》記述以鹽聘貓，《十一月四日風雨大作》有「溪柴火軟蠻氈暖，我與狸奴不出門」。這些雅稱並非現代品種或毛色的統一標準。",
+      "status": "公開整理版",
+      "sources": [
+        {
+          "title": "題庫原有參考來源",
+          "url": "https://www.shidianguji.com/zh/book/CADAL02035808/chapter/1l7l4yva9iyhy"
+        },
+        {
+          "title": "題庫原有參考來源",
+          "url": "https://zh.wikisource.org/zh-hant/十一月四日風雨大作"
+        },
+        {
+          "title": "題庫原有參考來源",
+          "url": "https://www.expo-museum.cn/sbbwg/n281/n282/n330/n331/u1ai27540.html"
+        },
+        {
+          "title": "浙江省社會科學界聯合會：小寵物，大歷史",
+          "url": "https://www.zjskw.gov.cn/art/2022/10/29/art_1229614965_49601.html"
+        }
+      ]
+    }
+  ]
+}
