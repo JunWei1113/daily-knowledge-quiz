@@ -11,6 +11,14 @@
 <style>
 .knowledge-nav{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 12px}.knowledge-nav button{flex:1}.knowledge-note{margin-top:12px;padding:14px;border:1px solid var(--line);border-radius:14px;background:var(--paper)}.knowledge-note h4{margin:0 0 8px}.knowledge-note button{margin-top:10px}.article-body{white-space:pre-line;overflow-wrap:anywhere}.article-body p{margin:12px 0}.article-sources a{color:var(--accent);overflow-wrap:anywhere}.library-search{width:100%;min-height:48px;padding:10px;border:1px solid var(--line);border-radius:12px;background:var(--paper);color:var(--ink)}.library-item{border-top:1px solid var(--line);padding:16px 0}.library-item h3{margin:6px 0}.library-item p{margin:6px 0}.library-item button{margin-top:6px}
 </style>
+
+<style>
+/* 浮動回頂部：小螢幕保留安全區，避免蓋住主要操作按鈕。 */
+.back-to-top{position:fixed;right:max(12px,calc((100vw - 760px)/2 - 82px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:20;display:flex;align-items:center;justify-content:center;gap:5px;min-width:48px;min-height:48px;padding:10px 13px;border:1px solid var(--line);border-radius:999px;background:var(--paper);color:var(--accent);box-shadow:0 6px 22px #0002;font-size:13px;font-weight:700}
+.back-to-top svg{width:18px;height:18px;flex:none}
+@media(max-width:920px){.back-to-top{right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px))}body.has-back-to-top .shell{padding-bottom:88px}}
+@media(max-width:420px){.back-to-top{padding:10px;min-width:48px}.back-to-top span{font-size:12px}}
+</style>
 </head>
 <body>
 <main class="shell">
@@ -18,6 +26,7 @@
 <section class="card" id="screen" aria-label="知識問答遊戲"><div class="loading" role="status">正在載入題庫…</div></section>
 <footer class="footer"><div id="bankStatus" aria-live="polite"></div>每天累積一點知識 · 不限時 · 不需登入<br>題庫依每日知識百科的歷史紀錄整理</footer>
 </main>
+<button id="backToTop" type="button" class="back-to-top" aria-label="回到頁面頂部" title="回到頂部" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg><span>回頂部</span></button>
 <!-- 內建完整題庫：直接雙擊 HTML 或網路更新失敗時，仍可離線遊玩。 -->
 <script id="embedded-bank" type="application/json">{
   "version": 1,
@@ -785,6 +794,20 @@ function result(){
   if(wrong.length){actions.append(button(`錯題重練（${wrong.length} 題）`,'primary wide',()=>start(wrong.map(x=>x.q))));const review=document.getElementById('review');const toggle=button('查看錯題解析','secondary wide',()=>{review.hidden=!review.hidden;toggle.textContent=review.hidden?'查看錯題解析':'收起錯題解析';toggle.setAttribute('aria-expanded',String(!review.hidden));});toggle.setAttribute('aria-expanded','false');actions.append(toggle);game.items.forEach((x,i)=>{if(x.options[game.answers[i]].correct)return;const a=el('article');a.append(el('div','small',`${x.q.category} · ${x.q.date}`),el('h3','',x.q.question),el('p','bad',`你的答案：${x.options[game.answers[i]].text}`),el('p','good',`正確答案：${x.q.options[x.q.correctIndex]}`),el('p','',x.q.explanation));addKnowledgeLink(a,x.q,()=>{result();document.getElementById('review').hidden=false;});review.append(a);});}
   actions.append(button('重新隨機挑戰','secondary wide',()=>start(shuffle(lastPool||pool()).slice(0,amount()))),button('瀏覽知識百科','secondary wide',showLibrary),button('返回遊戲首頁','ghost wide',home));focusHeading(document.getElementById('rank'));
 }
+// 閱讀長篇百科時，向下捲動後才顯示回頂部按鈕；不重載頁面或改變遊戲狀態。
+const backToTop = document.getElementById('backToTop');
+function updateBackToTop(){
+  const visible = window.scrollY > 320;
+  backToTop.hidden = !visible;
+  document.body.classList.toggle('has-back-to-top',visible);
+}
+backToTop.addEventListener('click',()=>{
+  window.scrollTo({top:0,behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});
+});
+window.addEventListener('scroll',updateBackToTop,{passive:true});
+window.addEventListener('resize',updateBackToTop);
+updateBackToTop();
+
 loadBank();
 </script>
 </body>
