@@ -20,7 +20,12 @@
       "summary": "冰的密度低於液態水，所以能浮在水面。",
       "content": "湖面形成冰層後，可以減少下方水體和冷空氣直接交換熱量。這有助於理解冰對水域環境的影響。",
       "status": "公開整理版",
-      "sources": []
+      "sources": [
+        {
+          "title": "USGS：水的密度",
+          "url": "https://www.usgs.gov/water-science-school/science/water-density"
+        }
+      ]
     },
     {
       "id": "K003",
@@ -30,7 +35,12 @@
       "summary": "切開洋蔥會破壞細胞，使刺激性的揮發物形成並釋出。",
       "content": "這些物質接觸眼睛可能引起流淚；先冷藏洋蔥再切，有時能減少刺激。",
       "status": "公開整理版",
-      "sources": []
+      "sources": [
+        {
+          "title": "美國國會圖書館：切洋蔥為何流淚",
+          "url": "https://www.loc.gov/everyday-mysteries/browse-all-questions/item/why-does-chopping-an-onion-make-you-cry/"
+        }
+      ]
     },
     {
       "id": "K004",
@@ -40,7 +50,12 @@
       "summary": "沙漠的主要特徵是降水稀少，而不是炎熱或遍布沙子。",
       "content": "因此即使氣溫很低，降水不足的區域也可能屬於沙漠。南極是理解寒冷沙漠的例子。",
       "status": "公開整理版",
-      "sources": []
+      "sources": [
+        {
+          "title": "英國南極調查局：南極地理",
+          "url": "https://www.bas.ac.uk/about/where-we-work/antarctica/"
+        }
+      ]
     },
     {
       "id": "K005",
@@ -54,6 +69,10 @@
         {
           "title": "題庫原有參考來源",
           "url": "https://science.nasa.gov/moon/viewing-tips/"
+        },
+        {
+          "title": "NASA：月相與天平動",
+          "url": "https://science.nasa.gov/moon/moon-phases/"
         }
       ]
     },
@@ -148,6 +167,10 @@
         {
           "title": "題庫原有參考來源",
           "url": "https://pubmed.ncbi.nlm.nih.gov/25587420/"
+        },
+        {
+          "title": "鳥類磁羅盤與隱花色素研究",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34093230/"
         }
       ]
     },
@@ -159,7 +182,12 @@
       "summary": "程式若未釋放不再使用的記憶體，可能累積占用。",
       "content": "重新啟動可清除程序狀態，暫時改善問題，但要永久解決仍須修正造成洩漏的原因。",
       "status": "公開整理版",
-      "sources": []
+      "sources": [
+        {
+          "title": "Microsoft Learn：記憶體洩漏",
+          "url": "https://learn.microsoft.com/en-us/dotnet/core/diagnostics/debug-memory-leak"
+        }
+      ]
     },
     {
       "id": "K012",
@@ -184,7 +212,12 @@
       "summary": "索引可以減少搜尋資料的成本。",
       "content": "新增或更新資料時可能需要同步維護索引，因此索引也會增加寫入成本。設計時需在查詢速度與維護代價間取捨。",
       "status": "公開整理版",
-      "sources": []
+      "sources": [
+        {
+          "title": "PostgreSQL 官方文件：索引",
+          "url": "https://www.postgresql.org/docs/18/indexes.html"
+        }
+      ]
     },
     {
       "id": "K014",
@@ -244,7 +277,12 @@
       "summary": "偽隨機演算法透過種子產生看似隨機的數列。",
       "content": "涉及安全性的用途需要適合密碼學的安全亂數機制，不應直接使用一般偽隨機函式。",
       "status": "公開整理版",
-      "sources": []
+      "sources": [
+        {
+          "title": "Python 官方文件：偽隨機數",
+          "url": "https://docs.python.org/3/library/random.html"
+        }
+      ]
     },
     {
       "id": "K019",
@@ -254,7 +292,12 @@
       "summary": "有損壓縮捨棄部分原始資訊來減少檔案大小。",
       "content": "反覆進行有損轉碼可能降低品質，因此壓縮後的檔案不一定適合作為唯一原始備份。",
       "status": "公開整理版",
-      "sources": []
+      "sources": [
+        {
+          "title": "美國國會圖書館：JPEG 2000 有損壓縮",
+          "url": "https://wwws.loc.gov/preservation/digital/formats/fdd/fdd000140.shtml"
+        }
+      ]
     },
     {
       "id": "K020",
@@ -264,7 +307,12 @@
       "summary": "快取透過保留常用資料來加快存取。",
       "content": "若原始資料已改變而快取沒有同步更新，使用者可能讀到過期內容。",
       "status": "公開整理版",
-      "sources": []
+      "sources": [
+        {
+          "title": "Cloudflare：快取重新驗證",
+          "url": "https://developers.cloudflare.com/cache/concepts/revalidation/"
+        }
+      ]
     },
     {
       "id": "K021",
@@ -274,7 +322,12 @@
       "summary": "密碼驗證資訊宜以單向雜湊方式儲存，而非保留明文密碼。",
       "content": "應搭配鹽值與專門設計的慢速密碼雜湊函式。鹽值使相同密碼的儲存結果也可不同。",
       "status": "公開整理版",
-      "sources": []
+      "sources": [
+        {
+          "title": "OWASP：密碼儲存",
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html"
+        }
+      ]
     },
     {
       "id": "K022",
@@ -473,6 +526,10 @@
         {
           "title": "Shepard 1964 原始論文",
           "url": "https://doi.org/10.1121/1.1919362"
+        },
+        {
+          "title": "英屬哥倫比亞大學：謝巴德音",
+          "url": "https://www.cs.ubc.ca/labs/imager/contributions/flinn/Illusions/ST/st.html"
         }
       ]
     },
@@ -535,6 +592,10 @@
         {
           "title": "聖路易聯邦準備銀行",
           "url": "https://www.stlouisfed.org/publications/page-one-economics/2013/11/01/the-global-economy-its-a-small-world-after-all"
+        },
+        {
+          "title": "聖路易聯邦準備銀行：比較利益",
+          "url": "https://www.stlouisfed.org/open-vault/2024/mar/international-trade-benefits-risks"
         }
       ]
     },
@@ -579,7 +640,12 @@
       "summary": "鼻腔兩側黏膜會交替充血與消退，造成兩側通氣量週期性變化。",
       "content": "因此即使沒有感冒，也可能感覺一側鼻孔比較通暢。",
       "status": "公開整理版",
-      "sources": []
+      "sources": [
+        {
+          "title": "鼻週期生理研究",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/609283/"
+        }
+      ]
     },
     {
       "id": "K045",
@@ -601,6 +667,10 @@
         {
           "title": "Neuroscience：The Semicircular Canals",
           "url": "https://www.ncbi.nlm.nih.gov/books/NBK10863/"
+        },
+        {
+          "title": "NCBI Bookshelf：前庭系統生理",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK532978/?report=classic"
         }
       ]
     },
@@ -612,7 +682,12 @@
       "summary": "現代全程馬拉松的標準距離為42.195公里。",
       "content": "目前百科僅確認此歷史知識點，其他沿革尚待補登。",
       "status": "歷史摘要",
-      "sources": []
+      "sources": [
+        {
+          "title": "世界田徑總會：馬拉松",
+          "url": "https://worldathletics.org/disciplines/road-running-event/marathon"
+        }
+      ]
     },
     {
       "id": "K047",
@@ -658,7 +733,7 @@
       "category": "文化與語言",
       "date": "2026-12-17",
       "summary": "古人養貓除了捕鼠，也將牠們視為生活中的陪伴者，並依毛色與花紋取文學性的雅稱。",
-      "content": "狸奴：家貓的親暱稱呼，不限毛色。\n烏雲蓋雪：黑背、白腹、白腿爪。\n踏雪：黑身白足；「踏雪尋梅」完整名稱的古籍依據尚待查證。\n金被銀床：黃身白腹。\n雪裡拖槍：白身黑尾。\n垂珠：黑身、尾尖一點白。\n金簪插銀瓶：白身黃尾。\n掛印拖槍：白身黑尾，額頭另有黑斑。\n宋代有聘貓、納貓習俗，有時以鹽或魚為禮。陸游《贈貓》記述以鹽聘貓，《十一月四日風雨大作》有「溪柴火軟蠻氈暖，我與狸奴不出門」。這些雅稱並非現代品種或毛色的統一標準。",
+      "content": "狸奴：家貓的親暱稱呼，不限毛色。\n烏雲蓋雪：黑背、白腹、白腿爪。\n踏雪尋梅：古籍記載僅四足白色的情況；黑身白足為例，純黃身白爪亦有同樣稱呼。此名稱已核對《貓苑》卷上毛色條目。\n金被銀床：黃身白腹。\n雪裡拖槍：白身黑尾。\n垂珠：黑身、尾尖一點白。\n金簪插銀瓶：白身黃尾。\n掛印拖槍：白身黑尾，額頭另有黑斑。\n宋代有聘貓、納貓習俗，有時以鹽或魚為禮。陸游《贈貓》記述以鹽聘貓，《十一月四日風雨大作》有「溪柴火軟蠻氈暖，我與狸奴不出門」。這些雅稱並非現代品種或毛色的統一標準。",
       "status": "公開整理版",
       "sources": [
         {
