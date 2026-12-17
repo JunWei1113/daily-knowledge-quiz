@@ -28,7 +28,8 @@
       ],
       "correctIndex": 0,
       "explanation": "冰的密度低於液態水，因此能浮在水面。",
-      "knowledgeId": "K002"
+      "knowledgeId": "K002",
+      "detailedExplanation": "相同質量的水結冰時，分子排列成較疏鬆的晶體結構，體積變大，因而平均密度下降。在液態水中，密度較低的冰會受到足夠浮力而漂浮。這也解釋了為何湖泊通常先由水面開始結冰，而非冰塊全部沉底。"
     },
     {
       "id": "q003",
@@ -42,7 +43,8 @@
       ],
       "correctIndex": 0,
       "explanation": "切開洋蔥會破壞細胞並釋出刺激物，冷藏後切可減少刺激。",
-      "knowledgeId": "K003"
+      "knowledgeId": "K003",
+      "detailedExplanation": "完整洋蔥的細胞將不同物質分隔開來；切開後，酵素與其他成分接觸，產生會逸散到空氣中的刺激物。刺激物接觸眼睛時，身體會增加淚液以沖淡刺激。這並非洋蔥本身含有大量眼淚，也不是切刀摩擦的熱量直接造成。"
     },
     {
       "id": "q004",
@@ -56,7 +58,8 @@
       ],
       "correctIndex": 0,
       "explanation": "沙漠主要以降水稀少定義，不是以溫度或沙子定義。",
-      "knowledgeId": "K004"
+      "knowledgeId": "K004",
+      "detailedExplanation": "沙漠的判定重點是降水量低，而不是氣溫。南極雖然保存大量冰雪，但內陸每年新增的降水非常少；長期累積的冰層與當地一年能取得多少水分是兩回事，因此寒冷地區也可能是沙漠。"
     },
     {
       "id": "q005",
@@ -70,7 +73,8 @@
       ],
       "correctIndex": 0,
       "explanation": "月球自轉週期與繞行地球的週期相同。",
-      "knowledgeId": "K005"
+      "knowledgeId": "K005",
+      "detailedExplanation": "潮汐鎖定不是月球停止自轉。月球繞地球一圈，同時相對遠方恆星自轉一圈，才能持續以近似同一面朝向地球。如果完全不自轉，繞行一周時地球反而會看到月球各個方向。"
     },
     {
       "id": "q006",
@@ -84,7 +88,8 @@
       ],
       "correctIndex": 0,
       "explanation": "水分、溫度等因素都會影響年輪，研究者透過多棵樹交叉定年。",
-      "knowledgeId": "K006"
+      "knowledgeId": "K006",
+      "detailedExplanation": "一圈較窄的年輪可能與水分不足有關，也可能受到溫度、局部環境等影響。研究者要比較多棵樹的生長序列，建立可靠的年份對應，再配合其他證據推測過去氣候。不能把單一窄輪直接當成某年必然乾旱的證明。"
     },
     {
       "id": "q007",
@@ -98,7 +103,8 @@
       ],
       "correctIndex": 0,
       "explanation": "侵蝕較快的河流可能突破分水嶺，使另一條河流上游改變流向。",
-      "knowledgeId": "K007"
+      "knowledgeId": "K007",
+      "detailedExplanation": "分水嶺原本把降水分配到不同河川。如果其中一條河流的侵蝕逐漸向上游推進，可能截取鄰近河流的集水區，使部分水流改走另一河道。這是流域邊界與排水網路的重組，不只是河水在原河道中暫時變多。"
     },
     {
       "id": "q008",
@@ -112,7 +118,8 @@
       ],
       "correctIndex": 0,
       "explanation": "章魚有兩顆鰓心及一顆體心，以含銅的血藍蛋白運送氧氣。",
-      "knowledgeId": "K008"
+      "knowledgeId": "K008",
+      "detailedExplanation": "章魚的三顆心臟分工不同：一對鰓心將缺氧血液送往鰓進行氣體交換，另一顆體心負責把含氧血液輸送到身體其他部位。因此不是三顆心臟同時負責完全相同的循環工作。"
     },
     {
       "id": "q009",
@@ -140,7 +147,8 @@
       ],
       "correctIndex": 0,
       "explanation": "候鳥能利用磁場資訊，並結合星光、太陽及地標導航。",
-      "knowledgeId": "K010"
+      "knowledgeId": "K010",
+      "detailedExplanation": "候鳥導航通常是多種線索的整合。地球磁場提供方向資訊；部分鳥類也會利用日光、星光及地景等訊號。磁感應是一種感覺能力，不表示鳥類不必學習路線或只依靠單一羅盤。"
     },
     {
       "id": "q011",
@@ -154,7 +162,8 @@
       ],
       "correctIndex": 0,
       "explanation": "重啟可暫時清除程序狀態，但未修正洩漏根因。",
-      "knowledgeId": "K011"
+      "knowledgeId": "K011",
+      "detailedExplanation": "記憶體洩漏是程式持續保留原本已不需要的記憶體資源。程序結束再啟動後，先前占用的程序記憶體通常可被回收，所以重開機可能暫時恢復正常。但如果造成洩漏的程式錯誤沒有修正，執行一段時間後仍可能再度發生。"
     },
     {
       "id": "q012",
@@ -182,7 +191,8 @@
       ],
       "correctIndex": 0,
       "explanation": "索引降低搜尋成本，但新增或更新資料時可能需同步維護索引。",
-      "knowledgeId": "K013"
+      "knowledgeId": "K013",
+      "detailedExplanation": "索引讓資料庫能透過較有組織的結構定位資料，而不是每次都逐列搜尋。然而資料新增、修改或刪除時，相關索引也可能必須調整。索引不是越多越好，應根據常用查詢與寫入頻率評估。"
     },
     {
       "id": "q014",
@@ -196,7 +206,8 @@
       ],
       "correctIndex": 0,
       "explanation": "TLS保護傳輸機密性與完整性，憑證協助驗證伺服器身分。",
-      "knowledgeId": "K014"
+      "knowledgeId": "K014",
+      "detailedExplanation": "HTTPS是在HTTP通訊上使用TLS。TLS讓傳輸中的資料受到加密與完整性保護，並能透過憑證驗證伺服器身分。FTP是檔案傳輸協定，DHCP則負責網路設定分配，都不是HTTPS的安全傳輸協定。"
     },
     {
       "id": "q015",
@@ -210,7 +221,8 @@
       ],
       "correctIndex": 0,
       "explanation": "錯誤更正機制可復原部分受損資料，容錯能力依版本及等級而異。",
-      "knowledgeId": "K015"
+      "knowledgeId": "K015",
+      "detailedExplanation": "QR Code會額外編入供錯誤更正使用的資料。掃描器即使遇到部分污損，也可能利用剩餘資訊推算原本的資料。能修復的範圍有限，若破壞太嚴重或定位困難，仍可能無法讀取。"
     },
     {
       "id": "q016",
@@ -252,7 +264,8 @@
       ],
       "correctIndex": 0,
       "explanation": "偽隨機演算法由種子產生看似隨機的序列，資安用途需安全亂數機制。",
-      "knowledgeId": "K018"
+      "knowledgeId": "K018",
+      "detailedExplanation": "偽隨機產生器依演算法與內部狀態輸出數值序列；在相同實作及相同初始種子下，通常可以重現序列。這對模擬、測試很有用，但一般偽隨機機制不適合直接產生安全憑證或密碼，這類用途需要密碼學安全亂數。"
     },
     {
       "id": "q019",
@@ -266,7 +279,8 @@
       ],
       "correctIndex": 0,
       "explanation": "有損壓縮捨棄部分資訊，重複轉碼可能降低品質。",
-      "knowledgeId": "K019"
+      "knowledgeId": "K019",
+      "detailedExplanation": "有損壓縮會捨棄部分細節以縮小資料量，因此解碼後不一定能還原原始檔案。和無損壓縮不同，反覆將已壓縮的內容再做有損編碼可能累積失真；需要保留原始品質時，應保留原檔。"
     },
     {
       "id": "q020",
@@ -280,7 +294,8 @@
       ],
       "correctIndex": 0,
       "explanation": "快取保存常用資料加快存取，但需處理過期問題。",
-      "knowledgeId": "K020"
+      "knowledgeId": "K020",
+      "detailedExplanation": "快取將已取得的資料暫時保存，讓下一次讀取可以避開較慢的來源。然而來源若已更新，舊快取可能仍被使用。設定有效期限、重新驗證或失效策略，都是處理速度與資料新鮮度取捨的方式。"
     },
     {
       "id": "q021",
@@ -294,7 +309,8 @@
       ],
       "correctIndex": 0,
       "explanation": "密碼雜湊利用單向函數，並應搭配鹽值與專用慢速雜湊。",
-      "knowledgeId": "K021"
+      "knowledgeId": "K021",
+      "detailedExplanation": "密碼儲存應採用為密碼設計的雜湊函式，配合每個密碼的鹽值與適當運算成本。鹽值可避免相同密碼直接對應相同儲存結果，較高的運算成本則使大量猜測更加耗時。這不是單純把密碼加密後再解密，而是比對驗證結果。"
     },
     {
       "id": "q022",
@@ -392,7 +408,8 @@
       ],
       "correctIndex": 0,
       "explanation": "梅納反應形成褐色色素與香氣分子，與不一定需要胺基酸的焦糖化不同。",
-      "knowledgeId": "K028"
+      "knowledgeId": "K028",
+      "detailedExplanation": "梅納反應由還原糖與含胺基的物質反應，會形成許多不同的香氣成分及褐色產物。它與烤吐司、煎肉等食物的表面褐變相關；並非所有褐色或香味都由同一反應造成。溫度、水分及酸鹼值也會影響反應結果。"
     },
     {
       "id": "q029",
@@ -420,7 +437,8 @@
       ],
       "correctIndex": 0,
       "explanation": "結繩利用結的種類、位置與數量記錄十進位數值，部分非數字內容仍未完全解讀。",
-      "knowledgeId": "K030"
+      "knowledgeId": "K030",
+      "detailedExplanation": "印加結繩以繩索上的結及其位置等特徵記錄資料，在行政管理上能保存人口或物資數量。它不必依賴紙張與書寫文字即可傳遞數量資訊；部分非數字記錄的含義仍在研究中，不能假定所有結繩都已被完整解讀。"
     },
     {
       "id": "q031",
@@ -476,7 +494,8 @@
       ],
       "correctIndex": 0,
       "explanation": "分散學習時間並重新提取記憶，通常比同樣時間集中學習更有利於長期記憶。",
-      "knowledgeId": "K034"
+      "knowledgeId": "K034",
+      "detailedExplanation": "同樣的學習總時間分散到數個時段，通常比一次集中學習更有利於長期記憶。例如把30分鐘分成三天各10分鐘，讓每次學習都需要重新回想內容。但三天不是普遍最佳間隔，還須依目標保留時間與學習內容調整。"
     },
     {
       "id": "q035",
@@ -518,7 +537,8 @@
       ],
       "correctIndex": 0,
       "explanation": "相隔八度的頻率疊加，高頻逐漸減弱、低頻逐漸增強，形成循環上升的錯覺。",
-      "knowledgeId": "K037"
+      "knowledgeId": "K037",
+      "detailedExplanation": "謝巴德音將多個相隔八度的頻率疊在一起，讓人主要注意到相鄰音高的上升。當高音逐漸淡出、低音逐漸進入時，整體頻率分布會循環，而不是讓物理頻率真的無限增加。這是音高感知與實際頻譜之間的差異。"
     },
     {
       "id": "q038",
@@ -574,7 +594,8 @@
       ],
       "correctIndex": 0,
       "explanation": "即使一方所有工作都做得較快，雙方仍可能透過各自機會成本較低的工作分工。",
-      "knowledgeId": "K041"
+      "knowledgeId": "K041",
+      "detailedExplanation": "比較利益衡量為了生產一種商品而放棄另一種商品的代價。在百科例子中，甲做一份餐點要放棄兩杯飲料，乙只需放棄一杯。即使甲兩種產品都做得更快，乙做餐點的相對成本仍較低，因此分工可能讓雙方獲益。"
     },
     {
       "id": "q042",
@@ -602,7 +623,8 @@
       ],
       "correctIndex": 0,
       "explanation": "七日猶豫期不是任意試用期，部分商品符合法定條件時存在例外。",
-      "knowledgeId": "K043"
+      "knowledgeId": "K043",
+      "detailedExplanation": "七日解除權的設計是為了補償通訊或訪問交易中消費者無法在一般情況下充分檢視商品或考慮交易的限制。它不是無條件把所有商品使用七天的權利；必要檢查、法定例外與告知義務都應分別判斷。"
     },
     {
       "id": "q044",
@@ -616,7 +638,8 @@
       ],
       "correctIndex": 0,
       "explanation": "鼻腔兩側黏膜交替充血與消退，使通氣量週期性變化。",
-      "knowledgeId": "K044"
+      "knowledgeId": "K044",
+      "detailedExplanation": "鼻週期是鼻腔左右兩側通氣阻力隨時間變化的生理現象。一側黏膜充血時，另一側可能較通暢，之後兩側狀態可能互換。這可以出現在健康的人身上，不必然代表感冒或鼻腔病變；持續異常阻塞則不能只用鼻週期解釋。"
     },
     {
       "id": "q045",
@@ -630,7 +653,8 @@
       ],
       "correctIndex": 0,
       "explanation": "內耳半規管的內淋巴液短暫流動，使大腦接收到旋轉訊號。",
-      "knowledgeId": "K045"
+      "knowledgeId": "K045",
+      "detailedExplanation": "頭部開始旋轉或突然停下時，半規管內液體因慣性與管壁產生相對運動，刺激感覺毛細胞。當人已停止轉動，前庭仍可能短暫傳來運動訊號，因此會感覺世界繼續旋轉。這和視覺或身體實際仍在旋轉不同。"
     },
     {
       "id": "q046",
@@ -644,7 +668,8 @@
       ],
       "correctIndex": 0,
       "explanation": "現代全程馬拉松的標準距離為42.195公里。",
-      "knowledgeId": "K046"
+      "knowledgeId": "K046",
+      "detailedExplanation": "現代全程馬拉松的標準距離為42.195公里，也就是42公里再加195公尺。40公里與45公里都不是標準全馬距離；賽事名稱或早期歷史距離也不能取代現行標準。"
     },
     {
       "id": "q047",
@@ -674,7 +699,8 @@
       "correctIndex": 1,
       "explanation": "光傳播需要時間，恆星也並非自古就在發光。宇宙的年齡有限，限制了有多少光能在此刻抵達我們；宇宙膨脹造成的紅移也讓部分光線離開可見光範圍。",
       "sourceUrl": "https://starchild.gsfc.nasa.gov/docs/StarChild/questions/question52.html",
-      "knowledgeId": "K048"
+      "knowledgeId": "K048",
+      "detailedExplanation": "若宇宙永恆、靜止且各方向都有無限延伸的恆星，夜空理應十分明亮。然而光速有限，宇宙的年齡與恆星發光的歷史也有限，遠處光線未必已抵達。宇宙膨脹造成的紅移進一步影響可見光亮度。夜空黑暗並不單獨證明整個宇宙空間大小有限。"
     },
     {
       "id": "q049",
@@ -689,7 +715,8 @@
       "correctIndex": 1,
       "explanation": "狸奴是古代對貓的稱呼，並非特定毛色或品種。",
       "sourceUrl": "https://www.shidianguji.com/zh/book/CADAL02035808/chapter/1l7l4yva9iyhy",
-      "knowledgeId": "K049"
+      "knowledgeId": "K049",
+      "detailedExplanation": "狸奴是古人對家貓的稱呼，陸游在詩中也以此稱呼與自己相伴的貓。它不是毛色名稱，黑貓、白貓或其他花色的家貓都可能被稱為狸奴。這反映養貓除了捕鼠外，也有日常陪伴的意義。"
     },
     {
       "id": "q050",
@@ -704,7 +731,8 @@
       "correctIndex": 0,
       "explanation": "《貓苑》以黑背、白腹與白色腿爪描述這種毛色組合。",
       "sourceUrl": "https://www.shidianguji.com/zh/book/CADAL02035808/chapter/1l7l4yva9iyhy",
-      "knowledgeId": "K049"
+      "knowledgeId": "K049",
+      "detailedExplanation": "《貓苑》對烏雲蓋雪的描述包含黑色背部及白色腹部、腿與爪。若只有四足為白色，古籍另有踏雪尋梅的稱呼。因此不能只看到四隻白腳，就直接把所有這種貓都稱為烏雲蓋雪。"
     },
     {
       "id": "q051",
@@ -719,7 +747,8 @@
       "correctIndex": 2,
       "explanation": "金與銀分別形容黃色身體與白色腹部。",
       "sourceUrl": "https://www.shidianguji.com/zh/book/CADAL02035808/chapter/1l7l4yva9iyhy",
-      "knowledgeId": "K049"
+      "knowledgeId": "K049",
+      "detailedExplanation": "金被銀床的命名以金、銀比喻黃與白。《貓苑》記載的是黃色身體與白色腹部的組合，而不是白身黃尾；後者另有金簪插銀瓶的稱呼。"
     },
     {
       "id": "q052",
@@ -734,7 +763,8 @@
       "correctIndex": 1,
       "explanation": "白色身體如雪，黑色尾巴如拖在身後的長槍。",
       "sourceUrl": "https://www.shidianguji.com/zh/book/CADAL02035808/chapter/1l7l4yva9iyhy",
-      "knowledgeId": "K049"
+      "knowledgeId": "K049",
+      "detailedExplanation": "雪裡拖槍指白色身體搭配黑色尾巴，像在雪地上拖著一支深色長槍。如果額頭還另有一團黑斑，古籍有掛印拖槍這個較精確的稱呼。這些名稱是歷史毛色雅稱，不是現代貓品種。"
     },
     {
       "id": "q053",
@@ -749,7 +779,8 @@
       "correctIndex": 0,
       "explanation": "垂珠指黑身而尾端有一小點白色的貓。",
       "sourceUrl": "https://www.shidianguji.com/zh/book/CADAL02035808/chapter/1l7l4yva9iyhy",
-      "knowledgeId": "K049"
+      "knowledgeId": "K049",
+      "detailedExplanation": "垂珠的辨識重點不是整條尾巴都是白色，而是黑色身體的尾巴尖端有一點白毛，如同尾端垂著一顆珠子。整條尾巴皆白則是另一種毛色描述。"
     },
     {
       "id": "q054",
@@ -764,7 +795,8 @@
       "correctIndex": 2,
       "explanation": "黃色尾巴與白色身體構成金簪與銀瓶的比喻。",
       "sourceUrl": "https://www.shidianguji.com/zh/book/CADAL02035808/chapter/1l7l4yva9iyhy",
-      "knowledgeId": "K049"
+      "knowledgeId": "K049",
+      "detailedExplanation": "金簪插銀瓶中的金簪比喻黃色尾巴，銀瓶比喻白色身體。它和金被銀床不同，後者是黃身白腹；判斷這類名稱時，除了顏色，也要看毛色所在的位置。"
     },
     {
       "id": "q055",
@@ -779,7 +811,8 @@
       "correctIndex": 1,
       "explanation": "額頭黑斑被比作印記，黑尾則比作拖槍，與單純白身黑尾的雪裡拖槍有別。",
       "sourceUrl": "https://www.shidianguji.com/zh/book/CADAL02035808/chapter/1l7l4yva9iyhy",
-      "knowledgeId": "K049"
+      "knowledgeId": "K049",
+      "detailedExplanation": "掛印拖槍除了白身、黑尾，還必須注意額頭上的黑斑；黑斑像印記，尾巴像拖著的槍。若沒有額頭黑斑，單純白身黑尾通常對應雪裡拖槍。"
     },
     {
       "id": "q056",
@@ -794,7 +827,8 @@
       "correctIndex": 0,
       "explanation": "宋人有以禮物迎接貓咪的習俗，稱為聘貓或納貓。",
       "sourceUrl": "https://www.expo-museum.cn/sbbwg/n281/n282/n330/n331/u1ai27540.html",
-      "knowledgeId": "K049"
+      "knowledgeId": "K049",
+      "detailedExplanation": "宋代部分人迎接貓咪時會準備聘禮，並以聘貓或納貓形容這種習俗。陸游曾留下以鹽迎貓的相關詩作，顯示古人也可能認真看待新貓加入家庭的過程，而非僅把貓當捕鼠工具。"
     },
     {
       "id": "q057",
@@ -809,7 +843,8 @@
       "correctIndex": 2,
       "explanation": "陸游的詩歌記錄了自己與貓相伴的日常。",
       "sourceUrl": "https://zh.wikisource.org/zh-hant/十一月四日風雨大作",
-      "knowledgeId": "K049"
+      "knowledgeId": "K049",
+      "detailedExplanation": "陸游的《十一月四日風雨大作》其一提到與狸奴相伴、不出家門，呈現風雨天裡與貓共處的生活片段。這是詩人愛貓的文字線索，也能幫助理解狸奴在古代日常語境中的含義。"
     },
     {
       "id": "q058",
@@ -824,7 +859,8 @@
       "correctIndex": 1,
       "explanation": "章魚使用含銅的血藍蛋白運送氧氣，與人類主要使用血紅蛋白不同。",
       "sourceUrl": "https://ocean.si.edu/ocean-life/invertebrates/octopuses-squids-and-relatives",
-      "knowledgeId": "K008"
+      "knowledgeId": "K008",
+      "detailedExplanation": "章魚的氧氣運輸主要依靠含銅的血藍蛋白，結合氧氣後呈藍色；人類則主要以含鐵的血紅蛋白運送氧氣。血液顏色不同與運氧分子的性質有關，不表示章魚不需要氧氣。"
     },
     {
       "id": "q059",
@@ -839,7 +875,8 @@
       "correctIndex": 0,
       "explanation": "樹木可能留下火災造成的傷痕，研究者可利用年輪估計過往火災發生時間。",
       "sourceUrl": "https://www.usgs.gov/programs/climate-research-and-development-program/news/value-tree-rings-a-natural-history-a",
-      "knowledgeId": "K006"
+      "knowledgeId": "K006",
+      "detailedExplanation": "森林火災可能在存活樹木上留下焦痕及後續生長變化。研究者將這些傷痕與年輪年代對應，可推測某些歷史火災發生的時間；這與利用年輪寬度推估氣候是不同的研究用途。"
     },
     {
       "id": "q060",
@@ -854,7 +891,8 @@
       "correctIndex": 2,
       "explanation": "交叉定年比對不同樹木的生長模式，有助避免將缺輪或假輪誤判為正確年份。",
       "sourceUrl": "https://www.usgs.gov/programs/climate-research-and-development-program/news/value-tree-rings-a-natural-history-a",
-      "knowledgeId": "K006"
+      "knowledgeId": "K006",
+      "detailedExplanation": "交叉定年把多棵樹的年輪寬窄模式相互比對，以找出共通的生長序列。若單棵樹某年缺輪或出現假輪，其他樣本可能協助辨認，降低年份對錯一格的風險。"
     },
     {
       "id": "q061",
@@ -869,7 +907,8 @@
       "correctIndex": 1,
       "explanation": "月球天平動使地球觀察者在不同時間能見到略有差異的月面邊緣。",
       "sourceUrl": "https://science.nasa.gov/moon/viewing-tips/",
-      "knowledgeId": "K005"
+      "knowledgeId": "K005",
+      "detailedExplanation": "月球雖然處於同步自轉狀態，從地球看到的月面仍會因軌道運動與觀測幾何而略有改變。這種看起來像搖擺的現象叫天平動，讓我們在不同時刻看見一些原本位於月面邊緣的區域。"
     },
     {
       "id": "q062",
@@ -884,7 +923,8 @@
       "correctIndex": 0,
       "explanation": "宇宙微波背景來自早期宇宙，主要位於微波波段，無法由人眼直接看見。",
       "sourceUrl": "https://science.nasa.gov/solar-system/skywatching/night-sky-network/looking-beyond-the-stars-septembers-night-sky-notes/",
-      "knowledgeId": "K048"
+      "knowledgeId": "K048",
+      "detailedExplanation": "宇宙微波背景是早期宇宙留下、如今遍及天空的電磁輻射。由於其主要波段是人眼看不到的微波，夜空在可見光中很暗，不代表天空完全沒有其他波段的輻射。"
     },
     {
       "id": "q063",
@@ -899,7 +939,8 @@
       "correctIndex": 2,
       "explanation": "隱花色素與自由基對反應是鳥類磁感應的研究假說，完整機制仍有待確認。",
       "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8171495/",
-      "knowledgeId": "K010"
+      "knowledgeId": "K010",
+      "detailedExplanation": "隱花色素是鳥類磁感應研究中受到關注的感光蛋白。研究假說認為，它相關的自由基對反應可能受到地球磁場影響，進而提供方向線索。這是具研究支持的可能機制，但尚不能把所有磁感應細節視為已確定。"
     },
     {
       "id": "q064",
@@ -914,7 +955,8 @@
       "correctIndex": 1,
       "explanation": "鳥類的磁傾角羅盤能利用磁力線相對水平面的角度等線索導航。",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/25587420/",
-      "knowledgeId": "K010"
+      "knowledgeId": "K010",
+      "detailedExplanation": "磁場傾角是磁力線相對水平面的角度。許多鳥類的磁羅盤能利用磁力線傾斜的方向，而不是像一般指南針那樣只依賴磁場極性。鳥類還可能結合其他線索完成導航。"
     },
     {
       "id": "q065",
@@ -929,7 +971,8 @@
       "correctIndex": 0,
       "explanation": "衛星運動與所在重力環境使時鐘速率和地面不同，GPS需校正相關相對論效應。",
       "sourceUrl": "https://www.nist.gov/atomic-clocks/a-powerful-tool-for-science/putting-einstein-test",
-      "knowledgeId": "K012"
+      "knowledgeId": "K012",
+      "detailedExplanation": "GPS定位高度仰賴衛星時鐘。衛星高速運動與較弱的重力環境，分別造成不同的相對論時間效應；若不校正，時鐘誤差會累積並影響定位。這是相對論在日常科技中的實際應用。"
     },
     {
       "id": "q066",
@@ -944,7 +987,8 @@
       "correctIndex": 2,
       "explanation": "瀏覽器可透過可信憑證驗證伺服器身分，降低冒充網站的風險。",
       "sourceUrl": "https://developer.mozilla.org/en-US/docs/Web/Security/Defenses/Transport_Layer_Security",
-      "knowledgeId": "K014"
+      "knowledgeId": "K014",
+      "detailedExplanation": "伺服器憑證將公開金鑰與網站身分綁定，瀏覽器可利用可信的憑證驗證機制判斷所連線的伺服器是否符合預期網域。這和通訊加密是相關但不同的安全目的；憑證本身也不保證網站內容全部真實。"
     },
     {
       "id": "q067",
@@ -959,7 +1003,8 @@
       "correctIndex": 1,
       "explanation": "較高的錯誤更正等級能復原更多受損資料，但需要更多冗餘資訊。",
       "sourceUrl": "https://www.qrcode.com/en/about/error_correction.html",
-      "knowledgeId": "K015"
+      "knowledgeId": "K015",
+      "detailedExplanation": "較高的QR Code錯誤更正等級需要配置更多冗餘資料，使讀取時能修復較多受損資訊。代價是在相同容量與其他條件下，需要留出較多空間給錯誤更正，並不是無成本地提高容錯。"
     },
     {
       "id": "q068",
@@ -974,7 +1019,8 @@
       "correctIndex": 0,
       "explanation": "結繩上的結與位置可依十進位數位表達數量。",
       "sourceUrl": "https://www.nist.gov/nist-museum/standardizing-empire",
-      "knowledgeId": "K030"
+      "knowledgeId": "K030",
+      "detailedExplanation": "印加結繩的數字記錄使用十進位概念，繩結的位置可對應不同數位，結的樣式與數量則協助表示數值。它與現代紙上用數字和位值記數的方式不同，但同樣可利用十進位組織數量。"
     },
     {
       "id": "q069",
@@ -989,7 +1035,8 @@
       "correctIndex": 2,
       "explanation": "研究者也觀察繩索顏色、編捻與附接方式，這些特徵可能有額外意義。",
       "sourceUrl": "https://www.nist.gov/nist-museum/standardizing-empire",
-      "knowledgeId": "K030"
+      "knowledgeId": "K030",
+      "detailedExplanation": "除了結的數量和位置，繩子本身的顏色、捻向或連接方式也可能帶有資訊。研究者會同時觀察這些特徵，嘗試理解記錄的類別或意義，但並非所有非數字訊息都已解讀。"
     },
     {
       "id": "q070",
@@ -1004,7 +1051,8 @@
       "correctIndex": 1,
       "explanation": "橢圓囊與球囊屬於耳石器官，可感知頭部相對重力的方向及直線運動。",
       "sourceUrl": "https://www.nidcd.nih.gov/health/balance-disorders",
-      "knowledgeId": "K045"
+      "knowledgeId": "K045",
+      "detailedExplanation": "橢圓囊和球囊是前庭系統的耳石器官。頭部受到重力或直線加速度時，耳石相關構造的位移會刺激感覺細胞，讓大腦獲得運動與姿勢線索。旋轉的感測則主要由半規管負責。"
     },
     {
       "id": "q071",
@@ -1019,7 +1067,8 @@
       "correctIndex": 0,
       "explanation": "脫落的耳石進入半規管後，可干擾頭部旋轉感測並引發姿勢相關眩暈。",
       "sourceUrl": "https://www.nidcd.nih.gov/health/balance-disorders",
-      "knowledgeId": "K045"
+      "knowledgeId": "K045",
+      "detailedExplanation": "當原本位於耳石器官的微小耳石顆粒脫落進入半規管，可能在頭位改變時干擾液體及感覺構造的正常反應，造成短暫的姿勢性眩暈。這是良性陣發性姿勢性眩暈的常見機制，不等同於所有頭暈都由耳石造成。"
     },
     {
       "id": "q072",
@@ -1034,7 +1083,8 @@
       "correctIndex": 2,
       "explanation": "耳石是細小的碳酸鈣顆粒，參與重力及加速度的感測。",
       "sourceUrl": "https://www.nidcd.nih.gov/health/balance-disorders",
-      "knowledgeId": "K045"
+      "knowledgeId": "K045",
+      "detailedExplanation": "耳石是細小的碳酸鈣結晶，其質量有助耳石器官在重力或直線加速度作用下產生可感測的位移。它們不是普通食鹽結晶，也不是提供能量的葡萄糖。"
     },
     {
       "id": "q073",
@@ -1049,7 +1099,8 @@
       "correctIndex": 1,
       "explanation": "在符合適用條件時，可於收受商品或服務後七日內退回商品或以書面通知解除契約，不需說明理由。",
       "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=j0170001",
-      "knowledgeId": "K043"
+      "knowledgeId": "K043",
+      "detailedExplanation": "在符合台灣消費者保護法第19條適用條件時，消費者可在法定期間內以退回商品或書面通知的方式解除契約，不必先說明理由。通訊交易合理例外及個別情況仍須依規定判斷。"
     },
     {
       "id": "q074",
@@ -1064,7 +1115,8 @@
       "correctIndex": 0,
       "explanation": "客製化給付屬法定合理例外之一，業者須符合相關規定及告知條件。",
       "sourceUrl": "https://cpc.ey.gov.tw/Page/4432D6D5FA6677B9/68d2a0cd-6f61-4e46-80e0-cba38adc776f",
-      "knowledgeId": "K043"
+      "knowledgeId": "K043",
+      "detailedExplanation": "依消費者要求製作的客製化給付，是通訊交易解除權合理例外的類型之一。但仍須符合相關法定條件及業者告知要求；不能只因商品價格較低、限量或店家自行宣稱不退貨，就認定當然排除法定解除權。"
     },
     {
       "id": "q075",
@@ -1094,7 +1146,8 @@
       "correctIndex": 1,
       "explanation": "典型謝巴德音階經過十二個半音後頻率成分及其振幅排列回到起點，但聽感仍像持續上升。",
       "sourceUrl": "https://www.cs.cmu.edu/~15322/book/ch15/07.html",
-      "knowledgeId": "K037"
+      "knowledgeId": "K037",
+      "detailedExplanation": "典型謝巴德音階以半音依序移動，十二個半音後回到相同的音級及頻譜安排。由於每一步附近的頻率成分仍呈現上升線索，聽者可能感覺音高不斷攀升，即使物理訊號已循環。"
     },
     {
       "id": "q077",
@@ -1109,7 +1162,88 @@
       "correctIndex": 0,
       "explanation": "研究指出適合的學習間隔會受到希望保留記憶多久的影響，並非固定公式。",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/16719566/",
-      "knowledgeId": "K034"
+      "knowledgeId": "K034",
+      "detailedExplanation": "間隔學習的研究指出，最有利的複習間隔會受目標保留時間影響。若希望在更久以後仍記得，適當的間隔通常也可能增加。因此不能把某一固定複習間隔當成所有內容與所有考試期限的最佳公式。"
+    },
+    {
+      "id": "q078",
+      "category": "文化與語言",
+      "date": "2026-12-17",
+      "question": "《貓苑》記載，黑身的貓若僅四足為白色，而非白腹白腿，稱為什麼？",
+      "options": [
+        "金被銀床",
+        "踏雪尋梅",
+        "烏雲蓋雪"
+      ],
+      "correctIndex": 1,
+      "explanation": "《貓苑》將僅四足白色的毛色稱為踏雪尋梅。",
+      "knowledgeId": "K049",
+      "detailedExplanation": "古籍把僅四足潔白的情況與烏雲蓋雪區分開來；烏雲蓋雪另有白腹及白腿等特徵。踏雪尋梅是歷史毛色雅稱，而不是現代品種；古籍也提及黃色身體配白爪的對應情況。",
+      "sourceUrl": "https://www.shidianguji.com/zh/book/CADAL02035808/chapter/1l7l4yva9iyhy"
+    },
+    {
+      "id": "q079",
+      "category": "科學、自然與地理",
+      "date": "2026-12-12",
+      "question": "河流襲奪可能對淡水魚的分布造成什麼影響？",
+      "options": [
+        "使所有淡水魚必然滅絕",
+        "讓所有河流立刻變成海水",
+        "使部分魚類進入原先隔離的流域"
+      ],
+      "correctIndex": 2,
+      "explanation": "流域連通關係改變可能使魚類進入原本無法到達的河流。",
+      "knowledgeId": "K007",
+      "detailedExplanation": "河流襲奪改變上游排水方向時，原本隔離的水域可能建立新的連接，部分淡水魚便可能隨水系改變進入其他流域。這會影響物種分布，但實際結果取決於地形、水文及物種特性。",
+      "sourceUrl": "https://www.nature.com/articles/s43017-023-00511-z"
+    },
+    {
+      "id": "q080",
+      "category": "經濟",
+      "date": "2026-12-07",
+      "question": "甲一小時可做6份餐點或12杯飲料，乙可做4份餐點或4杯飲料。誰做餐點的機會成本較低？",
+      "options": [
+        "乙",
+        "甲",
+        "兩人相同"
+      ],
+      "correctIndex": 0,
+      "explanation": "乙做一份餐點只放棄一杯飲料，甲則須放棄兩杯。",
+      "knowledgeId": "K041",
+      "detailedExplanation": "比較利益要計算放棄的其他產出：甲的機會成本是12÷6＝2杯飲料，乙是4÷4＝1杯。雖然甲每小時能做較多餐點，乙的相對代價較低，因此乙在餐點上具有比較利益。",
+      "sourceUrl": "https://www.stlouisfed.org/open-vault/2024/mar/international-trade-benefits-risks"
+    },
+    {
+      "id": "q081",
+      "category": "歷史與建築",
+      "date": "2026-12-09",
+      "question": "研究者目前對印加結繩的非數字內容有何認識？",
+      "options": [
+        "所有結繩都已完整翻譯",
+        "部分可能記載故事或歷史，但尚未完全解讀",
+        "已確定所有結繩只能記錄時間"
+      ],
+      "correctIndex": 1,
+      "explanation": "結繩的部分非數字含義仍未解讀，可能包含敘事或歷史資料。",
+      "knowledgeId": "K030",
+      "detailedExplanation": "結繩的數字記錄方式相對清楚，但非數字資訊是否能表達語言、故事或其他歷史內容，仍是研究問題。繩索顏色及結構可能具有意義，不能因已了解十進位數值，就認為所有結繩都已解碼。",
+      "sourceUrl": "https://library.harvard.edu/about/news/2023-04-12/long-w-2-there-was-quipu-accounting-systems-incan-and-andean-peoples"
+    },
+    {
+      "id": "q082",
+      "category": "法律",
+      "date": "2026-12-06",
+      "question": "一般實體店面購物，是否與適用消保法第19條的網購一樣享有法定七日無理由解除權？",
+      "options": [
+        "所有實體店都必須提供",
+        "只要商品未拆封就一定享有",
+        "一般沒有相同的法定無理由解除權"
+      ],
+      "correctIndex": 2,
+      "explanation": "一般實體店交易沒有相同的法定七日無理由解除權。",
+      "knowledgeId": "K043",
+      "detailedExplanation": "通訊或訪問交易的特殊解除權是針對特定交易型態而設。一般實體店面購物時，消費者通常可以在購買前檢視商品，因此不能直接套用相同的七日無理由解除規則；瑕疵商品權利與店家自訂退換貨政策則需另外判斷。",
+      "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0170001"
     }
   ]
 }
