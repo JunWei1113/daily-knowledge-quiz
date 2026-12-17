@@ -8,6 +8,9 @@
 :root{color-scheme:light;--bg:#f1f5f2;--paper:#fff;--ink:#142e3a;--muted:#52666e;--line:#d9e4e1;--accent:#176e64;--soft:#e5f3ec;--bad:#a13c39;--badbg:#fff1ef;--gold:#e4ad54;--shadow:0 20px 60px #142e3a0e}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Microsoft JhengHei","PingFang TC",sans-serif;line-height:1.65}button,select,input{font:inherit}button,select{min-height:48px}button{cursor:pointer}button:disabled{cursor:default}button:focus-visible,select:focus-visible{outline:3px solid #d39b36;outline-offset:3px}button{border:0;border-radius:12px;padding:12px 18px;font-weight:700}button.primary{background:var(--accent);color:#fff}button.secondary{background:var(--paper);color:var(--ink);border:1px solid var(--line)}button.ghost{background:transparent;color:var(--muted)}button:hover:not(:disabled){filter:brightness(.96)}button:active:not(:disabled){transform:translateY(1px)}.shell{width:min(760px,100%);margin:auto;padding:28px 18px 40px}.brand{display:flex;align-items:center;gap:12px;margin:0 0 22px}.brandmark{background:var(--ink);color:#fff;width:44px;height:44px;border-radius:14px;display:grid;place-items:center;font-size:23px;flex:none}.brand strong{display:block;font-size:19px;letter-spacing:.04em}.eyebrow{font-size:11px;letter-spacing:.17em;font-weight:800;color:var(--muted)}.brand .eyebrow{font-size:10px}.pill{margin-left:auto;border:1px solid var(--line);border-radius:30px;padding:4px 10px;font-size:12px;color:var(--muted);white-space:nowrap}.card{background:var(--paper);border:1px solid var(--line);border-radius:24px;box-shadow:var(--shadow);overflow:hidden}.pad{padding:clamp(20px,5vw,36px)}.hero{background:var(--ink);color:#fff;padding:clamp(24px,6vw,42px);position:relative;overflow:hidden}.hero:after{content:"";position:absolute;right:-80px;top:-105px;width:230px;height:230px;border:1px solid #ffffff24;border-radius:50%;box-shadow:0 0 0 32px #ffffff08,0 0 0 65px #ffffff06;pointer-events:none}.hero .eyebrow{color:#a3cfc1}.hero h1{font-size:clamp(27px,6vw,40px);line-height:1.3;margin:14px 0 10px;letter-spacing:.02em}.hero p{margin:0;color:#d0e4df;max-width:440px}.stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:24px}.stat{padding:16px;border-radius:14px;background:var(--bg)}.stat strong{display:block;font-size:27px;line-height:1.2;font-variant-numeric:tabular-nums}.small{font-size:13px;color:var(--muted)}.field{display:block;font-weight:700;margin:18px 0 7px}select{width:100%;border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:var(--paper);color:var(--ink)}.choices{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.choices button{background:var(--paper);border:1px solid var(--line);color:var(--ink);padding:8px 5px}.choices button[aria-pressed=true]{background:var(--soft);border:2px solid var(--accent);color:var(--accent)}.actions{display:grid;gap:10px;margin-top:22px}.wide{width:100%}.meta{display:flex;justify-content:space-between;align-items:center;gap:8px;font-weight:700;font-size:14px}.progress{height:8px;background:var(--bg);border-radius:10px;overflow:hidden;margin:12px 0 26px}.progress span{display:block;height:100%;background:var(--accent);border-radius:10px;transition:width .2s}.category{display:inline-block;background:var(--soft);color:var(--accent);border-radius:30px;font-size:13px;font-weight:700;padding:4px 12px}.question{font-size:clamp(22px,4.5vw,29px);line-height:1.45;margin:14px 0 22px;overflow-wrap:anywhere}.options{display:grid;gap:12px}.option{display:flex;align-items:center;gap:12px;background:var(--paper);border:1px solid var(--line);color:var(--ink);text-align:left;padding:14px;min-height:64px;font-size:17px;font-weight:600}.letter{background:var(--bg);border-radius:9px;min-width:34px;height:34px;display:grid;place-items:center;flex:none}.option .optiontext{flex:1;overflow-wrap:anywhere}.option.correct{border:2px solid var(--accent);background:var(--soft);color:#10564d}.option.wrong{border:2px solid var(--bad);background:var(--badbg);color:var(--bad)}.option:disabled:not(.correct):not(.wrong){opacity:.72}.feedback{margin:22px 0 0;border-top:1px solid var(--line);padding-top:18px}.feedback h3{margin:0 0 8px;font-size:19px}.explanation{background:var(--bg);border-radius:14px;padding:16px}.explanation p{margin:0 0 8px}.good{color:var(--accent)}.bad{color:var(--bad)}.result{text-align:center}.ring{margin:18px auto;width:154px;height:154px;border-radius:50%;display:grid;place-items:center;background:conic-gradient(var(--accent) var(--percent),var(--line) 0)}.ring>div{width:126px;height:126px;border-radius:50%;background:var(--paper);display:flex;flex-direction:column;align-items:center;justify-content:center}.ring strong{font-size:36px;line-height:1.2}.result h2{font-size:30px;margin:8px 0}.resultstats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:24px 0}.resultstats .stat{padding:12px 4px}.breakdown{margin:24px 0}.breakdown h3{font-size:16px}.breakrow{margin:12px 0}.breakrow .progress{margin:5px 0;height:6px}.review{margin-top:20px}.review article{border-top:1px solid var(--line);padding:14px 0}.review p{margin:4px 0}.review h3{font-size:17px;margin:4px 0}.footer{text-align:center;font-size:12px;color:var(--muted);margin:20px 0}.footstatus{margin:0 0 10px;font-size:13px;color:var(--muted)}.loading{padding:32px;text-align:center}.history{margin-top:20px;border-top:1px solid var(--line);padding-top:15px}.history summary{cursor:pointer;font-weight:700}.history p{margin:8px 0;font-size:13px;color:var(--muted)}[hidden]{display:none!important}@media(max-width:390px){.shell{padding:14px 10px 24px}.brand strong{font-size:16px}.pill{font-size:10px}.option{font-size:16px}.choices{gap:5px}}@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#13242a;--paper:#1d323a;--ink:#e9f4ef;--muted:#adc3c4;--line:#38505a;--accent:#76d0b6;--soft:#234a43;--bad:#ffaaa1;--badbg:#482f32;--shadow:none}.hero,.brandmark{background:#102128}.primary{color:#102d25!important}.option.correct{color:#a7e7d4}.option.wrong{color:var(--bad)}}
 </style>
+<style>
+.knowledge-nav{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 12px}.knowledge-nav button{flex:1}.knowledge-note{margin-top:12px;padding:14px;border:1px solid var(--line);border-radius:14px;background:var(--paper)}.knowledge-note h4{margin:0 0 8px}.knowledge-note button{margin-top:10px}.article-body{white-space:pre-line;overflow-wrap:anywhere}.article-body p{margin:12px 0}.article-sources a{color:var(--accent);overflow-wrap:anywhere}.library-search{width:100%;min-height:48px;padding:10px;border:1px solid var(--line);border-radius:12px;background:var(--paper);color:var(--ink)}.library-item{border-top:1px solid var(--line);padding:16px 0}.library-item h3{margin:6px 0}.library-item p{margin:6px 0}.library-item button{margin-top:6px}
+</style>
 </head>
 <body>
 <main class="shell">
@@ -628,6 +631,72 @@ const statusEl = document.getElementById('bankStatus');
 const embedded = JSON.parse(document.getElementById('embedded-bank').textContent);
 let bank = embedded, category = '全部分類', count = '10', game = null, lastPool = null;
 const HISTORY_KEY = 'daily-knowledge-quiz-history-v1';
+
+/* 公開百科：僅讀取網站同目錄資料，不需要 ChatGPT 或帳號。 */
+let knowledge = new Map();
+let libraryFilter = '全部分類', librarySearch = '';
+let libraryStatus = '尚未載入';
+async function loadKnowledge(){
+  if (!/^https?:$/.test(location.protocol)) return;
+  const controller=new AbortController(), timer=setTimeout(()=>controller.abort(),4500);
+  try{
+    const r=await fetch('./knowledge.json',{cache:'no-store',signal:controller.signal});
+    if(!r.ok)throw Error('百科下載失敗');
+    const data=await r.json();
+    if(!Array.isArray(data.articles))throw Error('百科格式錯誤');
+    const map=new Map();
+    for(const a of data.articles){
+      if(!a||!['id','title','category','date','summary','content'].every(k=>typeof a[k]==='string'&&a[k].trim())||map.has(a.id))throw Error('百科格式錯誤');
+      map.set(a.id,a);
+    }
+    knowledge=map;libraryStatus='已載入';
+  }catch{libraryStatus='百科未載入，仍可正常遊戲';}
+  finally{clearTimeout(timer);}
+}
+function articleFor(q){return knowledge.get(q.knowledgeId);}
+function addKnowledgeLink(parent,q,back){
+  const a=articleFor(q);
+  if(!a)return;
+  const d=el('div','knowledge-note');
+  d.append(el('h4','','延伸知識閱讀'),el('div','small',a.title));
+  if(typeof q.detailedExplanation==='string'&&q.detailedExplanation.trim())d.append(el('p','article-body',q.detailedExplanation));
+  d.append(button('閱讀完整知識 →','secondary wide',()=>showArticle(a.id,back)));
+  parent.append(d);
+}
+function safePublicUrl(value){try{const u=new URL(value);return u.protocol==='https:'&&!/(^|\.)(chatgpt\.com|openai\.com)$/.test(u.hostname)?u.href:null;}catch{return null;}}
+function showArticle(id,back){
+  const a=knowledge.get(id);
+  if(!a){showLibrary();return;}
+  screen.innerHTML='';
+  const pad=el('div','pad'), nav=el('div','knowledge-nav');
+  nav.append(button('← 返回','secondary',back||showLibrary),button('知識百科','secondary',showLibrary));
+  pad.append(nav,el('div','category',a.category),el('h1','question',a.title),el('p','small',a.date+' · '+(a.status||'公開整理版')));
+  pad.append(el('h3','','知識重點'),el('p','article-body',a.summary),el('h3','','完整知識與延伸'),el('p','article-body',a.content));
+  const sources=el('div','article-sources');
+  const links=Array.isArray(a.sources)?a.sources:[];
+  if(links.length){sources.append(el('h3','','參考資料'));for(const s of links){const url=safePublicUrl(s.url);if(!url)continue;const link=el('a','',s.title||url);link.href=url;link.target='_blank';link.rel='noopener noreferrer';const p=el('p');p.append(link);sources.append(p);}}
+  pad.append(sources);
+  const related=bank.questions.filter(q=>q.knowledgeId===a.id);
+  pad.append(el('p','small','相關題目：'+related.length+' 題'));
+  if(related.length)pad.append(button('挑戰這篇知識（'+related.length+' 題）','primary wide',()=>{if(game&&!game.done&&!confirm('開始新挑戰將結束目前這一輪，確定繼續？'))return;category='全部分類';lastPool=related.slice();start(related);}));
+  const share=el('a','small','單篇文章連結');share.href='?article='+encodeURIComponent(a.id);share.target='_blank';share.rel='noopener';
+  const shareP=el('p');shareP.append(share);pad.append(shareP);
+  screen.append(pad);focusHeading(pad.querySelector('h1'));
+}
+function showLibrary(){
+  screen.innerHTML='';
+  const pad=el('div','pad'),nav=el('div','knowledge-nav');
+  nav.append(button('← 遊戲首頁','secondary',()=>{if(game&&!game.done&&!confirm('返回首頁將結束目前這輪挑戰，確定繼續？'))return;home();}));
+  if(game)nav.append(button('返回目前挑戰','secondary',()=>game.done?result():renderQuestion()));
+  pad.append(nav,el('h1','question','每日知識百科'),el('p','small',knowledge.size+' 篇文章 · '+libraryStatus));
+  const input=el('input','library-search');input.type='search';input.placeholder='搜尋標題、關鍵字或內容';input.setAttribute('aria-label','搜尋知識文章');input.value=librarySearch;
+  const select=el('select');select.setAttribute('aria-label','知識分類');const categories=['全部分類',...new Set([...knowledge.values()].map(a=>a.category))];for(const c of categories){const option=el('option','',c);option.value=c;select.append(option);}if(!categories.includes(libraryFilter))libraryFilter='全部分類';select.value=libraryFilter;
+  const field=el('label','field','分類篩選');pad.append(input,field,select);
+  const list=el('div');pad.append(list);screen.append(pad);
+  function refresh(){librarySearch=input.value;libraryFilter=select.value;const term=librarySearch.trim().toLowerCase();const matches=[...knowledge.values()].filter(a=>(libraryFilter==='全部分類'||a.category===libraryFilter)&&(!term||[a.title,a.summary,a.content].join(' ').toLowerCase().includes(term))).sort((a,b)=>b.date.localeCompare(a.date)||a.id.localeCompare(b.id));list.replaceChildren(el('p','small','共 '+matches.length+' 篇'));if(!matches.length)list.append(el('p','','沒有符合條件的知識文章。'));for(const a of matches){const item=el('article','library-item');item.append(el('div','small',a.date+' · '+a.category),el('h3','',a.title),el('p','',a.summary),button('閱讀文章','secondary wide',()=>showArticle(a.id,showLibrary)));list.append(item);}}
+  input.addEventListener('input',refresh);select.addEventListener('change',refresh);refresh();
+}
+
 // 只接受結構完整且 ID 唯一的題庫；壞檔案不會覆蓋內建題庫。
 function validBank(data) {
   if (!data || !Array.isArray(data.questions) || !data.questions.length || typeof data.updatedAt !== 'string') return false;
@@ -655,7 +724,9 @@ async function loadBank() {
   }
   document.getElementById('bankBadge').textContent = `${bank.questions.length} 題`;
   statusEl.textContent = `${label} · 更新：${bank.updatedAt}`;
-  home();
+  await loadKnowledge();
+  const articleId=new URLSearchParams(location.search).get('article');
+  if(articleId&&knowledge.has(articleId))showArticle(articleId,showLibrary);else if(articleId)showLibrary();else home();
 }
 // Fisher–Yates 洗牌：每次建立新陣列，不修改原始題庫。
 function shuffle(items) { const a=[...items]; for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a; }
@@ -678,7 +749,7 @@ function home(){
   if(!['全部分類',...categories].includes(category))category='全部分類';select.value=category;
   const counts=document.getElementById('counts');
   [['5','5 題'],['10','10 題'],['20','20 題'],['all','全部']].forEach(([v,label])=>{const b=button(label,'',()=>{count=v;refresh();});b.dataset.value=v;counts.append(b);});
-  const startBtn=button('','primary wide',()=>{lastPool=pool().slice();start(shuffle(lastPool).slice(0,amount()));});document.getElementById('homeActions').append(startBtn);
+  const startBtn=button('','primary wide',()=>{lastPool=pool().slice();start(shuffle(lastPool).slice(0,amount()));});document.getElementById('homeActions').append(startBtn,button('瀏覽知識百科（'+knowledge.size+' 篇）','secondary wide',showLibrary));
   function refresh(){document.getElementById('available').textContent=`此分類共有 ${pool().length} 題`;startBtn.textContent=`開始挑戰（${amount()} 題） →`;[...counts.children].forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.value===count)));}
   select.addEventListener('change',()=>{category=select.value;refresh();});refresh();
   const past=history();if(past.length){const d=el('details','history');d.append(el('summary','','本裝置近期成績'));past.slice(0,5).forEach(h=>d.append(el('p','',`${h.date} · ${h.category||'挑戰'} · ${h.percent}%（${h.total} 題）`)));document.getElementById('history').append(d);}
@@ -698,7 +769,7 @@ function renderQuestion(){
   const options=document.getElementById('options');
   item.options.forEach((opt,i)=>{const b=button('','option',()=>{if(game.answers.length>game.pos)return;game.answers.push(i);renderQuestion();});b.append(el('span','letter','ABC'[i]),el('span','optiontext',opt.text));if(answered){b.disabled=true;if(opt.correct){b.classList.add('correct');b.append(el('span','','✓ 正解'));}else if(game.answers[game.pos]===i){b.classList.add('wrong');b.append(el('span','','✕ 你的答案'));}}options.append(b);});
   const actions=document.getElementById('quizActions');
-  if(answered){const ok=item.options[game.answers[game.pos]].correct;const feedback=document.getElementById('feedback');feedback.className='feedback';const title=el('h3',ok?'good':'bad',ok?'✓ 答對了！+10 分':'✕ 答錯了，看看正確答案');const exp=el('div','explanation');exp.append(el('p','',q.explanation),el('div','small',`原始分享日期：${q.date}`));feedback.append(title,exp);const next=button(game.pos===game.items.length-1?'查看挑戰結果 →':'下一題 →','primary wide',()=>{if(game.pos===game.items.length-1){finish();}else{game.pos++;renderQuestion();}});actions.append(next);focusHeading(title);}else{document.getElementById('feedback').append(el('p','small','請點選你認為正確的答案。'));focusHeading(heading);}
+  if(answered){const ok=item.options[game.answers[game.pos]].correct;const feedback=document.getElementById('feedback');feedback.className='feedback';const title=el('h3',ok?'good':'bad',ok?'✓ 答對了！+10 分':'✕ 答錯了，看看正確答案');const exp=el('div','explanation');exp.append(el('p','',q.explanation),el('div','small',`原始分享日期：${q.date}`));feedback.append(title,exp);addKnowledgeLink(feedback,q,renderQuestion);const next=button(game.pos===game.items.length-1?'查看挑戰結果 →':'下一題 →','primary wide',()=>{if(game.pos===game.items.length-1){finish();}else{game.pos++;renderQuestion();}});actions.append(next);focusHeading(title);}else{document.getElementById('feedback').append(el('p','small','請點選你認為正確的答案。'));focusHeading(heading);}
   actions.append(button('結束本次挑戰','ghost wide',()=>{if(confirm('確定結束？這一輪未完成的成績不會儲存。'))home();}));
 }
 function finish(){if(game.done)return;game.done=true;const total=game.items.length, correct=score(), pct=Math.round(correct/total*100);saveResult({date:new Date().toLocaleDateString('zh-TW'),category,total,percent:pct});result();}
@@ -711,8 +782,8 @@ function result(){
   const stats=document.getElementById('resultStats');[[correct,'答對'],[wrong.length,'答錯'],[correct*10,'分數']].forEach(([v,label])=>{const d=el('div','stat');d.append(el('strong','',v),el('span','small',label));stats.append(d);});
   const breakdown=document.getElementById('breakdown');[...new Set(game.items.map(x=>x.q.category))].forEach(c=>{const matches=game.items.map((x,i)=>({x,i})).filter(o=>o.x.q.category===c), n=matches.filter(o=>o.x.options[game.answers[o.i]].correct).length;const row=el('div','breakrow'),meta=el('div','meta'),bar=el('div','progress'),fill=el('span');meta.append(el('span','',c),el('span','',`${n}/${matches.length}`));fill.style.width=n/matches.length*100+'%';bar.append(fill);row.append(meta,bar);breakdown.append(row);});
   const actions=document.getElementById('resultActions');
-  if(wrong.length){actions.append(button(`錯題重練（${wrong.length} 題）`,'primary wide',()=>start(wrong.map(x=>x.q))));const review=document.getElementById('review');const toggle=button('查看錯題解析','secondary wide',()=>{review.hidden=!review.hidden;toggle.textContent=review.hidden?'查看錯題解析':'收起錯題解析';toggle.setAttribute('aria-expanded',String(!review.hidden));});toggle.setAttribute('aria-expanded','false');actions.append(toggle);game.items.forEach((x,i)=>{if(x.options[game.answers[i]].correct)return;const a=el('article');a.append(el('div','small',`${x.q.category} · ${x.q.date}`),el('h3','',x.q.question),el('p','bad',`你的答案：${x.options[game.answers[i]].text}`),el('p','good',`正確答案：${x.q.options[x.q.correctIndex]}`),el('p','',x.q.explanation));review.append(a);});}
-  actions.append(button('重新隨機挑戰','secondary wide',()=>start(shuffle(lastPool||pool()).slice(0,amount()))),button('返回遊戲首頁','ghost wide',home));focusHeading(document.getElementById('rank'));
+  if(wrong.length){actions.append(button(`錯題重練（${wrong.length} 題）`,'primary wide',()=>start(wrong.map(x=>x.q))));const review=document.getElementById('review');const toggle=button('查看錯題解析','secondary wide',()=>{review.hidden=!review.hidden;toggle.textContent=review.hidden?'查看錯題解析':'收起錯題解析';toggle.setAttribute('aria-expanded',String(!review.hidden));});toggle.setAttribute('aria-expanded','false');actions.append(toggle);game.items.forEach((x,i)=>{if(x.options[game.answers[i]].correct)return;const a=el('article');a.append(el('div','small',`${x.q.category} · ${x.q.date}`),el('h3','',x.q.question),el('p','bad',`你的答案：${x.options[game.answers[i]].text}`),el('p','good',`正確答案：${x.q.options[x.q.correctIndex]}`),el('p','',x.q.explanation));addKnowledgeLink(a,x.q,()=>{result();document.getElementById('review').hidden=false;});review.append(a);});}
+  actions.append(button('重新隨機挑戰','secondary wide',()=>start(shuffle(lastPool||pool()).slice(0,amount()))),button('瀏覽知識百科','secondary wide',showLibrary),button('返回遊戲首頁','ghost wide',home));focusHeading(document.getElementById('rank'));
 }
 loadBank();
 </script>
