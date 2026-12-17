@@ -14,7 +14,8 @@
       ],
       "correctIndex": 0,
       "explanation": "微波反射形成強弱不同的區域，轉盤讓食物經過不同區域，使加熱更均勻。",
-      "knowledgeId": "K001"
+      "knowledgeId": "K001",
+      "detailedExplanation": "金屬腔壁反射微波，入射波和反射波疊加後，不同位置的加熱強度可能不同。轉盤讓食物輪流經過較強和較弱的區域，減少同一處始終過熱或偏冷；它不是用來提高微波功率。"
     },
     {
       "id": "q002",
@@ -133,7 +134,8 @@
       ],
       "correctIndex": 0,
       "explanation": "這是互利關係，植物提供資源，螞蟻協助防禦。",
-      "knowledgeId": "K009"
+      "knowledgeId": "K009",
+      "detailedExplanation": "以部分金合歡與螞蟻的互利關係為例，植物提供蜜液、食物或可棲身的中空構造，螞蟻則會驅趕某些吃葉片的動物，減少植物受損。這是特定物種間的互利，並不是所有停在植物上的螞蟻都會保護植物。"
     },
     {
       "id": "q010",
@@ -177,7 +179,8 @@
       ],
       "correctIndex": 0,
       "explanation": "GPS利用衛星訊號傳播時間等資訊定位，相對論修正影響精度。",
-      "knowledgeId": "K012"
+      "knowledgeId": "K012",
+      "detailedExplanation": "GPS 衛星廣播發送時間和自身位置。接收器利用訊號的傳播時間估計和多顆衛星的距離，再合併這些距離估計求出位置；一般還需要一起估計接收器時鐘的誤差。"
     },
     {
       "id": "q013",
@@ -236,7 +239,8 @@
       ],
       "correctIndex": 0,
       "explanation": "二進位以0與1表示數值，適合具有兩種狀態的數位電路。",
-      "knowledgeId": "K016"
+      "knowledgeId": "K016",
+      "detailedExplanation": "二進位是以 2 為底的位值記法，所以每位只有 0 和 1，從右至左各位的位值依序為 1、2、4、8。比如 101₂ 等於 4＋1＝5。用兩種可區分的電路狀態對應 0 和 1，是數位系統使用它的原因之一。"
     },
     {
       "id": "q017",
@@ -250,7 +254,8 @@
       ],
       "correctIndex": 0,
       "explanation": "一般刪除可能只移除索引，能否復原取決於儲存方式。",
-      "knowledgeId": "K017"
+      "knowledgeId": "K017",
+      "detailedExplanation": "在一些檔案系統中，刪除只會把原本存放檔案的空間標記為可以重用，不一定立刻擦除內容。若該空間尚未被覆寫或清除，才可能復原；儲存裝置及檔案系統的運作方式會影響結果。"
     },
     {
       "id": "q018",
@@ -324,7 +329,8 @@
       ],
       "correctIndex": 0,
       "explanation": "原始紀錄經整理與解讀後可形成有意義的資訊，各領域術語可能不同。",
-      "knowledgeId": "K022"
+      "knowledgeId": "K022",
+      "detailedExplanation": "一串沒有脈絡的數字，例如 23、25、28，只是紀錄；知道它們是三天的最高氣溫、並看出逐日上升，才得到可解讀的資訊。重點是資料經過整理並放回脈絡，不是單純換一種檔案格式。"
     },
     {
       "id": "q023",
@@ -338,7 +344,8 @@
       ],
       "correctIndex": 0,
       "explanation": "雙腳通常接觸同一導線，兩腳之間的電位差很小。",
-      "knowledgeId": "K023"
+      "knowledgeId": "K023",
+      "detailedExplanation": "電流需要電位差來推動。鳥的兩腳若只接觸同一條導線上彼此很近的位置，兩點電位通常很接近，流經身體的電流就很小。如果同時接觸另一個電位不同的物體，情況便不一樣。"
     },
     {
       "id": "q024",
@@ -352,7 +359,8 @@
       ],
       "correctIndex": 0,
       "explanation": "小孔協助調節窗層間壓差，外層窗通常承受主要壓差。",
-      "knowledgeId": "K024"
+      "knowledgeId": "K024",
+      "detailedExplanation": "在常見的客機舷窗設計中，小孔讓機艙空氣與結構窗片之間的空腔相通，使空腔壓力接近機艙壓力。因此正常運作時主要由外層窗承受機艙內外的壓差，而不是讓室外空氣直接進入機艙。"
     },
     {
       "id": "q025",
@@ -366,7 +374,8 @@
       ],
       "correctIndex": 0,
       "explanation": "大圓弧是球面最短路徑，在平面地圖上可能呈現彎曲。",
-      "knowledgeId": "K025"
+      "knowledgeId": "K025",
+      "detailedExplanation": "大圓由穿過球心的平面與球面相交而成，例如赤道。在理想球體上，兩個非對跖點之間沿大圓較短的一段，是兩點間最短的球面路徑。在平面地圖上，它不一定畫成直線。"
     },
     {
       "id": "q026",
@@ -380,7 +389,8 @@
       ],
       "correctIndex": 0,
       "explanation": "蜂蜜的低水活性、高糖與酸性環境抑制微生物，結晶不等於腐敗。",
-      "knowledgeId": "K026"
+      "knowledgeId": "K026",
+      "detailedExplanation": "蜂蜜雖然含水，但糖濃度很高，微生物能利用的水較少，這就是低水活性；酸性環境也能抑制不少微生物。看到結晶不等於看到腐敗，因為糖本身就可能從蜂蜜中析出。"
     },
     {
       "id": "q027",
@@ -394,7 +404,8 @@
       ],
       "correctIndex": 0,
       "explanation": "輪對橫移時兩側有效滾動半徑不同，有助通過彎道與自我導正。",
-      "knowledgeId": "K027"
+      "knowledgeId": "K027",
+      "detailedExplanation": "列車的左右車輪固定在同一根車軸上，轉速相同。錐形踏面讓輪對橫移時，一側接觸較大半徑、另一側接觸較小半徑，所以同轉一圈也能走不同距離。彎道外側路徑較長，這種差異有助通過彎道。"
     },
     {
       "id": "q028",
@@ -423,7 +434,8 @@
       ],
       "correctIndex": 0,
       "explanation": "部分古羅馬混凝土的耐久特性與石灰成分及火山材料有關。",
-      "knowledgeId": "K029"
+      "knowledgeId": "K029",
+      "detailedExplanation": "部分古羅馬混凝土會用到石灰與具火山成因的材料。這些材料在特定配方和環境下能形成有助砂漿長期穩定的礦物；一些研究也發現石灰團塊可能參與裂縫封合。這不代表每座古羅馬建物都使用相同配方。"
     },
     {
       "id": "q030",
@@ -452,7 +464,8 @@
       ],
       "correctIndex": 0,
       "explanation": "許多母親稱呼含易發出的唇音，但相似發音不一定代表共同詞源。",
-      "knowledgeId": "K031"
+      "knowledgeId": "K031",
+      "detailedExplanation": "嬰兒呀呀學語時常出現雙唇音，像是閉唇發出的 m，再接張口的母音。這讓類似 ma 的聲音成為親屬稱呼的常見來源之一；但它只是對跨語言相似的一種解釋，不表示每個 ma 都指母親，也不能單靠發音證明共同詞源。"
     },
     {
       "id": "q032",
@@ -466,7 +479,8 @@
       ],
       "correctIndex": 0,
       "explanation": "絕對方位以東西南北等固定方向描述位置，而非依賴觀察者的左右。",
-      "knowledgeId": "K032"
+      "knowledgeId": "K032",
+      "detailedExplanation": "絕對方位用環境中的固定方向，而不是以說話者的身體當基準。杯子如果在盤子東邊，即使兩個人面對面，東邊也不會改變；相反地，兩人的「左邊」可能正好相反。"
     },
     {
       "id": "q033",
@@ -480,7 +494,8 @@
       ],
       "correctIndex": 0,
       "explanation": "指定對象能減少責任分散，使個人更清楚自己需要採取行動。",
-      "knowledgeId": "K033"
+      "knowledgeId": "K033",
+      "detailedExplanation": "當很多人同時在場，每個人可能都以為其他人會先幫忙，這叫責任分散。明確指向某個人並說出要他做的事，比只朝人群喊「有人幫忙嗎」更能讓對方知道自己需要行動。"
     },
     {
       "id": "q034",
@@ -509,7 +524,8 @@
       ],
       "correctIndex": 0,
       "explanation": "雙簧管通常提供調音用的A音，常見標準440 Hz，但各樂團可能不同。",
-      "knowledgeId": "K035"
+      "knowledgeId": "K035",
+      "detailedExplanation": "許多交響樂團會先聽雙簧管奏出基準 A 音，再由其他樂手據此調整音準，因此大家有共同基準。常見基準是 A4＝440 Hz，但各樂團、曲目與演出傳統的慣例可能不同。"
     },
     {
       "id": "q036",
@@ -523,7 +539,8 @@
       ],
       "correctIndex": 0,
       "explanation": "十二平均律將八度分成十二個等比半音，頻率比為2的十二次方根。",
-      "knowledgeId": "K036"
+      "knowledgeId": "K036",
+      "detailedExplanation": "十二平均律把頻率加倍的一個八度分成十二步，每一步都乘上同一倍率 2 的十二次方根。所謂「平均」是頻率比例相同，不是每走一步都加上相同的赫茲數。"
     },
     {
       "id": "q037",
@@ -552,7 +569,8 @@
       ],
       "correctIndex": 0,
       "explanation": "天然群青來自青金石，歷史上價格昂貴，合成群青降低了取得成本。",
-      "knowledgeId": "K038"
+      "knowledgeId": "K038",
+      "detailedExplanation": "天然群青是從青金石取得的藍色顏料，其中呈藍色的主要礦物是青金石中的 lazurite 礦物。加工時要把帶色的成分與其他礦物分開，因此歷史上取得高品質天然群青的成本很高。"
     },
     {
       "id": "q039",
@@ -566,7 +584,8 @@
       ],
       "correctIndex": 0,
       "explanation": "蛋彩畫利用蛋黃等作為結合媒介，乾燥較快，適合細緻分層。",
-      "knowledgeId": "K039"
+      "knowledgeId": "K039",
+      "detailedExplanation": "傳統蛋黃蛋彩把研磨的顏料和蛋黃調在一起；蛋黃在畫面上乾燥後，能把顏料微粒黏著在底材上。由於薄層乾得快，畫家常用多層細筆觸逐步疊出明暗。"
     },
     {
       "id": "q040",
@@ -580,7 +599,8 @@
       ],
       "correctIndex": 0,
       "explanation": "顏料製作者原本試圖製作紅色顏料，卻意外得到深藍色的鐵配位化合物。",
-      "knowledgeId": "K040"
+      "knowledgeId": "K040",
+      "detailedExplanation": "依常見的歷史記載，製作者原本在調製紅色顏料，配方中的成分卻意外形成一種深藍色鐵化合物。名字帶有「普魯士」，並不代表它來自藍色礦石；它與取自青金石的天然群青是不同的顏料。"
     },
     {
       "id": "q041",
@@ -609,7 +629,8 @@
       ],
       "correctIndex": 0,
       "explanation": "標價與契約成立是不同概念，實體店與網購的交易流程可能不同。",
-      "knowledgeId": "K042"
+      "knowledgeId": "K042",
+      "detailedExplanation": "商品標價表示商品的價格；契約是否成立則是另一個問題。台灣民法第 153 條以當事人意思表示一致為原則，第 154 條另有標價陳列貨物視為要約的規定。即使構成要約，也不能把「有標價」直接當成雙方已完成合意。"
     },
     {
       "id": "q043",
@@ -684,7 +705,8 @@
       "correctIndex": 1,
       "explanation": "反覆練習能讓騎車的動作協調成為程序記憶。日常說的「肌肉記憶」在這裡指學會的動作技能，不是肌肉本身記住了步驟。",
       "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10881966/",
-      "knowledgeId": "K047"
+      "knowledgeId": "K047",
+      "detailedExplanation": "程序記憶保存透過練習建立的技能。熟練騎車時，平衡、轉向和踩踏能協調進行，不必在腦中逐步背誦；知道車子的零件名稱，或回想自己哪天學會騎車，則屬於不同類型的記憶。"
     },
     {
       "id": "q048",
@@ -1131,7 +1153,8 @@
       "correctIndex": 2,
       "explanation": "藍曬是一種利用感光鐵鹽形成藍色影像的技法，曾用於圖面複製。",
       "sourceUrl": "https://www.loc.gov/pictures/item/tgm002839/",
-      "knowledgeId": "K040"
+      "knowledgeId": "K040",
+      "detailedExplanation": "藍曬利用感光鐵鹽：光照會改變鐵化合物的狀態，後續反應在受光處留下普魯士藍，遮光的部分則較淺。把圖稿覆在感光紙上曝光，就能利用這個明暗差異複製圖面。"
     },
     {
       "id": "q076",
@@ -1244,6 +1267,182 @@
       "knowledgeId": "K043",
       "detailedExplanation": "通訊或訪問交易的特殊解除權是針對特定交易型態而設。一般實體店面購物時，消費者通常可以在購買前檢視商品，因此不能直接套用相同的七日無理由解除規則；瑕疵商品權利與店家自訂退換貨政策則需另外判斷。",
       "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0170001"
+    },
+    {
+      "id": "q083",
+      "category": "科學、自然與地理",
+      "date": "2026-12-05",
+      "question": "考古人員若找到保存良好、可比對的古建築木料，可以利用它的年輪判斷什麼？",
+      "options": [
+        "木材形成的年代，有時可估計樹木砍伐時間",
+        "木材的原始售價",
+        "曾住在建築裡的人口數"
+      ],
+      "correctIndex": 0,
+      "explanation": "年輪序列可以用來推定木材年代。",
+      "knowledgeId": "K006",
+      "detailedExplanation": "研究者將木材年輪與已有年代的地方序列對照。若最外層年輪保存良好，還可能推定砍伐年份；這不必然等於建築完工的年份。",
+      "sourceUrl": "https://historicengland.org.uk/research/methods/archaeology/scientific-dating"
+    },
+    {
+      "id": "q084",
+      "category": "科學、自然與地理",
+      "date": "2026-12-12",
+      "question": "一條河流可能透過哪種過程搶到鄰近流域的上游來水？",
+      "options": [
+        "河口潮水定期升降",
+        "下游泥沙堆積且分水嶺維持不變",
+        "河道向源頭侵蝕並切穿分水嶺"
+      ],
+      "correctIndex": 2,
+      "explanation": "河流的溯源侵蝕可能切穿兩個流域之間的分水嶺。",
+      "knowledgeId": "K007",
+      "detailedExplanation": "河道可因侵蝕逐步向上游延伸。若切入鄰近流域，而新路徑較低，原本往另一條河流的上游水流就可能改道；兩個流域的集水範圍也會跟著改變。",
+      "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6138651/"
+    },
+    {
+      "id": "q085",
+      "category": "動物與生態",
+      "date": "2026-09-01",
+      "question": "章魚的兩顆鰓心主要把血液送往哪裡？",
+      "options": [
+        "鰓",
+        "胃",
+        "觸腕末端"
+      ],
+      "correctIndex": 0,
+      "explanation": "兩顆鰓心將血液送往鰓進行氣體交換。",
+      "knowledgeId": "K008",
+      "detailedExplanation": "每顆鰓心把血液推向一側的鰓，在那裡吸收氧氣。這和另一顆體心的工作不同：體心主要把含氧血液送往身體各處。",
+      "sourceUrl": "https://ocean.si.edu/ocean-life/invertebrates/octopuses-squids-and-relatives"
+    },
+    {
+      "id": "q086",
+      "category": "動物與生態",
+      "date": "2026-12-08",
+      "question": "2004 年的鶇鳥研究中，研究人員於黃昏旋轉牠們周遭的磁場後，觀察到什麼？",
+      "options": [
+        "牠們的飛行速度一致加倍",
+        "牠們起飛後的遷徙方向改變",
+        "牠們再也無法恢復原遷徙方向"
+      ],
+      "correctIndex": 1,
+      "explanation": "實驗鶇鳥偏離原遷徙方向，之後的夜晚又恢復。",
+      "knowledgeId": "K010",
+      "detailedExplanation": "在起飛前的黃昏時段改變實驗組周圍的磁場後，這些鳥飛向不同方向；後續夜晚又恢復原方向。研究支持鶇鳥可利用黃昏線索重新校準導航，不表示牠們只靠一種線索。",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/15087541/"
+    },
+    {
+      "id": "q087",
+      "category": "交通與生活",
+      "date": "2026-08-16",
+      "question": "客機採用帶透氣孔的常見結構窗設計時，正常飛行主要由哪一層窗片承受機艙內外壓差？",
+      "options": [
+        "乘客座位旁的防刮內罩",
+        "靠近機艙的結構窗片",
+        "外側結構窗片"
+      ],
+      "correctIndex": 2,
+      "explanation": "正常情況主要由外側結構窗片承受壓差。",
+      "knowledgeId": "K024",
+      "detailedExplanation": "透氣孔使兩片結構窗之間的空腔壓力接近機艙，外側結構窗片的兩面才分別接近機艙與室外壓力。乘客摸得到的防刮罩不等同於承壓用的結構窗片。",
+      "sourceUrl": "https://patents.google.com/patent/EP0287692A1/en"
+    },
+    {
+      "id": "q088",
+      "category": "交通與生活",
+      "date": "2026-08-22",
+      "question": "同一條大圓航線，在某些平面地圖上為什麼看起來是曲線？",
+      "options": [
+        "球面轉成平面時，路線形狀依地圖投影而變",
+        "飛機飛到高空後忽然脫離大圓",
+        "路線只要經過海洋就一定變長"
+      ],
+      "correctIndex": 0,
+      "explanation": "不同地圖投影會以不同方式呈現球面路線。",
+      "knowledgeId": "K025",
+      "detailedExplanation": "地圖投影把彎曲的地表轉到平面。球面最短路線在某些投影上是曲線，但在球心投影中大圓會成為直線，所以不能單憑地圖上的直或彎來判斷路徑長短。",
+      "sourceUrl": "https://pubs.usgs.gov/pp/1395/report.pdf#page=176"
+    },
+    {
+      "id": "q089",
+      "category": "交通與生活",
+      "date": "2026-11-29",
+      "question": "蜂蜜出現顆粒狀結晶時，光憑這個現象可以判定什麼？",
+      "options": [
+        "蜂蜜已經發酵",
+        "糖可能自然析出，不能單憑結晶判定變質",
+        "蜂蜜必定混入了外來砂糖"
+      ],
+      "correctIndex": 1,
+      "explanation": "蜂蜜中的糖可以自然結晶，結晶本身不是腐敗訊號。",
+      "knowledgeId": "K026",
+      "detailedExplanation": "蜂蜜中的葡萄糖可能從溶液中析出，形成晶體，使蜂蜜變得混濁或呈顆粒狀。這是可能發生的物理變化，不能據此判定蜂蜜已腐敗或摻糖。",
+      "sourceUrl": "https://ask.ifas.ufl.edu/publication/AA154"
+    },
+    {
+      "id": "q090",
+      "category": "食物與食品科學",
+      "date": "2026-12-13",
+      "question": "焦糖化與梅納反應相比，有哪個差異？",
+      "options": [
+        "焦糖化一定要有胺基酸，梅納反應不用",
+        "焦糖化只在冷凍時發生",
+        "焦糖化可由糖受熱發生，不必有胺基酸"
+      ],
+      "correctIndex": 2,
+      "explanation": "焦糖化可由糖受熱發生，不需要胺基化合物參與。",
+      "knowledgeId": "K028",
+      "detailedExplanation": "兩種反應都可能形成褐色和香氣。焦糖化是糖受熱產生的一系列變化；梅納反應則涉及還原糖和胺基化合物。某些食物加熱時，兩種反應可以同時出現。",
+      "sourceUrl": "https://www.acs.org/content/dam/acsorg/events/culinary-chemistry/Slides/2014-10-16-candy-chemistry-final.pdf"
+    },
+    {
+      "id": "q091",
+      "category": "心理學",
+      "date": "2026-11-28",
+      "question": "每個人都覺得情況不對，卻把別人表面上的鎮定誤當成「大家都覺得沒事」，這是什麼？",
+      "options": [
+        "多元無知",
+        "間隔效應",
+        "確認偏誤"
+      ],
+      "correctIndex": 0,
+      "explanation": "多元無知是以為自己的私下判斷和群體不同，實際上不少人想法相近。",
+      "knowledgeId": "K033",
+      "detailedExplanation": "旁觀者可能不想先表現緊張，於是大家都看起來很鎮定。每個人卻把別人的表現當成可靠線索，誤判大家真的不擔心。這和「知道需要救援，但覺得會由別人負責」的責任分散不同。",
+      "sourceUrl": "https://www.frontiersin.org/journals/social-psychology/articles/10.3389/frsps.2023.1260896/full"
+    },
+    {
+      "id": "q092",
+      "category": "藝術",
+      "date": "2026-12-04",
+      "question": "藍曬法在工程辦公室曾有哪項常見用途？",
+      "options": [
+        "測量鋼材強度",
+        "複製工程與建築圖紙",
+        "替圖紙加上立體浮雕"
+      ],
+      "correctIndex": 1,
+      "explanation": "藍曬曾用來製作工程和建築圖面的複本。",
+      "knowledgeId": "K040",
+      "detailedExplanation": "原圖上的線條遮光，讓接觸曝光的感光紙在相應位置留下淺色線條，和周圍藍底形成對比。這種複製方式適合把同一張設計圖分發給不同的人使用。",
+      "sourceUrl": "https://www.loc.gov/pictures/item/tgm002839/"
+    },
+    {
+      "id": "q093",
+      "category": "科學、自然與地理",
+      "date": "2026-12-16",
+      "question": "單靠「夜空不會整片發亮」這個觀察，能證明整個宇宙在空間上有邊界嗎？",
+      "options": [
+        "能，因為沒有星光的方向就是邊界",
+        "能，因為所有星光都已抵達地球",
+        "不能，這個觀察不能單獨決定整個宇宙的空間形狀"
+      ],
+      "correctIndex": 2,
+      "explanation": "夜空黑暗不能單獨證明整個宇宙的空間大小或邊界。",
+      "knowledgeId": "K048",
+      "detailedExplanation": "有限的宇宙年齡與光速已經限制我們看得到的範圍；宇宙膨脹也會改變部分輻射到達時的波長。這些因素可以影響夜空亮度，不需要先從黑暗推論宇宙有空間邊界。",
+      "sourceUrl": "https://hyperphysics.phy-astr.gsu.edu/hbase/Astro/olbers.html"
     }
   ]
 }
