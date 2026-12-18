@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-18",
   "questions": [
     {
       "id": "q001",
@@ -1443,6 +1443,86 @@
       "knowledgeId": "K048",
       "detailedExplanation": "有限的宇宙年齡與光速已經限制我們看得到的範圍；宇宙膨脹也會改變部分輻射到達時的波長。這些因素可以影響夜空亮度，不需要先從黑暗推論宇宙有空間邊界。",
       "sourceUrl": "https://hyperphysics.phy-astr.gsu.edu/hbase/Astro/olbers.html"
+    },
+    {
+      "id": "q094",
+      "category": "科學、自然與地理",
+      "date": "2026-12-05",
+      "question": "比對多棵樹的年輪時，為什麼不能直接假設每一道看似年輪的線都代表新的一年？",
+      "options": [
+        "樹木只會在閏年長出年輪",
+        "有些樹可能出現缺輪或假輪",
+        "同一棵樹在一年之內會長成兩棵樹"
+      ],
+      "correctIndex": 1,
+      "explanation": "實際樣本可能有缺輪或假輪。",
+      "knowledgeId": "K006",
+      "detailedExplanation": "有時一年的生長輪在部分地方不明顯，或者同一年出現看似年界的線。若只靠數線條，後面的年份可能一起錯位；跨樹比對可協助辨別這類異常。",
+      "sourceUrl": "https://www.ltrr.arizona.edu/skeletonplot/absentfalse.htm"
+    },
+    {
+      "id": "q095",
+      "category": "動物與生態",
+      "date": "2026-12-08",
+      "question": "遷徙鳥若把地磁線索當成「地圖」而不只是「指南針」，它在判斷什麼？",
+      "options": [
+        "自己相對於目的地大致位在哪裡",
+        "目前往哪一個方向飛，但不知道自己在哪裡",
+        "每一片羽毛的重量"
+      ],
+      "correctIndex": 0,
+      "explanation": "地圖資訊關乎位置，羅盤資訊關乎方向。",
+      "knowledgeId": "K010",
+      "detailedExplanation": "研究把鳥接觸到的部分地磁線索改成其他地點的組合，觀察牠們是否改變航向以補償。這和單純辨別東西南北不同，而且不能由特定物種的結果推論所有候鳥都一樣。",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/39532133/"
+    },
+    {
+      "id": "q096",
+      "category": "音樂",
+      "date": "2026-12-15",
+      "question": "Risset 的版本和逐半音跳動的謝巴德音階，有哪個聽得出的差異？",
+      "options": [
+        "它以聲音忽大忽小代替任何音高變化",
+        "它以連續滑音營造持續上升或下降的感覺",
+        "它只敲一下，之後沒有任何音高變化"
+      ],
+      "correctIndex": 1,
+      "explanation": "Risset 的版本讓音高連續滑動。",
+      "knowledgeId": "K037",
+      "detailedExplanation": "典型謝巴德音階的音高會一階一階移動，Risset 滑音將變化連起來。兩者都可營造持續升降的錯覺，但聽感上，一種有階梯，另一種像斜坡。",
+      "sourceUrl": "https://aes.org/publications/elibrary/elibrary-page/?id=22391"
+    },
+    {
+      "id": "q097",
+      "category": "經濟",
+      "date": "2026-12-07",
+      "question": "在比較利益的分工例子裡，如果協調分工的成本大於多生產的收益，原本的分工提議還一定划算嗎？",
+      "options": [
+        "一定划算，因為產量變多就不必算成本",
+        "一定划算，因為比較利益會消除交易成本",
+        "不一定，應把協調與交易成本一起算進去"
+      ],
+      "correctIndex": 2,
+      "explanation": "比較利益有助找出分工方向，不代表所有分工都划算。",
+      "knowledgeId": "K041",
+      "detailedExplanation": "即使分工讓兩個人多做了兩杯飲料，若交換、交接或運送要花掉更多資源，實際淨收益仍可能為負。從產量的比較進到決策時，還要看分工所帶來的成本。",
+      "sourceUrl": "https://www.stlouisfed.org/publications/page-one-economics/2013/11/01/the-global-economy-its-a-small-world-after-all"
+    },
+    {
+      "id": "q098",
+      "category": "科學、自然與地理",
+      "date": "2026-12-12",
+      "question": "看到河道突然急轉彎，附近又有一段廢棄河谷時，對河流襲奪最妥當的判斷是什麼？",
+      "options": [
+        "兩個地形特徵就足以確定河流襲奪發生的確切年份",
+        "可能是線索，但要和其他地形或沉積證據一起比對",
+        "只要河道轉彎，就一定與河流襲奪無關"
+      ],
+      "correctIndex": 1,
+      "explanation": "急彎與廢棄河谷可提供線索，不能單獨作為定論。",
+      "knowledgeId": "K007",
+      "detailedExplanation": "研究者會把河道形狀和河階、沉積物或地形高程互相比對，重建水以前往哪裡流。沂蒙山區的案例就是從多種線索共同推斷，而不是只看到一個彎就下結論。",
+      "sourceUrl": "https://authors.library.caltech.edu/records/tbz9z-bhp25"
     }
   ]
 }
