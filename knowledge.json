@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-19",
   "articles": [
     {
       "id": "K001",
@@ -775,6 +775,33 @@
         {
           "title": "浙江省社會科學界聯合會：小寵物，大歷史",
           "url": "https://www.zjskw.gov.cn/art/2022/10/29/art_1229614965_49601.html"
+        }
+      ]
+    },
+    {
+      "id": "K050",
+      "title": "為什麼高爾夫球表面不是光滑的？",
+      "category": "運動",
+      "date": "2026-12-18",
+      "summary": "高爾夫球的表面凹洞會促進邊界層轉為紊流，延後氣流分離，縮小低壓尾流；在典型飛行條件下，壓力阻力減少的效益可超過表面摩擦阻力增加的代價，使整體阻力下降。",
+      "content": "一、凹洞如何減少阻力？\n球體高速飛行時，近表面的氣流可能在球體後方分離，形成低壓尾流。凹洞使邊界層較早進入紊流狀態，藉由混合補充近壁流動的動量，使氣流較晚脫離球面。相較於光滑球體，凹洞球的尾流在適當條件下較小，前後壓差造成的阻力也較低。紊流可能增加表面摩擦，卻能讓總阻力降低；這不是所有速度下都成立的定律。\n\n二、設計的歷史\n早期球手觀察到，使用後帶有刮痕的球往往比光滑的新球飛得更遠。十九世紀的球體表面設計逐漸演進，後來發展為現代凹洞球。\n\n三、倒旋與馬格努斯效應\n球被擊出時若具有倒旋，周圍氣流與壓力分布會改變，產生向上的空氣動力升力，可能延長滯空時間。這與馬格努斯效應有關。凹洞也會影響旋轉球體的升阻特性；棒球、足球與桌球的旋轉飛行同樣涉及相關現象。\n\n四、為何不把汽車都做成凹洞表面？\n凹洞並非普遍有效的減阻方法。形狀、速度、邊界層狀態與使用條件會影響結果；對已採流線外形的物體，任意增加粗糙度反而可能提高阻力。\n\n核心觀念：表面更光滑不一定代表總空氣阻力更小，工程設計需同時考量摩擦阻力與壓力阻力。",
+      "status": "依正式分享補登／公開整理版",
+      "sources": [
+        {
+          "title": "Penn State University：高爾夫球凹洞與飛行距離",
+          "url": "https://www.psu.edu/news/research/story/probing-question-how-do-dimples-make-golf-balls-travel-farther"
+        },
+        {
+          "title": "Caltech：Roughing It",
+          "url": "https://calteches.library.caltech.edu/4512/"
+        },
+        {
+          "title": "Smithsonian Magazine：高爾夫球設計的歷史",
+          "url": "https://www.smithsonianmag.com/innovation/600-years-golf-ball-evolved-primitive-wood-sphere-smart-ball-sensors-180986813/"
+        },
+        {
+          "title": "Bearman 與 Harvey：Golf Ball Aerodynamics",
+          "url": "https://www.cambridge.org/core/journals/aeronautical-quarterly/article/abs/golf-ball-aerodynamics/67FE0903DB1CC12001F1ED1B1261C4B9"
         }
       ]
     }
