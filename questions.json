@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-19",
   "questions": [
     {
       "id": "q001",
@@ -1523,6 +1523,86 @@
       "knowledgeId": "K007",
       "detailedExplanation": "研究者會把河道形狀和河階、沉積物或地形高程互相比對，重建水以前往哪裡流。沂蒙山區的案例就是從多種線索共同推斷，而不是只看到一個彎就下結論。",
       "sourceUrl": "https://authors.library.caltech.edu/records/tbz9z-bhp25"
+    },
+    {
+      "id": "q099",
+      "category": "運動",
+      "date": "2026-12-18",
+      "question": "高爾夫球表面的凹洞在典型飛行條件下，主要如何改變球面附近的氣流？",
+      "options": [
+        "讓氣流更早脫離球面",
+        "使邊界層較早轉為紊流並延後分離",
+        "讓球面附近完全沒有氣流"
+      ],
+      "correctIndex": 1,
+      "explanation": "凹洞促進邊界層轉為紊流，使氣流較晚分離。",
+      "knowledgeId": "K050",
+      "detailedExplanation": "凹洞擾動近表面的氣流，紊流混合能補充近壁流動的動量，使氣流更能沿著球面向後流動，延後分離。後方低壓尾流因此可能縮小，進而降低壓力阻力。",
+      "sourceUrl": "https://calteches.library.caltech.edu/4512/"
+    },
+    {
+      "id": "q100",
+      "category": "運動",
+      "date": "2026-12-18",
+      "question": "高爾夫球的凹洞為什麼可能在表面摩擦阻力增加的情況下，仍讓總阻力下降？",
+      "options": [
+        "壓力阻力下降的幅度可能更大",
+        "凹洞消除了重力",
+        "球在飛行時不再具有質量"
+      ],
+      "correctIndex": 0,
+      "explanation": "壓力阻力減少的效益可能超過表面摩擦阻力增加的代價。",
+      "knowledgeId": "K050",
+      "detailedExplanation": "球體的空氣阻力包含表面摩擦與前後壓力差造成的阻力。在適當飛行條件下，凹洞造成的紊流可能增加摩擦，卻能縮小低壓尾流，使壓力阻力的下降幅度更大，因而降低總阻力。",
+      "sourceUrl": "https://calteches.library.caltech.edu/4512/"
+    },
+    {
+      "id": "q101",
+      "category": "運動",
+      "date": "2026-12-18",
+      "question": "高爾夫球的凹洞設計，最初受到球手哪項觀察啟發？",
+      "options": [
+        "球的顏色越深就一定飛得越遠",
+        "新球一定比舊球飛得遠",
+        "帶有刮痕的舊球有時比光滑新球飛得遠"
+      ],
+      "correctIndex": 2,
+      "explanation": "早期球手發現表面有傷痕的球可能飛得更遠。",
+      "knowledgeId": "K050",
+      "detailedExplanation": "這項經驗促使球體表面設計逐漸改良，後來演變成有規律的凹洞。這是從實際觀察發現表面特徵會影響飛行表現的例子，並不表示任意破壞現代高爾夫球就能改善飛行。",
+      "sourceUrl": "https://www.smithsonianmag.com/innovation/600-years-golf-ball-evolved-primitive-wood-sphere-smart-ball-sensors-180986813/"
+    },
+    {
+      "id": "q102",
+      "category": "運動",
+      "date": "2026-12-18",
+      "question": "高爾夫球的倒旋改變周圍氣流，使球可能受到向上的升力，這與哪個效應有關？",
+      "options": [
+        "都卜勒效應",
+        "馬格努斯效應",
+        "光電效應"
+      ],
+      "correctIndex": 1,
+      "explanation": "旋轉球體受到的空氣動力升力與馬格努斯效應有關。",
+      "knowledgeId": "K050",
+      "detailedExplanation": "倒旋會使球周圍的流場和壓力分布產生不對稱，形成垂直於飛行方向的氣動力。在一般高爾夫球飛行條件下，向上的升力可能延長滯空時間；足球及桌球的旋轉飛行也涉及相似現象。",
+      "sourceUrl": "https://www.psu.edu/news/research/story/probing-question-how-do-dimples-make-golf-balls-travel-farther"
+    },
+    {
+      "id": "q103",
+      "category": "運動",
+      "date": "2026-12-18",
+      "question": "為什麼不能認為汽車表面只要加上高爾夫球式凹洞，就一定能降低風阻？",
+      "options": [
+        "減阻效果取決於外形、速度及流場條件",
+        "所有車輛在空氣中都沒有摩擦阻力",
+        "凹洞只會改變車身顏色"
+      ],
+      "correctIndex": 0,
+      "explanation": "凹洞減阻並非普遍定律，效果取決於物體與流動條件。",
+      "knowledgeId": "K050",
+      "detailedExplanation": "凹洞在適當速度下可改變球體的邊界層與分離位置，但汽車等物體具有不同外形和流場。若原本已有效控制氣流分離，增加粗糙度未必有利，還可能提高摩擦。應以實際的空氣動力測試判斷。",
+      "sourceUrl": "https://www.cambridge.org/core/journals/aeronautical-quarterly/article/abs/golf-ball-aerodynamics/67FE0903DB1CC12001F1ED1B1261C4B9"
     }
   ]
 }
