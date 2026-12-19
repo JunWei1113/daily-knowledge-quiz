@@ -804,6 +804,68 @@
           "url": "https://www.cambridge.org/core/journals/aeronautical-quarterly/article/abs/golf-ball-aerodynamics/67FE0903DB1CC12001F1ED1B1261C4B9"
         }
       ]
+    },
+    {
+      "id": "K051",
+      "title": "岩石為什麼會自己裂成六角形？柱狀節理",
+      "category": "科學、自然與地理",
+      "date": "2026-12-19",
+      "summary": "熔岩冷卻收縮，裂縫逐步向內延伸，把岩體分成截面常呈六角形的長柱。",
+      "content": "一、柱子怎麼形成？\n熔岩凝固後繼續冷卻，岩體想收縮，卻受到周圍岩石限制，因而累積拉應力。裂縫從較早冷卻的區域向內發展，將岩石分割成長柱。這是整塊岩石開裂的結果，不是人工切割，也不是長成一根根巨大的單晶。\n\n二、六角形為何常見？\n裂縫網絡發展時，三條裂縫常以接近 120 度相交；幾何上容易形成近似蜂巢的圖案。裂縫在岩體內部演進時，原本較接近直角的交會也可能逐漸改變。實際冷卻並不均勻，柱體也有三、四、五、七邊等截面。美國加州魔鬼柱國家紀念區約十萬年前的熔岩流留下柱狀節理，其中約 55% 的柱子為六角形。\n\n三、從石柱讀出冷卻歷史\n柱軸通常大致垂直於主要冷卻面，不一定朝上。若冷卻面的方向不同，柱子也可能傾斜、水平或彎曲。在其他條件相近時，冷卻較快通常對應較細的柱體；方向與尺寸能提供冷卻環境的線索，但都不是單獨就能下定論的測量。柱狀節理不限於玄武岩，其他火成岩也可形成。\n\n四、在哪裡看得到？\n台灣澎湖西嶼大菓葉柱狀玄武岩，以及北愛爾蘭海岸的巨人堤道，都是容易想像這種裂縫地貌的例子。",
+      "status": "正式刊登／公開整理版",
+      "sources": [
+        {
+          "title": "美國國家公園管理局：柱狀節理",
+          "url": "https://www.nps.gov/subjects/volcanoes/columnar-jointing.htm"
+        },
+        {
+          "title": "Aydin 與 DeGraff：熔岩裂縫的多邊形演變",
+          "url": "https://irmadev.nps.gov/DataStore/Reference/Profile/42627"
+        },
+        {
+          "title": "Goehring 與 Morris：玄武岩柱狀節理的尺度",
+          "url": "https://doi.org/10.1029/2007JB005018"
+        },
+        {
+          "title": "澎湖國家風景區：大菓葉柱狀玄武岩",
+          "url": "https://www.penghu-nsa.gov.tw/ChiHoOneLer/tour/ThematicTours/MustIsland/NorthLoop.htm"
+        },
+        {
+          "title": "UNESCO：巨人堤道",
+          "url": "https://whc.unesco.org/en/list/369/"
+        }
+      ]
+    },
+    {
+      "id": "K052",
+      "title": "為什麼吃完酸性食物後，建議等一下再刷牙？",
+      "category": "人體",
+      "date": "2026-12-19",
+      "summary": "食物或飲料的酸可暫時降低琺瑯質表面的硬度。美國牙醫學會建議吃酸後先用清水漱口，約一小時後再刷。",
+      "content": "一、為什麼不是每餐都要等？\n柳橙、果汁、汽水等酸性食物與飲料會讓牙齒表面流失部分礦物質、暫時變軟。這時用力刷牙可能加重磨耗。美國牙醫學會建議攝取酸性食物或飲料後先用清水漱口，約一小時後再刷；不是每一餐後都一律要等一小時。\n\n二、無糖可樂也可能造成酸蝕\n飲料裡的酸可直接作用在琺瑯質上，不需要糖或細菌先產酸。蛀牙則是牙菌斑細菌利用糖及部分澱粉產酸，長期反覆脫礦後可能形成蛀洞。兩種機制不同，無糖不等於不酸。\n\n三、唾液如何保護牙齒？\n唾液能稀釋並緩衝酸，也提供鈣與磷酸根；早期脫礦的表面有機會重新獲得礦物質，稱為再礦化。含氟牙膏有助於這個過程，但已磨失的琺瑯質不能重新長回原來的形狀。\n\n四、慢慢喝一下午為何也有影響？\n糖進入口中後，牙菌斑 pH 往往很快下降，再隨時間回升，這段變化稱為史蒂芬曲線。頻繁啜飲含糖飲料，會讓 pH 在未回升時又下降。pH 5.5 只是常用的概略參考，實際臨界值取決於局部鈣、磷酸根等條件。\n\n五、日常怎麼做？\n吃酸後可先用清水漱口，無糖口香糖也能刺激唾液分泌，但不能取代刷牙。維持每天兩次用含氟牙膏與軟毛牙刷輕柔清潔。",
+      "status": "正式刊登／公開整理版",
+      "sources": [
+        {
+          "title": "美國牙醫學會：飲食中的酸與牙齒",
+          "url": "https://www.mouthhealthy.org/all-topics-a-z/dietary-acids-and-your-teeth/"
+        },
+        {
+          "title": "美國國家牙科與顱顏研究所：蛀牙形成與早期修復",
+          "url": "https://www.nidcr.nih.gov/health-info/tooth-decay/more-info/tooth-decay-process"
+        },
+        {
+          "title": "Stephan：口內酸鹼值與蛀牙",
+          "url": "https://doi.org/10.1177/00220345440230040401"
+        },
+        {
+          "title": "Dawes：琺瑯質溶解的臨界 pH",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14653937/"
+        },
+        {
+          "title": "美國牙醫學會：無糖口香糖與唾液",
+          "url": "https://www.mouthhealthy.org/all-topics-a-z/chewing-gum/"
+        }
+      ]
     }
   ]
 }
