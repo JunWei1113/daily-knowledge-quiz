@@ -1603,6 +1603,214 @@
       "knowledgeId": "K050",
       "detailedExplanation": "凹洞在適當速度下可改變球體的邊界層與分離位置，但汽車等物體具有不同外形和流場。若原本已有效控制氣流分離，增加粗糙度未必有利，還可能提高摩擦。應以實際的空氣動力測試判斷。",
       "sourceUrl": "https://www.cambridge.org/core/journals/aeronautical-quarterly/article/abs/golf-ball-aerodynamics/67FE0903DB1CC12001F1ED1B1261C4B9"
+    },
+    {
+      "id": "q104",
+      "category": "科學、自然與地理",
+      "date": "2026-12-19",
+      "question": "熔岩冷卻凝固後，促使岩體出現柱狀節理的直接原因是什麼？",
+      "options": [
+        "受限制的冷卻收縮讓岩體累積拉應力",
+        "熔岩冷卻膨脹，把岩塊擠出地面",
+        "礦物晶體沿河水流動的方向排隊"
+      ],
+      "correctIndex": 0,
+      "explanation": "受限制的熱收縮產生拉應力，一旦超過岩石能承受的程度就會開裂。",
+      "knowledgeId": "K051",
+      "detailedExplanation": "裂縫從較早冷卻的區域往內發展，將連續的岩體分成柱體。排列規則來自裂縫網絡，不代表每根柱子都是一顆巨大晶體。",
+      "sourceUrl": "https://www.nps.gov/subjects/volcanoes/columnar-jointing.htm"
+    },
+    {
+      "id": "q105",
+      "category": "科學、自然與地理",
+      "date": "2026-12-19",
+      "question": "岩體中的裂縫交會點若由三條裂縫以接近 120 度相交，常見的柱體截面是哪種？",
+      "options": [
+        "正方形",
+        "近六角形",
+        "圓形"
+      ],
+      "correctIndex": 1,
+      "explanation": "接近 120 度的裂縫交會常組成近六角形的網絡。",
+      "knowledgeId": "K051",
+      "detailedExplanation": "規則六角形的內角是 120 度，但真實裂縫會隨冷卻與既有裂縫而改變，因此柱狀節理並非每一根都是六邊形。",
+      "sourceUrl": "https://irmadev.nps.gov/DataStore/Reference/Profile/42627"
+    },
+    {
+      "id": "q106",
+      "category": "科學、自然與地理",
+      "date": "2026-12-19",
+      "question": "柱狀節理的柱軸與主要冷卻面通常有什麼關係？",
+      "options": [
+        "總是貼著冷卻面延伸",
+        "總是順著重力方向，不受冷卻面影響",
+        "大致垂直於冷卻面"
+      ],
+      "correctIndex": 2,
+      "explanation": "柱軸通常大致與主要冷卻面垂直。",
+      "knowledgeId": "K051",
+      "detailedExplanation": "裂縫往較晚冷卻的岩體內部發展；冷卻面不一定水平，所以柱子可能斜伸或彎曲，柱軸方向可用來推測冷卻面。",
+      "sourceUrl": "https://www.nps.gov/subjects/volcanoes/columnar-jointing.htm"
+    },
+    {
+      "id": "q107",
+      "category": "科學、自然與地理",
+      "date": "2026-12-19",
+      "question": "其他條件相近時，玄武岩冷卻較快通常會形成哪種柱體？",
+      "options": [
+        "較細的柱體",
+        "較粗的柱體",
+        "粗細一定不變"
+      ],
+      "correctIndex": 0,
+      "explanation": "玄武岩柱體的尺度通常隨冷卻加快而變小。",
+      "knowledgeId": "K051",
+      "detailedExplanation": "在哥倫比亞河玄武岩的觀察中，柱體半徑與冷卻速率呈反向關係。尺寸還會受岩體與熱傳條件影響，不能憑柱寬單獨算出冷卻速度。",
+      "sourceUrl": "https://doi.org/10.1029/2007JB005018"
+    },
+    {
+      "id": "q108",
+      "category": "科學、自然與地理",
+      "date": "2026-12-19",
+      "question": "哪一個地景是台灣可見的柱狀玄武岩例子？",
+      "options": [
+        "北投地熱谷",
+        "澎湖西嶼大菓葉",
+        "花蓮清水斷崖"
+      ],
+      "correctIndex": 1,
+      "explanation": "大菓葉柱狀玄武岩位在澎湖西嶼。",
+      "knowledgeId": "K051",
+      "detailedExplanation": "大菓葉海邊可近距離看到多根玄武岩柱排成岩壁，柱體由岩體裂開形成。北愛爾蘭的巨人堤道是另一個不同地區的例子。",
+      "sourceUrl": "https://www.penghu-nsa.gov.tw/ChiHoOneLer/tour/ThematicTours/MustIsland/NorthLoop.htm"
+    },
+    {
+      "id": "q109",
+      "category": "科學、自然與地理",
+      "date": "2026-12-19",
+      "question": "美國國家公園管理局記載，加州魔鬼柱的柱體約有多少比例呈六角形截面？",
+      "options": [
+        "約 15%",
+        "約 35%",
+        "約 55%"
+      ],
+      "correctIndex": 2,
+      "explanation": "魔鬼柱國家紀念區約 55% 的柱體有六角形截面。",
+      "knowledgeId": "K051",
+      "detailedExplanation": "這是特定地點的觀察，而非所有柱狀節理的通用比例。當地六角形比例相當高，仍看得到其他邊數的柱體。",
+      "sourceUrl": "https://www.nps.gov/subjects/volcanoes/columnar-jointing.htm"
+    },
+    {
+      "id": "q110",
+      "category": "人體",
+      "date": "2026-12-19",
+      "question": "按美國牙醫學會建議，喝完酸性果汁後，哪個做法較合適？",
+      "options": [
+        "先用清水漱口，約一小時後再刷牙",
+        "立即加大力道刷牙",
+        "直接省略當天的刷牙"
+      ],
+      "correctIndex": 0,
+      "explanation": "先清水漱口並稍後再刷，讓唾液有時間清除酸、幫助表面再硬化。",
+      "knowledgeId": "K052",
+      "detailedExplanation": "酸性飲食可暫時軟化琺瑯質表面，此時用力刷可能加重磨耗。約一小時是美國牙醫學會針對酸性食物的建議，不是每餐都要遵守的通則。",
+      "sourceUrl": "https://www.mouthhealthy.org/all-topics-a-z/dietary-acids-and-your-teeth/"
+    },
+    {
+      "id": "q111",
+      "category": "人體",
+      "date": "2026-12-19",
+      "question": "為什麼無糖可樂仍可能使牙齒酸蝕？",
+      "options": [
+        "因為沒有糖的飲料不會接觸牙齒表面",
+        "因為飲料本身的酸可直接溶出琺瑯質礦物",
+        "因為飲料一定要含糖才會產生酸蝕"
+      ],
+      "correctIndex": 1,
+      "explanation": "飲料本身的酸就能造成酸蝕，不必先由細菌把糖轉成酸。",
+      "knowledgeId": "K052",
+      "detailedExplanation": "酸蝕與蛀牙可同時出現，卻不是同一機制。飲料酸可直接影響牙齒；蛀牙則涉及牙菌斑細菌以可發酵的碳水化合物產酸。",
+      "sourceUrl": "https://www.mouthhealthy.org/all-topics-a-z/dietary-acids-and-your-teeth/"
+    },
+    {
+      "id": "q112",
+      "category": "人體",
+      "date": "2026-12-19",
+      "question": "牙齒早期脫礦時，哪個敘述最符合再礦化？",
+      "options": [
+        "牙齒完全磨掉的一層會長回原狀",
+        "琺瑯質細胞會重新分裂補滿蛀洞",
+        "唾液中的礦物質有機會回到尚未形成蛀洞的表面"
+      ],
+      "correctIndex": 2,
+      "explanation": "唾液中的鈣、磷酸根可補回部分流失的礦物質。",
+      "knowledgeId": "K052",
+      "detailedExplanation": "早期脫礦仍可能逆轉，含氟牙膏可協助保護及再礦化。這與讓已磨掉的琺瑯質或形成的蛀洞重新長回來不同。",
+      "sourceUrl": "https://www.nidcr.nih.gov/health-info/tooth-decay/more-info/tooth-decay-process"
+    },
+    {
+      "id": "q113",
+      "category": "人體",
+      "date": "2026-12-19",
+      "question": "每隔幾分鐘喝一口含糖飲料，牙菌斑的 pH 可能怎麼變？",
+      "options": [
+        "還沒恢復就再次下降",
+        "每一口都使 pH 更高",
+        "pH 完全不受啜飲頻率影響"
+      ],
+      "correctIndex": 0,
+      "explanation": "重複攝取糖，可能讓牙菌斑反覆產酸。",
+      "knowledgeId": "K052",
+      "detailedExplanation": "史蒂芬曲線描述糖分刺激後牙菌斑 pH 先下降，再逐漸回升。若回升途中再次喝入含糖飲料，牙齒就可能經歷更多次酸性變化。",
+      "sourceUrl": "https://doi.org/10.1177/00220345440230040401"
+    },
+    {
+      "id": "q114",
+      "category": "人體",
+      "date": "2026-12-19",
+      "question": "琺瑯質脫礦的臨界 pH，為什麼不能一律定為 5.5？",
+      "options": [
+        "所有人的唾液成分都一樣",
+        "局部鈣與磷酸根濃度會改變這個臨界值",
+        "琺瑯質的礦物溶解與 pH 完全無關"
+      ],
+      "correctIndex": 1,
+      "explanation": "約 5.5 是參考值，實際臨界值與周圍液體的礦物質濃度有關。",
+      "knowledgeId": "K052",
+      "detailedExplanation": "判斷琺瑯質是否淨流失礦物，除了酸鹼值，也要看周遭液體中的鈣與磷酸根是否足以維持礦物平衡。不能用同一個 pH 值判定所有飲食與口腔條件。",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/14653937/"
+    },
+    {
+      "id": "q115",
+      "category": "人體",
+      "date": "2026-12-19",
+      "question": "嚼無糖口香糖為什麼可能幫助口腔恢復？",
+      "options": [
+        "能取代含氟牙膏",
+        "能讓已磨損的琺瑯質重新長回來",
+        "能刺激唾液分泌"
+      ],
+      "correctIndex": 2,
+      "explanation": "咀嚼可增加唾液流量，幫助稀釋和緩衝酸。",
+      "knowledgeId": "K052",
+      "detailedExplanation": "這是輔助手段，唾液可幫忙帶走殘留酸並提供礦物質；無糖口香糖不能代替每日刷牙清潔。",
+      "sourceUrl": "https://www.mouthhealthy.org/all-topics-a-z/chewing-gum/"
+    },
+    {
+      "id": "q116",
+      "category": "科學、自然與地理",
+      "date": "2026-12-03",
+      "question": "月球背面長期不朝向地球，是否也長期照不到太陽？",
+      "options": [
+        "否，月球背面也有白天與黑夜",
+        "是，地球一直替月球背面擋住陽光",
+        "是，太陽只能照亮朝向地球的半球"
+      ],
+      "correctIndex": 0,
+      "explanation": "朝不朝向地球，與當時是否受到太陽照射，是兩回事。",
+      "knowledgeId": "K005",
+      "detailedExplanation": "月球受到潮汐鎖定而大致以同一面朝向地球，但它在軌道上的位置會變。從地球看見新月時，月球背面大部分正處於白天。",
+      "sourceUrl": "https://science.nasa.gov/moon/top-moon-questions/"
     }
   ]
 }
