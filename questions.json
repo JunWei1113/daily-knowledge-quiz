@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-20",
   "questions": [
     {
       "id": "q001",
@@ -1811,6 +1811,102 @@
       "knowledgeId": "K005",
       "detailedExplanation": "月球受到潮汐鎖定而大致以同一面朝向地球，但它在軌道上的位置會變。從地球看見新月時，月球背面大部分正處於白天。",
       "sourceUrl": "https://science.nasa.gov/moon/top-moon-questions/"
+    },
+    {
+      "id": "q117",
+      "category": "經濟",
+      "date": "2026-12-20",
+      "question": "已付出的費用，符合什麼條件才算沉沒成本？",
+      "options": [
+        "已支出，而且無法收回",
+        "尚未支出，但已列入下個月的預算",
+        "已支出，但現在仍能全額退款"
+      ],
+      "correctIndex": 0,
+      "explanation": "沉沒成本要同時符合已投入、無法收回。",
+      "knowledgeId": "K053",
+      "detailedExplanation": "比較現在的選項時，無法收回的既有支出不因決定而變。能退款的款項則不同：選擇取消會拿回錢，所以要算進比較。",
+      "sourceUrl": "https://doi.org/10.1016/0749-5978(85)90049-4"
+    },
+    {
+      "id": "q118",
+      "category": "經濟",
+      "date": "2026-12-20",
+      "question": "重做的工時估計比沿用舊架構少。如果打算用沉沒成本的觀念決策，下列哪一項仍應納入比較？",
+      "options": [
+        "只因付出過就想保住的 100 小時",
+        "切換後還要付出的資料遷移與維護成本",
+        "已結案且不受這次決定影響的費用"
+      ],
+      "correctIndex": 1,
+      "explanation": "資料遷移與維護若會因方案而改變，就是相關的未來成本。",
+      "knowledgeId": "K053",
+      "detailedExplanation": "不計入不能收回的 100 小時，不等於一律重做。舊程式能否沿用，以及遷移、維護與轉換風險，都可能改變兩方案的未來淨效益。",
+      "sourceUrl": "https://doi.org/10.1016/0749-5978(85)90049-4"
+    },
+    {
+      "id": "q119",
+      "category": "經濟",
+      "date": "2026-12-20",
+      "question": "Arkes 與 Blumer 的劇院季票實地研究，在接下來六個月觀察到什麼？",
+      "options": [
+        "原先付較多的人平均看更少場",
+        "各組的出席次數完全相同",
+        "原先付較多的人看了更多場"
+      ],
+      "correctIndex": 2,
+      "explanation": "支付較高季票價格的顧客，後續出席場次較多。",
+      "knowledgeId": "K053",
+      "detailedExplanation": "票價一旦付清，未來每次去不去都不能取回票價。研究的出席差異說明已付款項可能影響後續行為；不能單從出席次數判定每位顧客是否做了不划算的決定。",
+      "sourceUrl": "https://doi.org/10.1016/0749-5978(85)90049-4"
+    },
+    {
+      "id": "q120",
+      "category": "經濟",
+      "date": "2026-12-20",
+      "question": "某人覺得電影已不值得再看，卻說「不看完就顯得我白花了錢」。這最符合研究指出的哪種心理？",
+      "options": [
+        "不想讓已投入的資源看起來用得很浪費",
+        "留下便能向影院拿回已付的票價",
+        "繼續看的預期樂趣高於離場"
+      ],
+      "correctIndex": 0,
+      "explanation": "不想顯得浪費，可能讓人持續投入。",
+      "knowledgeId": "K053",
+      "detailedExplanation": "想證明過去的決定值得，會把本來不影響未來的支出帶回決策。如果繼續真的有更好預期效益，留下並不必然是謬誤。關鍵是理由是否只剩先前的付出。",
+      "sourceUrl": "https://doi.org/10.1016/0749-5978(85)90049-4"
+    },
+    {
+      "id": "q121",
+      "category": "科學、自然與地理",
+      "date": "2026-12-19",
+      "question": "下列哪一項說明柱狀節理並非玄武岩獨有？",
+      "options": [
+        "所有規則石柱都是經人為切割",
+        "美國懷俄明州魔鬼塔的響岩斑岩也具有柱狀節理",
+        "只要火成岩不是玄武岩，就不會因冷卻而開裂"
+      ],
+      "correctIndex": 1,
+      "explanation": "魔鬼塔的柱狀節理出現在響岩斑岩中。",
+      "knowledgeId": "K051",
+      "detailedExplanation": "柱狀節理描寫由冷卻收縮裂縫形成的岩體結構，不是岩石成分的名稱。玄武岩的例子很多，其他火成岩也能留下類似裂縫。",
+      "sourceUrl": "https://www.nps.gov/articles/nps-geodiversity-atlas-devils-tower-national-monument-wyoming.htm"
+    },
+    {
+      "id": "q122",
+      "category": "科學、自然與地理",
+      "date": "2026-08-17",
+      "question": "寒冬時，湖面形成冰層對下方湖水通常有什麼作用？",
+      "options": [
+        "讓湖水比沒有冰時更快散熱",
+        "保證任何水深的湖都不會凍到底",
+        "減緩下層湖水向冷空氣散熱"
+      ],
+      "correctIndex": 2,
+      "explanation": "表面的冰層可隔熱，下方水體不再直接接觸冷空氣。",
+      "knowledgeId": "K002",
+      "detailedExplanation": "冰層能減慢湖水向外散熱，有些湖泊因而能在冰下維持液態水，讓水生動物越冬。但深度、天氣等條件不同，不能保證所有水域都不會凍到底。",
+      "sourceUrl": "https://www.pwd.org/faqs/how-does-lake-freeze/"
     }
   ]
 }
