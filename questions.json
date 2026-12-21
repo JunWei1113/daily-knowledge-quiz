@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-21",
   "questions": [
     {
       "id": "q001",
@@ -1907,6 +1907,118 @@
       "knowledgeId": "K002",
       "detailedExplanation": "冰層能減慢湖水向外散熱，有些湖泊因而能在冰下維持液態水，讓水生動物越冬。但深度、天氣等條件不同，不能保證所有水域都不會凍到底。",
       "sourceUrl": "https://www.pwd.org/faqs/how-does-lake-freeze/"
+    },
+    {
+      "id": "q123",
+      "category": "交通與生活",
+      "date": "2026-12-21",
+      "question": "完整的圓形人孔蓋直徑 60 公分，圓形淨開口直徑 56 公分。為什麼把圓蓋側立也不能把它整片送進開口？",
+      "options": [
+        "側立後，仍有至少一條 60 公分的直徑方向必須通過開口",
+        "蓋子轉動時會膨脹成 79.2 公分",
+        "蓋子一側立就比平放時重"
+      ],
+      "correctIndex": 0,
+      "explanation": "轉動不會縮短圓蓋的直徑。",
+      "knowledgeId": "K054",
+      "detailedExplanation": "開口受承托蓋子的凸緣限制；它在任何方向最寬都只有 56 公分。即使試圖側立，圓蓋穿過孔平面時仍須容納一條 60 公分的中心弦。",
+      "sourceUrl": "https://www.apsu.edu/mathematics/MathTrailBooklet.pdf#page=18"
+    },
+    {
+      "id": "q124",
+      "category": "交通與生活",
+      "date": "2026-12-21",
+      "question": "在理想薄板模型裡，邊長 60 公分的方蓋為何可能側立穿過邊長 56 公分的方孔？",
+      "options": [
+        "孔的四邊加起來比蓋子厚度長",
+        "方孔對角線約 79.2 公分，比蓋子側立時沿孔平面展開的一邊長",
+        "正方形旋轉後邊長會縮短到不足 56 公分"
+      ],
+      "correctIndex": 1,
+      "explanation": "方孔的對角線長於 60 公分，可以提供較長的通過方向。",
+      "knowledgeId": "K054",
+      "detailedExplanation": "56×√2 約為 79.2。側立薄板時可以讓沿孔平面的一邊對齊對角線；這只是幾何模型，厚度與固定結構會影響真實情況。",
+      "sourceUrl": "https://people.sc.fsu.edu/~jburkardt/fun/puzzles/manhole_solution.html"
+    },
+    {
+      "id": "q125",
+      "category": "交通與生活",
+      "date": "2026-12-21",
+      "question": "把圓蓋裝回圓框時，和沒有其他定位構造的方蓋相比，有什麼操作上的便利？",
+      "options": [
+        "不必把任何蓋子抬離地面",
+        "蓋子可承載任何車輛",
+        "通常不必先把蓋子的四角對準框"
+      ],
+      "correctIndex": 2,
+      "explanation": "圓形繞中心轉動時，外部輪廓相同。",
+      "knowledgeId": "K054",
+      "detailedExplanation": "如果圓蓋有特殊鉸鏈、鎖或定位設計，仍需照設計就位。這裡的差別只在外形：圓形沒有需要對準的四個角。",
+      "sourceUrl": "https://ed.ted.com/lessons/why-are-manhole-covers-round-marc-chamberland"
+    },
+    {
+      "id": "q126",
+      "category": "交通與生活",
+      "date": "2026-12-21",
+      "question": "下列哪個敘述最能定義勒洛三角形的「等寬」？",
+      "options": [
+        "任取方向，貼住圖形兩側的平行線間距都一樣",
+        "從中心到輪廓上每一點的距離都一樣",
+        "輪廓每一點轉動時都停在原位"
+      ],
+      "correctIndex": 0,
+      "explanation": "等寬比較的是平行支撐線之間的距離，不是中心到邊界的半徑。",
+      "knowledgeId": "K054",
+      "detailedExplanation": "勒洛三角形由三段圓弧圍成，寬度固定，但中心到輪廓的距離並不處處相同。圓形不是唯一的等寬圖形。",
+      "sourceUrl": "https://math.hmc.edu/funfacts/reuleaux-wheel/"
+    },
+    {
+      "id": "q127",
+      "category": "交通與生活",
+      "date": "2026-12-21",
+      "question": "人孔蓋的形狀已能阻止蓋板整片掉入，為什麼仍須另外驗證承載能力？",
+      "options": [
+        "形狀安全代表承載要求自動降低",
+        "蓋板不能穿孔，不代表它能承受車輪或其他外力",
+        "承載能力只和是否有四個角有關"
+      ],
+      "correctIndex": 1,
+      "explanation": "防止蓋板穿過開口與防止蓋板在荷重下破壞，是兩個不同要求。",
+      "knowledgeId": "K054",
+      "detailedExplanation": "幾何只能限制某些移動方式；材料、尺寸、框體及承托條件仍影響承載能力。固定與防滑也要分開檢查。",
+      "sourceUrl": "https://www.osha.gov/laws-regs/standardinterpretations/2010-04-06"
+    },
+    {
+      "id": "q128",
+      "category": "音樂",
+      "date": "2026-08-31",
+      "question": "ISO 16 設定的標準調音音高 A 是多少？",
+      "options": [
+        "432 Hz",
+        "442 Hz",
+        "440 Hz"
+      ],
+      "correctIndex": 2,
+      "explanation": "ISO 16 的標準基準是 440 Hz。",
+      "knowledgeId": "K035",
+      "detailedExplanation": "這是標準指定的基準，不是說每個樂團都只准用這個頻率。不同樂團仍可能約定其他調音高度；這也與由哪個樂器發出基準音不同。",
+      "sourceUrl": "https://www.iso.org/standard/3601.html"
+    },
+    {
+      "id": "q129",
+      "category": "藝術",
+      "date": "2026-11-25",
+      "question": "蛋彩通常乾得較快，畫家可以採用哪種方式逐步建立細節？",
+      "options": [
+        "用薄而短的筆觸，待前一層乾後逐次疊加",
+        "依賴數天都保持濕潤的單一厚層",
+        "把蛋黃當溶劑洗掉已畫好的每一層"
+      ],
+      "correctIndex": 0,
+      "explanation": "蛋彩較快乾燥，適合用細小筆觸與薄層逐步建立。",
+      "knowledgeId": "K039",
+      "detailedExplanation": "水分散失後，筆觸可以很快乾到能疊加下一筆。與能在較長時間混色的油彩相比，蛋彩常用短筆觸或薄層控制明暗。",
+      "sourceUrl": "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/paintings.html"
     }
   ]
 }
