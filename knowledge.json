@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-21",
   "articles": [
     {
       "id": "K001",
@@ -518,7 +518,12 @@
       "summary": "交響樂團通常由雙簧管提供調音用的A音。",
       "content": "一、樂團為什麼需要統一調音？\n不同樂器的音準可能因環境、構造及演奏方式而變化。演出前先取得共同參考音，有助於不同聲部在合奏時保持音高一致。\n\n二、雙簧管扮演什麼角色？\n交響樂團通常由雙簧管提供A音，其他演奏者依該參考音調整自己的樂器。這是一種常見的樂團慣例，而不是所有演出形式都必須遵守的唯一方式。\n\n三、440 Hz是什麼？\nA4常以每秒440次振動作為參考音高，但不同樂團或歷史演奏可能採用其他基準。調音標準與音樂作品的調性並不是同一件事。",
       "status": "歷史摘要／延伸重建版",
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.iso.org/standard/3601.html",
+          "title": "ISO 16：標準調音頻率"
+        }
+      ]
     },
     {
       "id": "K036",
@@ -575,7 +580,12 @@
       "summary": "傳統蛋彩畫常使用蛋黃等作為顏料的結合媒介。",
       "content": "一、蛋彩畫如何形成？\n顏料粉末需要結合媒介，才能附著於畫面。傳統蛋彩畫常用蛋黃等材料調和顏料，乾燥後形成繪畫色層。\n\n二、和油畫有什麼不同？\n蛋彩通常乾燥較快，畫家可以透過細緻筆觸及分層建立色彩。油畫使用不同的結合媒介，乾燥及混色特性也有所不同。\n\n三、材料與技法\n選擇繪畫媒介會影響操作時間、色層效果及保存方式。蛋彩不是指畫面必須呈現蛋的顏色，而是與顏料的結合媒介有關。",
       "status": "歷史摘要／延伸重建版",
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/paintings.html",
+          "title": "加拿大文物保存研究所：繪畫媒介與保存"
+        }
+      ]
     },
     {
       "id": "K040",
@@ -891,6 +901,37 @@
         {
           "title": "Roth、Robbert 與 Straus：沉沒成本效應統合分析",
           "url": "https://doi.org/10.1007/s40685-014-0014-8"
+        }
+      ]
+    },
+    {
+      "id": "K054",
+      "title": "為什麼路上的人孔蓋大多是圓形？",
+      "category": "交通與生活",
+      "date": "2026-12-21",
+      "summary": "圓蓋在所有方向都比圓形淨開口寬，無法整片穿過；圓形也讓裝回和搬運比較方便。",
+      "content": "一、如何用形狀降低掉落風險？\n圓形蓋子擱在井框的承托凸緣上，凸緣內側的有效開口比蓋子小。例如蓋子直徑 60 公分，淨開口 56 公分；無論轉向或側立，圓蓋在通過開口時仍至少有一條直徑方向要容納 60 公分，因此完整的蓋子不能穿過 56 公分的圓孔。這並不是因為人孔蓋太重。\n\n二、方形蓋一定會掉下去嗎？\n不一定。以理想薄板為例，邊長 56 公分的方形淨開口，其對角線約 79.2 公分，大於邊長 60 公分的方蓋。如果把蓋子側立，理論上可沿開口的對角線送入；真實裝置還要看蓋子厚度、凸緣、鉸鏈與固定件。方形或矩形同樣能透過這些設計安全使用。\n\n三、圓形的其他好處\n圓蓋旋轉後外形不變，裝回圓框不用先對準四個角；在適當搬運條件下，也能沿邊緣滾動，而不必一路整片抬著。實際開啟或搬運仍須使用合適設備。\n\n四、不是圓形也能有固定寬度嗎？\n勒洛三角形可用等邊三角形的三個頂點作為圓心，分別畫出連接另兩點的圓弧。輪廓雖然不是圓，兩條彼此平行、剛好貼住輪廓的支撐線之間，無論朝哪個方向量，距離都一樣。這叫等寬曲線，而圓形只是其中一種。\n\n五、把安全做進形狀裡\n從限制電子零件反插，到機械的安全連鎖，結構可以先替使用者擋掉部分錯誤。人孔蓋也一樣，但好形狀不能代替對承載、固定與防滑的檢查。",
+      "status": "正式刊登／公開整理版",
+      "sources": [
+        {
+          "title": "Austin Peay State University：數學步道教材",
+          "url": "https://www.apsu.edu/mathematics/MathTrailBooklet.pdf#page=18"
+        },
+        {
+          "title": "Marc Chamberland：人孔蓋為什麼是圓形？",
+          "url": "https://ed.ted.com/lessons/why-are-manhole-covers-round-marc-chamberland"
+        },
+        {
+          "title": "Harvey Mudd College：勒洛三角形與等寬",
+          "url": "https://math.hmc.edu/funfacts/reuleaux-wheel/"
+        },
+        {
+          "title": "Florida State University：人孔蓋幾何題",
+          "url": "https://people.sc.fsu.edu/~jburkardt/fun/puzzles/manhole_solution.html"
+        },
+        {
+          "title": "美國職業安全衛生署：工地人孔蓋的荷重規則",
+          "url": "https://www.osha.gov/laws-regs/standardinterpretations/2010-04-06"
         }
       ]
     }
