@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-24",
   "questions": [
     {
       "id": "q001",
@@ -2019,6 +2019,230 @@
       "knowledgeId": "K039",
       "detailedExplanation": "水分散失後，筆觸可以很快乾到能疊加下一筆。與能在較長時間混色的油彩相比，蛋彩常用短筆觸或薄層控制明暗。",
       "sourceUrl": "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/paintings.html"
+    },
+    {
+      "id": "q130",
+      "category": "歷史與建築",
+      "date": "2026-12-23",
+      "question": "為什麼羅塞塔石碑上的三種書寫系統實際只用到兩種語言？",
+      "options": [
+        "象形文字與世俗體都是埃及語的書寫方式",
+        "希臘文與世俗體都是同一種古希臘語",
+        "石碑其中一層完全沒有文字"
+      ],
+      "correctIndex": 0,
+      "explanation": "象形文字與世俗體都用於埃及語，另一語言是希臘語。",
+      "knowledgeId": "K055",
+      "detailedExplanation": "語言並不等於書寫系統。同一種語言可以使用不同文字或書體，這塊石碑因而提供同份敕令的三種書寫版本。",
+      "sourceUrl": "https://www.britishmuseum.org/sites/default/files/2022-10/Hieroglyphs_unlocking_ancient_Egypt_large_print_guide_The_British_Museum.pdf#page=22"
+    },
+    {
+      "id": "q131",
+      "category": "歷史與建築",
+      "date": "2026-12-23",
+      "question": "羅塞塔石碑的西元前196年銘文原本記錄什麼？",
+      "options": [
+        "埃及航海者的世界地圖",
+        "祭司制定、涉及托勒密五世的敕令",
+        "商博良破解象形文字的研究筆記"
+      ],
+      "correctIndex": 1,
+      "explanation": "銘文是涉及托勒密五世的祭司敕令。",
+      "knowledgeId": "K055",
+      "detailedExplanation": "它並不是字典；重要性在於同份敕令有不同文字版本，可用熟悉的希臘文作為比對基礎。",
+      "sourceUrl": "https://www.britishmuseum.org/sites/default/files/2022-10/Hieroglyphs_unlocking_ancient_Egypt_large_print_guide_The_British_Museum.pdf#page=22"
+    },
+    {
+      "id": "q132",
+      "category": "歷史與建築",
+      "date": "2026-12-23",
+      "question": "羅塞塔石碑在1799年是在什麼情況下重新發現的？",
+      "options": [
+        "商博良到大英博物館整理展品",
+        "希臘人在神殿新刻一塊石碑",
+        "法軍在埃及拉希德附近修築堡壘"
+      ],
+      "correctIndex": 2,
+      "explanation": "法軍重建堡壘時發現了石碑。",
+      "knowledgeId": "K055",
+      "detailedExplanation": "拉希德的歐洲舊稱 Rosette 成為石碑名稱來源；1802年石碑抵達英國。發現和解讀是不同事件。",
+      "sourceUrl": "https://www.britishmuseum.org/sites/default/files/2022-10/Hieroglyphs_unlocking_ancient_Egypt_large_print_guide_The_British_Museum.pdf#page=22"
+    },
+    {
+      "id": "q133",
+      "category": "歷史與建築",
+      "date": "2026-12-23",
+      "question": "埃及象形文字中的王名圈（cartouche）為何能提供解讀線索？",
+      "options": [
+        "圈住的王室專名可與已知文字中的人名比對",
+        "框內文字一定代表所有埃及語單字的讀音",
+        "所有王名圈的符號完全相同"
+      ],
+      "correctIndex": 0,
+      "explanation": "王名圈提供跨語言的專名比對線索。",
+      "knowledgeId": "K055",
+      "detailedExplanation": "人名在同一敕令的不同文字版本中比較容易定位。學者利用相近的名稱及符號順序，逐漸驗證符號與語音的可能對應。",
+      "sourceUrl": "https://www.britishmuseum.org/sites/default/files/2022-10/Hieroglyphs_unlocking_ancient_Egypt_large_print_guide_The_British_Museum.pdf#page=35"
+    },
+    {
+      "id": "q134",
+      "category": "歷史與建築",
+      "date": "2026-12-23",
+      "question": "1822年商博良的主要突破之一，是認識到什麼？",
+      "options": [
+        "古埃及符號全都只表示物品外觀",
+        "表音符號不限於外國人名，而可用來記錄埃及語",
+        "不用其他文獻就能翻譯所有古文字"
+      ],
+      "correctIndex": 1,
+      "explanation": "表音文字本來就是埃及書寫系統的一部分。",
+      "knowledgeId": "K055",
+      "detailedExplanation": "商博良結合王名、科普特語及其他文物的文字驗證，說明表音不限於外國王名，協助建立通向解讀埃及語的關鍵方法。",
+      "sourceUrl": "https://www.britishmuseum.org/sites/default/files/2022-10/Hieroglyphs_unlocking_ancient_Egypt_large_print_guide_The_British_Museum.pdf#page=35"
+    },
+    {
+      "id": "q135",
+      "category": "歷史與建築",
+      "date": "2026-12-23",
+      "question": "古埃及象形文字中的限定符號主要有何作用？",
+      "options": [
+        "每個都必須念出固定音節",
+        "用來標示石碑高度",
+        "提示詞語的意義類別，通常不發音"
+      ],
+      "correctIndex": 2,
+      "explanation": "限定符號提供詞義類別的線索。",
+      "knowledgeId": "K055",
+      "detailedExplanation": "某些讀音相近的詞具有不同意思，限定符號有助讀者分辨語義。這些符號不同於單純記錄語音的符號。",
+      "sourceUrl": "https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_Ancient_Egypt_A_Resource_for_Educators.pdf#page=48"
+    },
+    {
+      "id": "q136",
+      "category": "歷史與建築",
+      "date": "2026-12-23",
+      "question": "某個埃及象形符號畫得像動物，是否在每個語境中都表示該動物？",
+      "options": [
+        "不一定；它也可能代表讀音而非圖像本身",
+        "一定；古埃及從未使用表音符號",
+        "一定；每個圖像只有固定詞義"
+      ],
+      "correctIndex": 0,
+      "explanation": "部分圖像也用於表音。",
+      "knowledgeId": "K055",
+      "detailedExplanation": "這使文字能表示抽象詞與語音，有些符號表示一個或數個輔音。同一符號也可能依語境有不同作用。",
+      "sourceUrl": "https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_Ancient_Egypt_A_Resource_for_Educators.pdf#page=48"
+    },
+    {
+      "id": "q137",
+      "category": "歷史與建築",
+      "date": "2026-12-23",
+      "question": "Apple Silicon Mac 上的 Rosetta 2 主要用來做什麼？",
+      "options": [
+        "把古埃及象形文字翻譯為中文",
+        "協助執行許多原本為 Intel 處理器設計的 Mac 程式",
+        "直接安裝任何 Android 程式"
+      ],
+      "correctIndex": 1,
+      "explanation": "Rosetta 2 可轉譯 Intel 架構程式。",
+      "knowledgeId": "K055",
+      "detailedExplanation": "它是處理器架構之間的程式轉譯技術，而非自然語言翻譯。許多 Intel Mac 應用能藉此在 Apple Silicon 上執行，但存在相容性限制。",
+      "sourceUrl": "https://developer.apple.com/documentation/apple-silicon/about-the-rosetta-translation-environment?changes=_5"
+    },
+    {
+      "id": "q138",
+      "category": "科學、自然與地理",
+      "date": "2026-08-24",
+      "question": "為了減少切洋蔥時眼睛刺激，哪個做法可能有所幫助？",
+      "options": [
+        "切之前先將洋蔥冷藏",
+        "切之前將洋蔥捏得更碎",
+        "切時刻意靠得更近"
+      ],
+      "correctIndex": 0,
+      "explanation": "冷藏可減少刺激性物質逸散。",
+      "knowledgeId": "K003",
+      "detailedExplanation": "降溫有助減緩部分反應或揮發，但不保證完全不流淚。",
+      "sourceUrl": "https://www.aao.org/eye-health/tips-prevention/stop-onions-from-making-you-cry"
+    },
+    {
+      "id": "q139",
+      "category": "科技、資訊與工程",
+      "date": "2026-08-23",
+      "question": "如果需要產生難以預測的密碼重設權杖，應使用哪種亂數來源？",
+      "options": [
+        "固定種子的一般偽隨機數",
+        "專為密碼學安全用途設計的亂數機制",
+        "依目前日期排序產生的數列"
+      ],
+      "correctIndex": 1,
+      "explanation": "安全權杖需要密碼學安全亂數。",
+      "knowledgeId": "K018",
+      "detailedExplanation": "一般偽隨機數適合模擬測試，卻可能被預測。安全用途宜使用成熟安全函式庫或作業系統提供的適當機制。",
+      "sourceUrl": "https://docs.python.org/3/library/random.html"
+    },
+    {
+      "id": "q140",
+      "category": "科技、資訊與工程",
+      "date": "2026-08-25",
+      "question": "反覆解碼並重新使用有損 JPEG 編碼同一張照片，可能出現什麼結果？",
+      "options": [
+        "每次編碼都會補回消失的細節",
+        "檔案一定會變成無損格式",
+        "失真可能累積，細節品質下降"
+      ],
+      "correctIndex": 2,
+      "explanation": "重新編碼可能再次捨棄資訊。",
+      "knowledgeId": "K019",
+      "detailedExplanation": "JPEG 解碼不能取回先前丟掉的細節，重新編碼可能出現更多方塊或模糊失真。應保留原始檔以供後續編輯。",
+      "sourceUrl": "https://helpx.adobe.com/tw/photoshop-elements/desktop/saving-printing-and-sharing-photos/optimizing-images-jpeg-format.html"
+    },
+    {
+      "id": "q141",
+      "category": "科技、資訊與工程",
+      "date": "2026-08-27",
+      "question": "兩個帳號選了相同密碼，為何使用不同鹽值後儲存的驗證雜湊通常不一樣？",
+      "options": [
+        "鹽值參與雜湊計算，使輸入不同",
+        "鹽值會公開密碼明文",
+        "鹽值會自動更換密碼"
+      ],
+      "correctIndex": 0,
+      "explanation": "獨立鹽值使雜湊輸入不同。",
+      "knowledgeId": "K021",
+      "detailedExplanation": "這可減少相同密碼對應同一儲存值的情況，也降低事先計算結果大量重用的效益。鹽值不能取代適當的密碼雜湊機制。",
+      "sourceUrl": "https://pages.nist.gov/800-63-4/sp800-63b.html"
+    },
+    {
+      "id": "q142",
+      "category": "科技、資訊與工程",
+      "date": "2026-08-27",
+      "question": "密碼雜湊為什麼要設計適當的運算成本，而不是一味追求最快速度？",
+      "options": [
+        "讓雜湊值可以逆向解密",
+        "增加大量猜測密碼所需的運算成本",
+        "保證所有弱密碼都安全"
+      ],
+      "correctIndex": 1,
+      "explanation": "適當的運算成本增加猜測所需資源。",
+      "knowledgeId": "K021",
+      "detailedExplanation": "密碼雜湊要兼顧登入效能及攻擊成本。增加成本不能保證弱密碼安全，也不能取代獨立鹽值。",
+      "sourceUrl": "https://pages.nist.gov/800-63-4/sp800-63b.html"
+    },
+    {
+      "id": "q143",
+      "category": "藝術",
+      "date": "2026-11-02",
+      "question": "十九世紀製造出合成群青後，藝術顏料使用出現什麼變化？",
+      "options": [
+        "必須用比青金石更昂貴的材料",
+        "所有天然群青作品都變色了",
+        "取得這種藍色顏料的成本降低"
+      ],
+      "correctIndex": 2,
+      "explanation": "合成群青讓群青不再只能依賴昂貴的天然青金石。",
+      "knowledgeId": "K038",
+      "detailedExplanation": "天然群青需加工礦石取得藍色成分，成本較高；合成製造提供較容易取得的替代選擇。",
+      "sourceUrl": "https://bulletin.rijksmuseum.nl/article/download/12234/13735#page=21"
     }
   ]
 }
