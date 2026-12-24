@@ -2243,6 +2243,198 @@
       "knowledgeId": "K038",
       "detailedExplanation": "天然群青需加工礦石取得藍色成分，成本較高；合成製造提供較容易取得的替代選擇。",
       "sourceUrl": "https://bulletin.rijksmuseum.nl/article/download/12234/13735#page=21"
+    },
+    {
+      "id": "q144",
+      "category": "動物與生態",
+      "date": "2026-12-24",
+      "question": "袋熊具有稜角的糞便主要在哪裡形成？",
+      "options": [
+        "腸道末端約 17% 的區段",
+        "在體外接觸乾燥空氣時",
+        "食物剛進入胃部時"
+      ],
+      "correctIndex": 0,
+      "explanation": "糞便在排出前的腸道末端已成形。",
+      "detailedExplanation": "解剖顯示，方塊輪廓在腸道內部便形成。因此方形肛門或體外塑形的說法與觀察不符。",
+      "knowledgeId": "K056",
+      "sourceUrl": "https://doi.org/10.1039/d0sm01230k"
+    },
+    {
+      "id": "q145",
+      "category": "動物與生態",
+      "date": "2026-12-24",
+      "question": "裸鼻袋熊的腸壁有什麼力學特徵，可以解釋糞便形成平面和稜角？",
+      "options": [
+        "腸壁完全均勻且不會收縮",
+        "不同區域剛性不同，反覆收縮產生不同變形速度",
+        "腸壁內有堅硬方形模具"
+      ],
+      "correctIndex": 1,
+      "explanation": "不同區域的剛性及收縮變化共同塑形。",
+      "detailedExplanation": "研究發現肌層厚度和剛性會隨腸壁位置變化，局部最高剛性約是最低的四倍。模型以較硬及較柔軟區域的變形速度差異解釋稜角形成，而不是依靠硬模具。",
+      "knowledgeId": "K056",
+      "sourceUrl": "https://doi.org/10.1039/d0sm01230k"
+    },
+    {
+      "id": "q146",
+      "category": "動物與生態",
+      "date": "2026-12-24",
+      "question": "袋熊的糞便在腸道末端變乾，對方塊形狀有什麼幫助？",
+      "options": [
+        "使糞便完全液化",
+        "使腸道不必收縮",
+        "較乾的內容物較能維持塑出的形狀"
+      ],
+      "correctIndex": 2,
+      "explanation": "吸收水分讓內容物變乾，較能保持輪廓。",
+      "detailedExplanation": "除了腸壁的力學差異，含水量也會影響成形。較乾的內容物較容易保留腸壁收縮造成的輪廓；只看腸壁構造不能完整解釋方塊形成。",
+      "knowledgeId": "K056",
+      "sourceUrl": "https://www.utas.edu.au/about/news-and-stories/articles/2021/1109-scientists-get-to-the-bottom-of-wombat-cubed-poo-mystery"
+    },
+    {
+      "id": "q147",
+      "category": "動物與生態",
+      "date": "2026-12-24",
+      "question": "關於袋熊立方體糞便是否有助氣味標記，下列哪個說法最妥當？",
+      "options": [
+        "方塊不易滾落，可能有助標記留在原處，但演化原因仍待研究",
+        "已證實形狀唯一目的是避免被天敵看見",
+        "已證實糞便無法傳遞氣味訊息"
+      ],
+      "correctIndex": 0,
+      "explanation": "方塊利於留在原處是合理假說，而非已證實的演化原因。",
+      "detailedExplanation": "袋熊在岩石、倒木等位置留下排泄物，有研究支持其嗅覺溝通功能。方塊可能讓標記更穩定，但形狀如何演化仍需要額外證據。",
+      "knowledgeId": "K056",
+      "sourceUrl": "https://news.uga.edu/why-do-wombats-have-square-poop/"
+    },
+    {
+      "id": "q148",
+      "category": "動物與生態",
+      "date": "2026-12-24",
+      "question": "裸鼻袋熊食物通過消化道的平均滯留時間，研究文獻描述的範圍較接近哪個？",
+      "options": [
+        "4 至 8 分鐘",
+        "40 至 80 小時",
+        "40 至 80 天"
+      ],
+      "correctIndex": 1,
+      "explanation": "文獻描述平均滯留約 40 至 80 小時。",
+      "detailedExplanation": "裸鼻袋熊具有相對長的腸道，食物在其中通過較慢，有利於營養和水分利用。此數值為文獻範圍，不是每個個體固定時間。",
+      "knowledgeId": "K056",
+      "sourceUrl": "https://doi.org/10.1039/d0sm01230k"
+    },
+    {
+      "id": "q149",
+      "category": "動物與生態",
+      "date": "2026-12-24",
+      "question": "2019 年研究袋熊方塊糞便的團隊獲得哪個獎項？",
+      "options": [
+        "諾貝爾化學獎",
+        "菲爾茲獎",
+        "搞笑諾貝爾物理學獎"
+      ],
+      "correctIndex": 2,
+      "explanation": "研究獲得 2019 年搞笑諾貝爾物理學獎。",
+      "detailedExplanation": "這個獎表揚有趣且能引發思考的研究。袋熊糞便問題涉及生物組織力學與幾何形狀形成，並非單純搞笑。",
+      "knowledgeId": "K056",
+      "sourceUrl": "https://biosciences.gatech.edu/node/2512"
+    },
+    {
+      "id": "q150",
+      "category": "動物與生態",
+      "date": "2026-12-24",
+      "question": "研究文獻中，裸鼻袋熊的腸道長度大約是多少？",
+      "options": [
+        "6 至 9 公尺",
+        "6 至 9 公分",
+        "60 至 90 公尺"
+      ],
+      "correctIndex": 0,
+      "explanation": "文獻描述的腸道長度約為 6 至 9 公尺。",
+      "detailedExplanation": "相對長的腸道讓植物性食物有較長的消化處理時間，也有助水分吸收。實際長度會隨個體而異。",
+      "knowledgeId": "K056",
+      "sourceUrl": "https://doi.org/10.1039/d0sm01230k"
+    },
+    {
+      "id": "q151",
+      "category": "動物與生態",
+      "date": "2026-12-24",
+      "question": "研究文獻指出，裸鼻袋熊典型個體每天約能排出多少塊糞便？",
+      "options": [
+        "約 8 至 10 塊",
+        "約 80 至 100 塊",
+        "約 800 至 1000 塊"
+      ],
+      "correctIndex": 1,
+      "explanation": "研究記載典型數量約每天 80 至 100 塊。",
+      "detailedExplanation": "袋熊會在顯眼地點聚集排泄物；大量糞塊可作為研究其活動與嗅覺溝通的線索。數量是概略記載，不是每隻固定值。",
+      "knowledgeId": "K056",
+      "sourceUrl": "https://doi.org/10.1039/d0sm01230k"
+    },
+    {
+      "id": "q152",
+      "category": "科學、自然與地理",
+      "date": "2026-08-14",
+      "question": "為什麼微波爐內不同位置可能出現加熱強弱差異？",
+      "options": [
+        "微波反射與疊加使某些位置相互增強、某些位置抵銷",
+        "爐壁各處固定發出不同顏色光線",
+        "微波只會加熱食物中心"
+      ],
+      "correctIndex": 0,
+      "explanation": "微波反射與干涉可形成能量分布不均的空間區域。",
+      "detailedExplanation": "爐腔中微波反射，電磁波疊加後某些位置電場較強、某些較弱。食物在不同位置吸收能量不同，因此形成冷熱點；轉盤則是改善此現象的方式。",
+      "knowledgeId": "K001",
+      "sourceUrl": "https://galileo.phys.virginia.edu/classes/106N/1995/omp/032095.html"
+    },
+    {
+      "id": "q153",
+      "category": "科技、資訊與工程",
+      "date": "2026-08-15",
+      "question": "為什麼對資料庫常見搜尋條件建立合適索引，可能使查詢更快？",
+      "options": [
+        "每次查詢都完全不用檢查資料",
+        "額外搜尋結構可減少檢查不相關紀錄的需要",
+        "資料表會自動刪除重複紀錄"
+      ],
+      "correctIndex": 1,
+      "explanation": "索引提供額外搜尋結構，能更有效率尋找符合條件的紀錄。",
+      "detailedExplanation": "索引類似書中目錄，可讓資料庫迅速定位符合搜尋條件的列。不過優化器仍可能判斷直接掃描較有效率，並非每次都使用索引。",
+      "knowledgeId": "K013",
+      "sourceUrl": "https://www.postgresql.org/docs/current/indexes.html"
+    },
+    {
+      "id": "q154",
+      "category": "科技、資訊與工程",
+      "date": "2026-08-26",
+      "question": "快取已保存所需資料的副本時，為什麼後續請求可能更快？",
+      "options": [
+        "每次仍須下載全部原始資料",
+        "快取會永久改寫原始資料",
+        "直接取得先前保存的資料，減少重複存取或計算"
+      ],
+      "correctIndex": 2,
+      "explanation": "快取命中時可較快取得先前保存的資料。",
+      "detailedExplanation": "快取讓常用資料容易取用，例如先將資訊保存於較快的儲存區，後續請求便可減少直接從較慢來源讀取的成本。是否命中和資料是否仍有效須另外判定。",
+      "knowledgeId": "K020",
+      "sourceUrl": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c14/c14s1/"
+    },
+    {
+      "id": "q155",
+      "category": "音樂",
+      "date": "2026-09-11",
+      "question": "十二平均律的相鄰半音，在頻率上維持哪種關係？",
+      "options": [
+        "固定乘上 2 的十二次方根",
+        "固定增加 12 Hz",
+        "固定乘上 2"
+      ],
+      "correctIndex": 0,
+      "explanation": "相鄰半音頻率比是 2^(1/12)，連乘十二次等於 2。",
+      "detailedExplanation": "八度代表頻率加倍，將八度分成十二個相同頻率比便得到 2 的十二次方根。半音具有相同的比例，而不是相同赫茲差；音愈高，相鄰半音赫茲差通常也愈大。",
+      "knowledgeId": "K036",
+      "sourceUrl": "https://www.musicalinfo.web.illinois.edu/Notes/tuning.html"
     }
   ]
 }

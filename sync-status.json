@@ -1,22 +1,25 @@
 {
   "schemaVersion": 1,
-  "businessDate": null,
-  "checkedAt": null,
-  "origin": "UNVERIFIED",
-  "status": "NOT_RUN",
+  "businessDate": "2026-12-24",
+  "checkedAt": "2026-12-24T15:35:17.760Z",
+  "origin": "SCHEDULED_SYNC",
+  "status": "PARTIAL",
   "stages": {
-    "dailyShare": "UNVERIFIED",
-    "spacePage": "UNVERIFIED",
+    "dailyShare": "VERIFIED",
+    "spacePage": "VERIFIED",
     "dataValidation": "VERIFIED"
   },
   "counts": {
-    "articles": 55,
-    "questions": 143
+    "articles": 56,
+    "questions": 155
   },
-  "pendingCount": null,
-  "errorCodes": ["E001"],
+  "pendingCount": 4,
+  "errorCodes": [
+    "E009",
+    "E010"
+  ],
   "dataBlobSha": {
-    "knowledge": "f3b53062ef837e70d04ac071675e299a1abc58c3",
-    "questions": "737cf6399a3ccf2193a2d7c4ed23c0c4d17ead43"
+    "knowledge": "06037e8fffb1af8516b2ac78ed6183d97847ad18",
+    "questions": "b7673fd2a3a631e344bfdc76feefefe9f1d941de"
   }
 }
