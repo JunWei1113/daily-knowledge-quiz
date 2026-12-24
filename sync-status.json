@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "businessDate": null,
+  "checkedAt": null,
+  "origin": "UNVERIFIED",
+  "status": "NOT_RUN",
+  "stages": {
+    "dailyShare": "UNVERIFIED",
+    "spacePage": "UNVERIFIED",
+    "dataValidation": "VERIFIED"
+  },
+  "counts": {
+    "articles": 55,
+    "questions": 143
+  },
+  "pendingCount": null,
+  "errorCodes": ["E001"],
+  "dataBlobSha": {
+    "knowledge": "f3b53062ef837e70d04ac071675e299a1abc58c3",
+    "questions": "737cf6399a3ccf2193a2d7c4ed23c0c4d17ead43"
+  }
+}

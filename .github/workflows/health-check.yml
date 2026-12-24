@@ -1,0 +1,62 @@
+name: 知識庫資料驗證與健康監控
+
+on:
+  # 資料／監控程式改動時立即驗證；避免等待隔天才知道 JSON 有誤。
+  push:
+    branches: [main]
+    paths:
+      - knowledge.json
+      - questions.json
+      - sync-status.json
+      - 'scripts/**'
+      - 'tests/**'
+      - '.github/workflows/health-check.yml'
+  # GitHub cron 採 UTC：16:15 = 台灣翌日 00:15；23:30 = 台灣翌日 07:30。
+  schedule:
+    - cron: '15 16 * * *'
+    - cron: '30 23 * * *'
+  # 可在 Actions 頁面手動測試；預設只跑資料驗證。
+  workflow_dispatch:
+    inputs:
+      monitor:
+        description: '同時檢查排程執行證據與公開網站'
+        type: boolean
+        default: false
+
+# 唯讀監控，不需要 API Token、私人 Space 權限或 GitHub 寫入權限。
+permissions:
+  contents: read
+concurrency:
+  group: knowledge-health-${{ github.ref }}-${{ github.event_name }}
+  cancel-in-progress: false
+
+jobs:
+  health:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Checkout
+        # 官方 checkout v4.2.2；固定版本 SHA，避免浮動依賴。
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: 單元測試
+        run: node --test tests/*.test.mjs
+      - name: 資料格式及歷史保護驗證
+        env:
+          BEFORE_SHA: ${{ github.event.before }}
+        run: |
+          set -euo pipefail
+          if [[ "${BEFORE_SHA:-}" =~ ^[0-9a-f]{40}$ ]] && [[ "$BEFORE_SHA" != 0000000000000000000000000000000000000000 ]]; then
+            baseline="$(mktemp -d)"
+            trap 'rm -rf "$baseline"' EXIT
+            git show "$BEFORE_SHA:knowledge.json" > "$baseline/knowledge.json"
+            git show "$BEFORE_SHA:questions.json" > "$baseline/questions.json"
+            node scripts/validate-data.mjs --baseline-dir "$baseline"
+          else
+            node scripts/validate-data.mjs
+          fi
+      - name: 檢查每日同步與 Pages 部署
+        if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.monitor)
+        run: node scripts/check-sync.mjs

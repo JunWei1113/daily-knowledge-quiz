@@ -88,6 +88,15 @@ flowchart TD
 
 原有題號及文章 ID 保持穩定。排程受 AI 服務、連接授權、來源可用性與部署狀態影響，並非保證每天固定新增題數；未能確認的資料不應冒稱已完成。
 
+### 資料完整性與健康監控
+
+- 每次資料或監控程式推送到 main 時，GitHub Actions 自動執行單元測試與資料驗證。
+- 台灣時間每天 00:15 及 07:30（檢查前一晚）獨立確認同步狀態、資料版本及公開 Pages，異常則顯示失敗及錯誤代碼。不要求每天固定新增文章或題數。
+- `sync-status.json` 使用最小化公開欄位記錄實際同步證據；沒有已驗證的同步結果時，不能標記成功。原 23:30 ChatGPT 排程需確認可用且依狀態契約回報；Actions 不代替 AI 知識生成或更新。
+- 監控只讀取資料，不存取私人知識百科或憑證，也不自動修改或回滾資料。
+
+詳細請見 [同步設計](docs/SYNC_DESIGN.md)、[故障排查](docs/TROUBLESHOOTING.md) 與 [Actions 執行紀錄](https://github.com/JunWei1113/daily-knowledge-quiz/actions)。
+
 ## 專案結構
 
 ```text
@@ -95,6 +104,11 @@ daily-knowledge-quiz/
 ├── index.html       # 遊戲介面、知識百科與前端邏輯
 ├── knowledge.json   # 公開知識文章、分類與參考來源
 ├── questions.json   # 題目、選項、正解、解析及文章關聯
+├── sync-status.json # 公開同步狀態及資料版本
+├── scripts/         # 驗證及唯讀監控程式
+├── tests/           # 模擬異常測試
+├── .github/workflows/ # GitHub Actions 具體執行規則
+├── docs/            # 同步設計、錯誤代碼及復原說明
 └── README.md        # 專案與開發紀錄
 ```
 
