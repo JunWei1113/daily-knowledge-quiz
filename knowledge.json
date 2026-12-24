@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-24",
   "articles": [
     {
       "id": "K001",
@@ -43,6 +43,10 @@
         {
           "title": "美國國會圖書館：切洋蔥為何流淚",
           "url": "https://www.loc.gov/everyday-mysteries/browse-all-questions/item/why-does-chopping-an-onion-make-you-cry/"
+        },
+        {
+          "title": "美國眼科醫學會：切洋蔥時減少刺激",
+          "url": "https://www.aao.org/eye-health/tips-prevention/stop-onions-from-making-you-cry"
         }
       ]
     },
@@ -316,6 +320,10 @@
         {
           "title": "美國國會圖書館：JPEG 2000 有損壓縮",
           "url": "https://wwws.loc.gov/preservation/digital/formats/fdd/fdd000140.shtml"
+        },
+        {
+          "title": "Adobe：JPEG 有損壓縮",
+          "url": "https://helpx.adobe.com/tw/photoshop-elements/desktop/saving-printing-and-sharing-photos/optimizing-images-jpeg-format.html"
         }
       ]
     },
@@ -346,6 +354,10 @@
         {
           "title": "OWASP：密碼儲存",
           "url": "https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html"
+        },
+        {
+          "title": "NIST SP 800-63B：密碼雜湊與成本因子",
+          "url": "https://pages.nist.gov/800-63-4/sp800-63b.html"
         }
       ]
     },
@@ -570,7 +582,12 @@
       "summary": "天然群青顏料源自青金石，歷史上價格昂貴。",
       "content": "一、天然群青是什麼？\n天然群青是歷史上重要的藍色顏料，其原料來自青金石。製作顏料需要將礦物加工並取得適合的藍色成分。\n\n二、為什麼它曾經很昂貴？\n原料取得及加工成本，使天然群青在某些歷史時期成為珍貴顏料，並影響藝術家及委託者的用色選擇。\n\n三、合成顏料帶來什麼改變？\n合成群青降低了取得這類藍色顏料的成本。天然群青、合成群青與普魯士藍是不同的顏料概念，不應只因外觀看起來都是藍色就混為一談。",
       "status": "歷史摘要／延伸重建版",
-      "sources": []
+      "sources": [
+        {
+          "title": "Rijksmuseum 研究：天然及合成群青",
+          "url": "https://bulletin.rijksmuseum.nl/article/download/12234/13735#page=21"
+        }
+      ]
     },
     {
       "id": "K039",
@@ -932,6 +949,41 @@
         {
           "title": "美國職業安全衛生署：工地人孔蓋的荷重規則",
           "url": "https://www.osha.gov/laws-regs/standardinterpretations/2010-04-06"
+        }
+      ]
+    },
+    {
+      "id": "K055",
+      "title": "一塊石頭，如何破解失傳多年的古埃及文字？羅塞塔石碑",
+      "category": "歷史與建築",
+      "date": "2026-12-23",
+      "summary": "羅塞塔石碑以埃及象形文字、世俗體和希臘文記載同一敕令，讓學者可以從已知的希臘文逐步辨識古埃及文字。",
+      "content": "一、三種文字，兩種語言\n西元前196年，埃及祭司制定一份涉及托勒密五世的敕令。石碑上層是較正式的埃及象形文字、中層是適合日常書寫的世俗體（Demotic）、下層是古希臘文。前兩者是同一語言的書寫系統，當時學者還能讀希臘文，於是能比較相同內容在陌生文字中的寫法。\n\n二、王名提供破解線索\n王名圈（cartouche）是一種包住王室專名的橢圓形框線。比對希臘文中托勒密等名字與相應的古埃及符號，能推測符號與語音的對應。托馬斯・楊辨識了部分王名及表音成分，1819年公布研究；商博良結合科普特語、其他文獻及王名，1822年取得關鍵突破，證明表音寫法不只出現在外國名字中。石碑並非單靠一人便破解。\n\n三、文字不只是圖片\n古埃及象形文字有些代表詞義或事物，有些表示一個或多個輔音；限定符號常提供詞義類別的線索，通常不發音。同一符號在不同語境有時會有不同功能，因此需要結合語音、文法與詞彙來閱讀。\n\n四、歷史時序\n西元前196年刻製；1799年法軍修築拉希德附近的堡壘時發現；1802年抵達英國並交由大英博物館收藏展出；1819年楊發表研究；1822年商博良取得重要突破，距離重新發現約23年。\n\n五、現代聯想\nApple Silicon Mac 的 Rosetta 2 能轉譯許多原本為 Intel 處理器設計的 Mac 應用程式，名稱讓人聯想到石碑跨文字解讀的角色。但不代表每個 Intel 程式都能相容。\n\n核心觀念：以已知資訊逐步建立未知資訊的對應，配合多方證據和驗證，就能理解原本陌生的系統。",
+      "status": "依正式分享補登／公開整理版",
+      "sources": [
+        {
+          "title": "大英博物館｜石碑與三種書寫系統",
+          "url": "https://www.britishmuseum.org/sites/default/files/2022-10/Hieroglyphs_unlocking_ancient_Egypt_large_print_guide_The_British_Museum.pdf#page=22"
+        },
+        {
+          "title": "大英博物館｜楊的研究",
+          "url": "https://www.britishmuseum.org/sites/default/files/2022-10/Hieroglyphs_unlocking_ancient_Egypt_large_print_guide_The_British_Museum_2.pdf#page=66"
+        },
+        {
+          "title": "大英博物館｜商博良的突破",
+          "url": "https://www.britishmuseum.org/sites/default/files/2022-10/Hieroglyphs_unlocking_ancient_Egypt_large_print_guide_The_British_Museum.pdf#page=35"
+        },
+        {
+          "title": "大都會藝術博物館｜古埃及文字教學資料",
+          "url": "https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_Ancient_Egypt_A_Resource_for_Educators.pdf#page=48"
+        },
+        {
+          "title": "美國國家安全局歷史研究資料｜羅塞塔石碑",
+          "url": "https://www.nsa.gov/portals/75/documents/news-features/declassified-documents/cryptologic-quarterly/the_rosetta_stone.pdf#page=2"
+        },
+        {
+          "title": "Apple 開發者文件｜Rosetta 轉譯環境",
+          "url": "https://developer.apple.com/documentation/apple-silicon/about-the-rosetta-translation-environment?changes=_5"
         }
       ]
     }
