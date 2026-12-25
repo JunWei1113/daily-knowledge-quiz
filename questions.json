@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-25",
   "questions": [
     {
       "id": "q001",
@@ -2435,6 +2435,166 @@
       "detailedExplanation": "八度代表頻率加倍，將八度分成十二個相同頻率比便得到 2 的十二次方根。半音具有相同的比例，而不是相同赫茲差；音愈高，相鄰半音赫茲差通常也愈大。",
       "knowledgeId": "K036",
       "sourceUrl": "https://www.musicalinfo.web.illinois.edu/Notes/tuning.html"
+    },
+    {
+      "id": "q156",
+      "category": "歷史與建築",
+      "date": "2026-12-25",
+      "question": "《聖經》是否明確記載耶穌出生於12月25日？",
+      "options": [
+        "有，四部福音書都記載日期",
+        "沒有，12月25日是後來確立的紀念日期",
+        "有，只是原文使用羅馬曆"
+      ],
+      "correctIndex": 1,
+      "explanation": "這個日期並非《聖經》明載。",
+      "detailedExplanation": "歷史上教會逐漸確立12月25日為紀念耶穌誕生的日期，但紀念日與事件的實際發生日不同，不能據此確定耶穌生日。",
+      "knowledgeId": "K057",
+      "sourceUrl": "https://doi.org/10.1093/oxfordhb/9780198831464.013.2"
+    },
+    {
+      "id": "q157",
+      "category": "歷史與建築",
+      "date": "2026-12-25",
+      "question": "古羅馬農神節（Saturnalia）的典型節期為何？",
+      "options": [
+        "12月17日至23日",
+        "1月6日至7日",
+        "3月25日至31日"
+      ],
+      "correctIndex": 0,
+      "explanation": "農神節通常在12月17日至23日。",
+      "detailedExplanation": "這是羅馬冬季慶典之一，節期經歷演變，通常於12月17日開始，後來延長至23日。它接近聖誕節，但不是同一天，也不能單憑日期認定聖誕節源自農神節。",
+      "knowledgeId": "K057",
+      "sourceUrl": "https://www.english-heritage.org.uk/members-area/kids/kids-christmas/saturnalia"
+    },
+    {
+      "id": "q158",
+      "category": "歷史與建築",
+      "date": "2026-12-25",
+      "question": "聖誕日期的「日期推算法」將哪兩個日期相連？",
+      "options": [
+        "1月1日及10月1日",
+        "6月25日及12月25日",
+        "3月25日受孕與九個月後的12月25日"
+      ],
+      "correctIndex": 2,
+      "explanation": "早期神學推算由3月25日加九個月。",
+      "detailedExplanation": "部分早期基督徒把受難與受孕日期都定在3月25日，依九個月孕期推算到12月25日；這是解釋紀念日期的假說，不是實際出生日期的證據。",
+      "knowledgeId": "K057",
+      "sourceUrl": "https://penelope.uchicago.edu/~grout/Encyclopaedia_romana/calendar/invictus.html"
+    },
+    {
+      "id": "q159",
+      "category": "歷史與建築",
+      "date": "2026-12-25",
+      "question": "根據早期羅馬紀念資料，最遲約在哪個世紀就有12月25日聖誕的紀錄？",
+      "options": [
+        "西元第1世紀",
+        "西元第4世紀",
+        "西元第10世紀"
+      ],
+      "correctIndex": 1,
+      "explanation": "羅馬教會在第4世紀已有紀念記錄。",
+      "detailedExplanation": "美國國會圖書館整理的節日史資料指出，至西元336年羅馬教會已於12月25日紀念耶穌誕生；相關早期紀錄保存於354年的曆書。這不代表能確認更早的活動皆不存在。",
+      "knowledgeId": "K057",
+      "sourceUrl": "https://www.loc.gov/item/today-in-history/december-25/"
+    },
+    {
+      "id": "q160",
+      "category": "歷史與建築",
+      "date": "2026-12-25",
+      "question": "部分教會在公曆1月7日慶祝聖誕節，主要是因為什麼？",
+      "options": [
+        "仍沿用儒略曆12月25日，換算成格里曆即為1月7日",
+        "他們認為耶穌確定晚出生13天",
+        "所有教會都把聖誕延後到來年"
+      ],
+      "correctIndex": 0,
+      "explanation": "目前儒略曆與格里曆相差13天。",
+      "detailedExplanation": "儒略曆和格里曆的閏年規則不同，累積日期差異；在目前日期區間，儒略曆12月25日換算成公曆翌年1月7日。因此部分教會在公曆1月7日慶祝，不是認定耶穌晚出生13天。",
+      "knowledgeId": "K057",
+      "sourceUrl": "https://blogs.loc.gov/folklife/2015/01/farewell-to-the-holidays/"
+    },
+    {
+      "id": "q161",
+      "category": "歷史與建築",
+      "date": "2026-12-25",
+      "question": "亞美尼亞使徒教會的主要聖誕與主顯節傳統日期是哪一天？",
+      "options": [
+        "公曆12月31日",
+        "公曆2月14日",
+        "1月6日"
+      ],
+      "correctIndex": 2,
+      "explanation": "該教會保有1月6日誕生與主顯節傳統。",
+      "detailedExplanation": "早期東方教會曾在1月6日紀念耶穌誕生及受洗，許多教會後來改採12月25日的聖誕傳統。亞美尼亞使徒教會多數地區保留1月6日的傳統；這與儒略曆12月25日換算為1月7日不是同一原因。",
+      "knowledgeId": "K057",
+      "sourceUrl": "https://www.armenianchurch.org/en/news/mother-see-announces-christmas-and-new-year-s-holiday-schedule-1/4476"
+    },
+    {
+      "id": "q162",
+      "category": "歷史與建築",
+      "date": "2026-12-25",
+      "question": "關於不敗太陽神節與聖誕節日期的關係，哪個判斷最符合目前的歷史研究？",
+      "options": [
+        "同為12月25日就足以證明前者是唯一來源",
+        "節期與象徵可能有影響，但仍有競爭假說，不能視為已證實",
+        "兩者接近冬至，已證明沒有任何文化關聯"
+      ],
+      "correctIndex": 1,
+      "explanation": "此事仍有競爭解釋，沒有唯一確證的起源。",
+      "detailedExplanation": "羅馬宗教節日、冬至象徵與早期基督教曆法推算都可能提供線索；學者仍討論來源及影響方向。日期相近不等於證明因果。",
+      "knowledgeId": "K057",
+      "sourceUrl": "https://doi.org/10.1017/S0009640712001941"
+    },
+    {
+      "id": "q163",
+      "category": "科技、資訊與工程",
+      "date": "2026-08-20",
+      "question": "普通數位邏輯電路通常如何用電壓表示二進位位元？",
+      "options": [
+        "以兩個可區分的有效電壓範圍代表高與低",
+        "每一位元必須由連續無限種電壓表示",
+        "只能以完全固定的0伏特和100伏特表示"
+      ],
+      "correctIndex": 0,
+      "explanation": "高、低邏輯狀態能分別表示二進位的兩種值。",
+      "detailedExplanation": "在常見正邏輯中，高電壓範圍代表1，低電壓範圍代表0。各類電路的有效電壓閾值不同，不必等於某兩個絕對精準的電壓。",
+      "knowledgeId": "K016",
+      "sourceUrl": "https://users.ece.utexas.edu/~valvano/Volume1/E-Book/C4_DigitalLogic.htm"
+    },
+    {
+      "id": "q164",
+      "category": "食物與食品科學",
+      "date": "2026-12-13",
+      "question": "煎肉前吸乾表面水分，為什麼可能有助於形成褐色香氣外層？",
+      "options": [
+        "水分會使蛋白質變成糖",
+        "吸乾水分會消除肉中的胺基酸",
+        "減少先蒸發表面水分所需熱量，讓表面較容易升溫"
+      ],
+      "correctIndex": 2,
+      "explanation": "減少表面水分可以促進升溫及褐變。",
+      "detailedExplanation": "表面水分蒸發會消耗熱能，較乾的表面能更快達到利於梅納反應的溫度，促進香氣及褐色色素形成；這不表示肉必須完全乾燥或溫度越高越好。",
+      "knowledgeId": "K028",
+      "sourceUrl": "https://news.ncsu.edu/2024/07/the-science-of-steak-on-the-grill/"
+    },
+    {
+      "id": "q165",
+      "category": "歷史與建築",
+      "date": "2026-12-23",
+      "question": "商博良研究古埃及象形文字時，哪種保留較晚期埃及語特徵的語言提供重要線索？",
+      "options": [
+        "科普特語",
+        "古諾斯語",
+        "拉丁語"
+      ],
+      "correctIndex": 0,
+      "explanation": "科普特語保留古埃及語的後期形式。",
+      "detailedExplanation": "商博良的科普特語知識幫助他理解埃及語詞彙與語音，配合王名圈、相對已知的希臘文及其他埃及文獻，逐步辨認象形文字。語言知識是關鍵之一，並非單靠石碑圖形即可完成。",
+      "knowledgeId": "K055",
+      "sourceUrl": "https://www.britishmuseum.org/sites/default/files/2022-10/Hieroglyphs_unlocking_ancient_Egypt_large_print_guide_The_British_Museum.pdf#page=26"
     }
   ]
 }

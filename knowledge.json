@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-25",
   "articles": [
     {
       "id": "K001",
@@ -286,7 +286,12 @@
       "summary": "二進位使用0和1來表示數值。",
       "content": "一、為什麼只有0與1？\n二進位是以2為底的數字系統，只使用0及1兩個數字。每個位置代表不同的2的次方，就像十進位的每個位置代表不同的10的次方。\n\n二、換算例子\n二進位1011代表1×8＋0×4＋1×2＋1×1，等於十進位11。同一個數值可以使用不同進位制表示。\n\n三、為什麼電腦常用二進位？\n數位電子電路可以利用兩種可辨識的狀態代表0與1，再透過大量位元組合表示文字、數字、圖片及指令。0和1是抽象表示，不必理解成每個電路都恰好只有完全相同的兩種電壓。",
       "status": "歷史摘要／延伸重建版",
-      "sources": []
+      "sources": [
+        {
+          "title": "德州大學奧斯汀分校：數位邏輯",
+          "url": "https://users.ece.utexas.edu/~valvano/Volume1/E-Book/C4_DigitalLogic.htm"
+        }
+      ]
     },
     {
       "id": "K017",
@@ -450,6 +455,10 @@
         {
           "title": "美國化學學會教材",
           "url": "https://www.acs.org/content/dam/acsorg/events/culinary-chemistry/Slides/2014-10-16-candy-chemistry-final.pdf"
+        },
+        {
+          "title": "北卡羅來納州立大學：烹調中的梅納反應",
+          "url": "https://news.ncsu.edu/2024/07/the-science-of-steak-on-the-grill/"
         }
       ]
     },
@@ -998,6 +1007,10 @@
         {
           "title": "Apple 開發者文件｜Rosetta 轉譯環境",
           "url": "https://developer.apple.com/documentation/apple-silicon/about-the-rosetta-translation-environment?changes=_5"
+        },
+        {
+          "title": "大英博物館：古埃及文字解讀與科普特語",
+          "url": "https://www.britishmuseum.org/sites/default/files/2022-10/Hieroglyphs_unlocking_ancient_Egypt_large_print_guide_The_British_Museum.pdf#page=26"
         }
       ]
     },
@@ -1025,6 +1038,45 @@
         {
           "title": "喬治亞大學：袋熊嗅覺訊息研究",
           "url": "https://news.uga.edu/why-do-wombats-have-square-poop/"
+        }
+      ]
+    },
+    {
+      "id": "K057",
+      "title": "為什麼聖誕節是12月25日？耶穌真的在這天出生嗎？",
+      "category": "歷史與建築",
+      "date": "2026-12-25",
+      "summary": "12月25日是逐步確立的傳統紀念日，而非經史料證實的耶穌生日。羅馬冬季節慶與日期推算是兩種主要假說；不同曆法與教會傳統也造成聖誕日期差異。",
+      "content": "知識重點：《聖經》未明確記載耶穌的出生日期。12月25日是後來逐漸確立的紀念日，不是經史料證實的生日。學者對形成原因有兩種主要解釋，但尚無定論。\n\n一、羅馬冬季節慶假說：古羅馬有農神節（Saturnalia）以及與不敗太陽神（Sol Invictus）相關的節慶。接近冬至時，白晝逐漸增長象徵光明回歸，早期基督教可能借用既有節慶的時間和象徵意義；但農神節通常是12月17日至23日，不等於12月25日，也不能證明聖誕必然源自太陽神崇拜。\n\n二、日期推算法：部分早期基督徒將3月25日與耶穌受難及受孕相連，從受孕日往後推算九個月即12月25日。這是宗教曆法與神學推算，不是耶穌實際生日的證據。兩種假說可能涉及交互影響，仍有學術討論。\n\n三、歷史沿革：西元1至3世紀未普遍確立統一聖誕日期。羅馬教會在4世紀已慶祝12月25日；常引用西元336年前後的紀念資料，後收入354年的羅馬曆書。以336年為基準，到2026年約1690年。中世紀逐步普及於歐洲，後來不同文化融合在地節俗，現代亦有非宗教性慶祝。\n\n四、有趣延伸：多數天主教、新教及部分東正教教會在公曆12月25日慶祝；亞美尼亞使徒教會等有1月6日紀念誕生與主顯的傳統。部分沿用儒略曆的東正教教會以該曆12月25日慶祝，當前相當於格里曆（公曆）翌年1月7日，兩曆目前相差13天。那不是認為耶穌晚出生13天，而是用不同曆法標示同一日；也不是所有東正教都採1月7日。\n\n核心觀念：節日的紀念日期不一定等於歷史事件實際發生的日期；習俗可由宗教信仰、曆法與歷史文化長期演變而成。",
+      "status": "依正式分享補登／公開整理版",
+      "sources": [
+        {
+          "title": "美國國會圖書館：12月25日的歷史",
+          "url": "https://www.loc.gov/item/today-in-history/december-25/"
+        },
+        {
+          "title": "Paul F. Bradshaw：早期教會的聖誕日期研究",
+          "url": "https://doi.org/10.1093/oxfordhb/9780198831464.013.2"
+        },
+        {
+          "title": "C. P. E. Nothaft：聖誕日期起源研究",
+          "url": "https://doi.org/10.1017/S0009640712001941"
+        },
+        {
+          "title": "English Heritage：古羅馬農神節",
+          "url": "https://www.english-heritage.org.uk/members-area/kids/kids-christmas/saturnalia"
+        },
+        {
+          "title": "芝加哥大學：Sol Invictus and Christmas",
+          "url": "https://penelope.uchicago.edu/~grout/Encyclopaedia_romana/calendar/invictus.html"
+        },
+        {
+          "title": "美國國會圖書館民俗研究：不同聖誕日期",
+          "url": "https://blogs.loc.gov/folklife/2015/01/farewell-to-the-holidays/"
+        },
+        {
+          "title": "亞美尼亞使徒教會：聖誕及主顯節",
+          "url": "https://www.armenianchurch.org/en/news/mother-see-announces-christmas-and-new-year-s-holiday-schedule-1/4476"
         }
       ]
     }

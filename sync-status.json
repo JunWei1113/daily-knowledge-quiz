@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "businessDate": "2026-12-24",
-  "checkedAt": "2026-12-24T15:35:17.760Z",
+  "businessDate": "2026-12-25",
+  "checkedAt": "2026-12-25T15:31:41.638Z",
   "origin": "SCHEDULED_SYNC",
   "status": "PARTIAL",
   "stages": {
@@ -10,8 +10,8 @@
     "dataValidation": "VERIFIED"
   },
   "counts": {
-    "articles": 56,
-    "questions": 155
+    "articles": 57,
+    "questions": 165
   },
   "pendingCount": 4,
   "errorCodes": [
@@ -19,7 +19,7 @@
     "E010"
   ],
   "dataBlobSha": {
-    "knowledge": "06037e8fffb1af8516b2ac78ed6183d97847ad18",
-    "questions": "b7673fd2a3a631e344bfdc76feefefe9f1d941de"
+    "knowledge": "185932c652f1f92d2b1b305da51cefb0366f32f8",
+    "questions": "db7990df93ddd487bf4896237f2a3b59c7202121"
   }
 }
