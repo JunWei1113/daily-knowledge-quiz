@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-26",
   "questions": [
     {
       "id": "q001",
@@ -2595,6 +2595,182 @@
       "detailedExplanation": "商博良的科普特語知識幫助他理解埃及語詞彙與語音，配合王名圈、相對已知的希臘文及其他埃及文獻，逐步辨認象形文字。語言知識是關鍵之一，並非單靠石碑圖形即可完成。",
       "knowledgeId": "K055",
       "sourceUrl": "https://www.britishmuseum.org/sites/default/files/2022-10/Hieroglyphs_unlocking_ancient_Egypt_large_print_guide_The_British_Museum.pdf#page=26"
+    },
+    {
+      "id": "q166",
+      "category": "科學、自然與地理",
+      "date": "2026-12-26",
+      "question": "人類插入閏秒的主要目的為何？",
+      "options": [
+        "使地球的公轉週期剛好為365天",
+        "限制 UTC 與反映地球自轉的 UT1 之間的差距",
+        "修正銫原子本身每年固定產生的誤差"
+      ],
+      "correctIndex": 1,
+      "explanation": "閏秒用於使原子計時與天文時間維持接近。",
+      "detailedExplanation": "UTC 採用原子計時速率，但地球自轉並不恆定。現行制度藉由整秒調整，讓 UTC 與 UT1 的差值維持在約0.9秒以內；閏年則是處理曆年與季節週期的差距。",
+      "knowledgeId": "K058",
+      "sourceUrl": "https://www.nist.gov/pml/time-and-frequency-division/leap-seconds-faqs"
+    },
+    {
+      "id": "q167",
+      "category": "科學、自然與地理",
+      "date": "2026-12-26",
+      "question": "增加正閏秒時，UTC 的 23:59:59 之後會出現哪個時刻？",
+      "options": [
+        "00:00:01",
+        "23:59:59.5",
+        "23:59:60"
+      ],
+      "correctIndex": 2,
+      "explanation": "正閏秒使該 UTC 日多出一秒。",
+      "detailedExplanation": "正常的 UTC 日是86,400秒。正閏秒插入在當日最後一分鐘，下一秒標示為 23:59:60，再進入次日 00:00:00，因此該日為86,401秒。",
+      "knowledgeId": "K058",
+      "sourceUrl": "https://www.nist.gov/pml/time-and-frequency-division/leap-seconds-faqs"
+    },
+    {
+      "id": "q168",
+      "category": "科學、自然與地理",
+      "date": "2026-12-26",
+      "question": "下列何者可能使地球自轉速度產生變化？",
+      "options": [
+        "潮汐作用與大氣、海洋物質運動",
+        "國際時間標準改名",
+        "時鐘採用不同顯示格式"
+      ],
+      "correctIndex": 0,
+      "explanation": "地球內外的物理作用會改變其自轉。",
+      "detailedExplanation": "月球引起的潮汐以及大氣與海洋的物質運動，都可能改變地球自轉速率。這是實際物理變化，不是時鐘格式變動造成的。",
+      "knowledgeId": "K058",
+      "sourceUrl": "https://www.nist.gov/physics/explainers/what-determines-length-day"
+    },
+    {
+      "id": "q169",
+      "category": "科學、自然與地理",
+      "date": "2026-12-26",
+      "question": "1972年開始實施閏秒制度後，截至2016年底共插入多少次正閏秒？",
+      "options": [
+        "17次",
+        "27次",
+        "37次"
+      ],
+      "correctIndex": 1,
+      "explanation": "截至2016年底一共27次。",
+      "detailedExplanation": "NIST 的歷史紀錄列出從1972年6月30日到2016年12月31日的27次正閏秒；UTC 制度起始時另有10秒調整，不應把該初始差值當作10次閏秒。",
+      "knowledgeId": "K058",
+      "sourceUrl": "https://www.nist.gov/pml/time-and-frequency-division/time-services/leap-second-and-ut1-utc-information"
+    },
+    {
+      "id": "q170",
+      "category": "科學、自然與地理",
+      "date": "2026-12-26",
+      "question": "2016年12月31日 UTC 的23:59:60，換算台灣時間是哪個時刻？",
+      "options": [
+        "2016年12月31日15:59:60",
+        "2017年1月1日00:00:00",
+        "2017年1月1日07:59:60"
+      ],
+      "correctIndex": 2,
+      "explanation": "台灣時間比 UTC 快8小時。",
+      "detailedExplanation": "正閏秒是全球同一個時間事件，換算 UTC+8 時，日期跨越到2017年1月1日，時刻為07:59:60；不是另在台灣午夜插入一次。",
+      "knowledgeId": "K058",
+      "sourceUrl": "https://www.nist.gov/pml/time-and-frequency-division/time-services/leap-second-and-ut1-utc-information"
+    },
+    {
+      "id": "q171",
+      "category": "科學、自然與地理",
+      "date": "2026-12-26",
+      "question": "目前 SI 秒的定義以哪種物理現象為基礎？",
+      "options": [
+        "銫-133 原子的基態超精細躍遷頻率",
+        "水在標準大氣壓下的沸騰速度",
+        "地球一年繞太陽公轉的固定比例"
+      ],
+      "correctIndex": 0,
+      "explanation": "SI 秒以銫-133 原子的特定躍遷頻率定義。",
+      "detailedExplanation": "2018年 SI 定義決議固定銫-133 未受擾動基態超精細躍遷頻率為9,192,631,770 Hz。由此定義秒可獨立於地球自轉變化。",
+      "knowledgeId": "K058",
+      "sourceUrl": "https://www.bipm.org/en/committees/cg/cgpm/26-2018/resolution-1"
+    },
+    {
+      "id": "q172",
+      "category": "科學、自然與地理",
+      "date": "2026-12-26",
+      "question": "閏秒平滑化（Leap Smear）如何降低系統遇到額外一秒時的突變？",
+      "options": [
+        "每小時重新啟動伺服器",
+        "在一段時間內微幅調整時鐘速率",
+        "直接忽略所有歷史時間戳"
+      ],
+      "correctIndex": 1,
+      "explanation": "將額外的一秒分散到一段時間內。",
+      "detailedExplanation": "平滑化的做法是在閏秒附近稍微改變時鐘速率，避免突然跳秒或直接顯示第61秒；平滑期間與正式 UTC 存在微小差距，不同方案混用時需注意同步。",
+      "knowledgeId": "K058",
+      "sourceUrl": "https://developers.google.com/time/smear"
+    },
+    {
+      "id": "q173",
+      "category": "科學、自然與地理",
+      "date": "2026-12-26",
+      "question": "依2026年第28屆國際度量衡大會第5號決議，連續 UTC 制度預定何時生效？",
+      "options": [
+        "2026年12月31日",
+        "2035年12月31日",
+        "2027年5月20日"
+      ],
+      "correctIndex": 2,
+      "explanation": "決議明定2027年5月20日生效。",
+      "detailedExplanation": "2022年決議曾要求在2035年或以前放寬容許差；2026年第5號決議進一步確定2027年5月20日起採行連續 UTC，容許差上限為一小時。這是時間標準調整，不是地球停止變速。",
+      "knowledgeId": "K058",
+      "sourceUrl": "https://www.bipm.org/en/cgpm-2026/resolution-5"
+    },
+    {
+      "id": "q174",
+      "category": "科學、自然與地理",
+      "date": "2026-12-26",
+      "question": "依2026年第28屆國際度量衡大會決議，連續 UTC 對 UT1 與 UTC 差值設定的新上限是多少？",
+      "options": [
+        "3,600秒",
+        "60秒",
+        "86,400秒"
+      ],
+      "correctIndex": 0,
+      "explanation": "新的最大容許差為3,600秒，即一小時。",
+      "detailedExplanation": "這項新上限旨在讓 UTC 長期連續，避免頻繁的整秒調整。它不表示生效當日就會將所有時鐘一次調整一小時，實際差值仍由地球自轉與原子時間的長期差異決定。",
+      "knowledgeId": "K058",
+      "sourceUrl": "https://www.bipm.org/en/cgpm-2026/resolution-5"
+    },
+    {
+      "id": "q175",
+      "category": "心理學",
+      "date": "2026-11-28",
+      "question": "多人同時察覺有人需要協助，但每個人都認為其他人也會處理，這是哪種心理機制？",
+      "options": [
+        "間隔效應",
+        "責任分散",
+        "沉沒成本"
+      ],
+      "correctIndex": 1,
+      "explanation": "在場的人可能認為責任由所有人分擔。",
+      "detailedExplanation": "責任分散是旁觀者效應的可能機制之一，重點在個人感到自己的行動責任變小；與把其他旁觀者鎮定誤判為沒有危險的多元無知不同。",
+      "knowledgeId": "K033",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/5645600/"
+    },
+    {
+      "id": "q176",
+      "category": "人體",
+      "date": "2026-12-14",
+      "question": "內耳每側的半規管有幾條，並以不同方向排列以偵測頭部旋轉？",
+      "options": [
+        "一條",
+        "兩條",
+        "三條"
+      ],
+      "correctIndex": 2,
+      "explanation": "每側內耳有三條半規管。",
+      "detailedExplanation": "三條半規管大致沿相互垂直的平面排列，能反映不同方向的頭部旋轉。它們不同於主要感知直線加速度與重力的耳石器官。",
+      "knowledgeId": "K045",
+      "sourceUrl": "https://www.nidcd.nih.gov/health/balance-disorders"
     }
   ]
 }

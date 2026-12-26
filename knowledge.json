@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-26",
   "articles": [
     {
       "id": "K001",
@@ -523,7 +523,12 @@
       "summary": "多人在場時，責任分散、多元無知及評價顧慮等因素可能降低個人主動協助的意願。",
       "content": "一、什麼是旁觀者效應？\n有些緊急情況中，旁觀人數增加時，個人主動提供協助的可能性反而降低。這不是說人多就一定沒有人幫忙，而是某些情境下的心理與社會作用。\n\n二、背後可能有哪些原因？\n責任分散使人覺得其他人也會處理；多元無知使人觀察其他人的反應來判斷事情是否嚴重；評價顧慮則可能讓人擔心自己判斷錯誤。\n\n三、實際應用\n需要協助時，明確指定某人並說明需要做什麼，能讓責任更清楚。例如請某位在場者聯絡緊急服務，而非只向整群人模糊喊話。",
       "status": "歷史摘要／延伸重建版",
-      "sources": []
+      "sources": [
+        {
+          "title": "Darley 與 Latané：責任分散原始研究（1968）",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/5645600/"
+        }
+      ]
     },
     {
       "id": "K034",
@@ -1077,6 +1082,45 @@
         {
           "title": "亞美尼亞使徒教會：聖誕及主顯節",
           "url": "https://www.armenianchurch.org/en/news/mother-see-announces-christmas-and-new-year-s-holiday-schedule-1/4476"
+        }
+      ]
+    },
+    {
+      "id": "K058",
+      "title": "你知道有時候一天會有86,401秒嗎？閏秒",
+      "category": "科學、自然與地理",
+      "date": "2026-12-26",
+      "summary": "UTC 通常每天有86,400秒，但插入正閏秒時會多一秒。閏秒讓以原子鐘為基礎的協調世界時與不規則的地球自轉時間保持接近。",
+      "content": "一、為何需要閏秒？UT1 反映地球自轉，TAI（國際原子時）則由原子鐘建立，計時速率較穩定。月球潮汐、大氣與海洋流動、地球內部物質運動等會使自轉速度變化。UTC 與 TAI 速率相同，透過整秒調整，使 UTC 與 UT1 的差值依當前規則維持在約 0.9 秒以內。\n\n二、正閏秒如何出現？UTC 的序列依次為 23:59:59、23:59:60、00:00:00，該 UTC 日共有 86,401 秒。1972 年至 2016 年底共插入 27 次正閏秒；2016 年 12 月 31 日的閏秒換算為台灣時間，是 2017 年 1 月 1 日 07:59:60。閏秒依觀測需要安排，並不像閏年以固定曆法規則補償地球公轉與曆年的差距。\n\n三、原子秒的定義：SI 秒以未受擾動的銫-133 原子基態超精細躍遷頻率定義，固定為 9,192,631,770 Hz。因此一秒相當於這個頻率的 9,192,631,770 個週期，不必直接依賴地球自轉。\n\n四、有趣延伸：若時間格式或運算假設每分鐘只有 60 秒，額外一秒可能讓資料庫驗證、伺服器同步、交易時間戳與排程事件排序出錯。部分業者採閏秒平滑化（Leap Smear），在數小時內微調時鐘速率，使額外一秒逐漸分散而非突然跳變；平滑期間的時刻不完全等同標準 UTC，混用不同方案需注意。\n\n五、時間標準的未來：2022 年 CGPM 第4號決議計畫在2035年或之前放寬 UTC 與 UT1 的最大容許差。補充查證：2026 年第28屆 CGPM 第5號決議進一步確定，自2027年5月20日起採用連續 UTC，最大容許差為3,600秒（一小時）；這不代表自轉速度變為固定，也不是到該日立即將時鐘調整一小時。\n\n核心觀念：原子鐘與天文時間追求不同的計量基準，閏秒是為了協調兩者；時間標準的設計需要同時考慮物理現象與科技系統的需求。",
+      "status": "依正式分享補登／公開整理版",
+      "sources": [
+        {
+          "title": "NIST｜閏秒常見問題",
+          "url": "https://www.nist.gov/pml/time-and-frequency-division/leap-seconds-faqs"
+        },
+        {
+          "title": "NIST｜歷次閏秒及 UT1-UTC 紀錄",
+          "url": "https://www.nist.gov/pml/time-and-frequency-division/time-services/leap-second-and-ut1-utc-information"
+        },
+        {
+          "title": "NIST｜地球日長變化",
+          "url": "https://www.nist.gov/physics/explainers/what-determines-length-day"
+        },
+        {
+          "title": "BIPM｜2018 年 SI 定義決議",
+          "url": "https://www.bipm.org/en/committees/cg/cgpm/26-2018/resolution-1"
+        },
+        {
+          "title": "Google Developers｜Leap Smear",
+          "url": "https://developers.google.com/time/smear"
+        },
+        {
+          "title": "BIPM｜2022 年第27屆 CGPM 第4號決議",
+          "url": "https://www.bipm.org/en/cgpm-2022/resolution-4"
+        },
+        {
+          "title": "BIPM｜2026 年第28屆 CGPM 第5號決議",
+          "url": "https://www.bipm.org/en/cgpm-2026/resolution-5"
         }
       ]
     }
