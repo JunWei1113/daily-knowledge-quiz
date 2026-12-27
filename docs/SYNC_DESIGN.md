@@ -28,16 +28,37 @@
 
 | 欄位 | 用途 |
 |---|---|
-| schemaVersion | 固定 1 |
+| schemaVersion | 監控支援 1（舊版）及 2（雙層分類）；原同步任務遷移完成後產生 2 |
 | businessDate | 台灣當次同步涵蓋的分享日期 YYYY-MM-DD；未驗證初始化時 null |
 | checkedAt | 真實檢查完成時間（ISO 8601 含時區，未驗證初始化時 null） |
 | origin | SCHEDULED_SYNC（實際 23:30 任務）、MANUAL_REPAIR（手動）、UNVERIFIED（初始化） |
 | status | SUCCESS／NO_CHANGE／PARTIAL／FAILED／NOT_RUN |
 | stages | dailyShare、spacePage、dataValidation，各為 VERIFIED／FAILED／UNVERIFIED |
 | counts | main 中的 articles 與 questions 實際總數 |
-| pendingCount | 未完成項目數（未知不得填 0；尚未執行為 null） |
-| errorCodes | E001–E010 白名單，成功時空陣列 |
+| pendingCount | 未完成項目去重總數（未知不得填 0；尚未執行為 null；v2 等於兩層待補數之和） |
+| errorCodes | E001–E010 白名單，成功時空陣列；v2 為日常與歷史錯誤碼的唯一聯集 |
 | dataBlobSha | knowledge、questions 的實際 Git blob SHA |
+
+### v2 額外公開欄位（只含分類與合計）
+
+| 欄位 | 用途 |
+|---|---|
+| dailyPendingCount | 每日主流程及當日知識待補去重數 |
+| historicalPendingCount | 歷史資料品質待補去重數 |
+| dailyErrorCodes | 每日主流程錯誤，E001–E010 白名單 |
+| historicalErrorCodes | 僅歷史品質待辦 E009/E010，已查證不是每日流程或公開資料格式／版本錯誤 |
+
+除 v2 指定的四個欄位外，不增加其他公開鍵。兩類待補須互斥分類、均為非負安全整數，合計等於 pendingCount；NOT_RUN 只用 null 待補數表示未知，沒有已驗證的歷史警告。正常情況歷史待補數大於零當且僅當其代碼非空；日常待補數大於零時必須有日常錯誤碼。若日常錯誤已確認卻未形成可計數待辦，日常待補數可為零，但錯誤仍阻斷。各未驗證日常階段都必須有日常錯誤碼。errorCodes 是兩陣列去重聯集（寫入時去重排序；監控容忍重複或順序不同，但不容忍集合不一致）。PARTIAL/FAILED 需有真實錯誤碼。SUCCESS/NO_CHANGE 的兩層待補與代碼皆為零／空，且所有階段 VERIFIED。
+
+相容策略：先部署支援 v1/v2 的監控，再更新原 23:30 唯一任務產生 v2；在遷移前 v1 PARTIAL 因無分類證據仍保守失敗，不依 E009/E010 猜測是歷史品質。人工修復仍保留 MANUAL_REPAIR，不能冒充 SCHEDULED_SYNC。
+
+## 雙層獨立監控與告警
+
+- 每日同步健康：檢查最新有效排程憑證、三階段、日期／時間、資料格式、舊版保護、計數及 blob SHA、Pages 三檔一致。FAILED、NOT_RUN、手動修復未獲當晚排程證據、未通過驗證、真正的公開 E009/E010 等始終阻斷，工作流程非零退出。資料格式與歷史保護驗證不中斷或降級。
+- 歷史資料品質：只有 v2 明確宣告歷史未完成、日常待補為零且無日常錯誤、三階段 VERIFIED、有效 SCHEDULED_SYNC 時效、實際版本一致及 Pages 通過，才允許每日健康為真。此時整體仍為 PARTIAL，歷史品質為 PENDING，輸出 WARNING；絕非 SUCCESS/NO_CHANGE，也不將未查證歷史冒稱完成。v1 未分類、未知值、矛盾欄位與真正不一致保守失敗。
+- 監控輸出分隔 dailyIssues 與 historicalWarnings、dailyHealthVerified 與 historicalQuality；syncStatus 為同步端原狀態，overallStatus 是監控結論，heartbeatVerified 僅全部無待辦且每日健康通過時才為真。issues 依代碼唯一排序，同碼的不同原因及層級保留，最高嚴重度 ERROR 優先。
+- 00:15／07:30 固定的既有唯讀監控及推送驗證均保留。僅歷史未完成不觸發 workflow 失敗，兩次複查持續顯示歷史品質警告與 PARTIAL 摘要；真實日常故障仍保留原 GitHub 失敗通知（不擅改通知設定）。
+- 異常事件由原 23:30 Dot 的私人逐筆台帳管理，記載穩定待辦 ID、原因分類、查證進度、重試與結案證據，逐次依未結案及互斥分類重算數量。事件鍵應依穩定 ID、原因、狀態／嚴重度與首次跨越門檻判斷，對新發、惡化、持續逾期（依私人台帳約定門檻）及有證據的恢復各通知一次；不以時間、commit 或兩次 GitHub 監控本身產生重複事件。PRIVATE 明細及通知去重紀錄不寫入 GitHub，Actions 不新增寫入權限、不建立 Issue、不代替 Dot 發送歷史事件或修改通知設定。真正 workflow 失敗的原生 GitHub 通知仍按原設定運作。
 
 SUCCESS/NO_CHANGE 只可用於分享來源、正式百科回讀及資料候選集均驗證、沒有待補項目的情況。狀態隨完整資料提交，另由同步端回讀 GitHub 確認提交結果；公開網站是否已部署，由獨立監控比較三個完整檔案，而非僅信任 status。PARTIAL/FAILED 使用實際錯誤代碼；即使無法寫入 GitHub，也必須在私人排程報告保留失敗，獨立監控會因缺少最新憑證而報 E001。
 
@@ -61,4 +82,4 @@ node scripts/validate-data.mjs
 node scripts/check-sync.mjs
 ```
 
-最後一個命令需要公開網站網路連線；未收到當晚的有效憑證或部署不一致時，預期以非零退出碼失敗。
+最後一個命令需要公開網站網路連線；未收到當晚的有效憑證或部署不一致時，預期以非零退出碼失敗。歷史單獨 PARTIAL 只在 v2 明確分類且每日實證通過時退出 0，並保留整體 PARTIAL 警告。單元測試也使用合成資料執行實際 CLI 入口，核對兩種退出碼。

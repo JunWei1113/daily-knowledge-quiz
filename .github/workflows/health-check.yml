@@ -57,6 +57,34 @@ jobs:
           else
             node scripts/validate-data.mjs
           fi
-      - name: 檢查每日同步與 Pages 部署
+      - name: 檢查每日同步與 Pages 部署／歷史品質摘要
         if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.monitor)
-        run: node scripts/check-sync.mjs
+        run: |
+          # 仍以每日真實故障作為非零退出碼；歷史單獨待辦只顯示品質警告。
+          set +e
+          report="$(mktemp)"
+          trap 'rm -f "$report"' EXIT
+          node scripts/check-sync.mjs | tee "$report"
+          result=${PIPESTATUS[0]}
+          node --input-type=module - "$report" <<'JS'
+          import { readFileSync, appendFileSync } from 'node:fs';
+          try {
+            const r = JSON.parse(readFileSync(process.argv[2], 'utf8'));
+            const daily = r.dailyHealthVerified ? 'PASS' : 'FAIL';
+            const history = r.historicalQuality === 'PENDING' ? '待辦未結案' :
+              r.historicalQuality === 'CLEAR' ? '無待辦' : '未分類／未知';
+            if (r.dailyHealthVerified && r.historicalQuality === 'PENDING')
+              console.log('::warning::歷史資料品質仍為 PARTIAL；每日同步健康通過，請參考私人待辦紀錄。');
+            appendFileSync(process.env.GITHUB_STEP_SUMMARY, [
+              '## 每日同步與歷史資料品質',
+              '- 每日同步健康：' + daily,
+              '- 同步端狀態：' + r.syncStatus,
+              '- 整體監控結論：' + r.overallStatus,
+              '- 歷史資料品質：' + history,
+              '- 待補總數：' + (r.pendingCount ?? '未知'),
+              '- Pages 已驗證：' + (r.pagesVerified ? '是' : '否'),
+              ''
+            ].join('\n'));
+          } catch { /* 入口無法產生 JSON 仍保留原非零結果；不得將診斷原文公開。 */ }
+          JS
+          exit "$result"
