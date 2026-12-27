@@ -1,8 +1,8 @@
 {
-  "schemaVersion": 1,
-  "businessDate": "2026-12-26",
-  "checkedAt": "2026-12-27T09:56:29.811Z",
-  "origin": "MANUAL_REPAIR",
+  "schemaVersion": 2,
+  "businessDate": "2026-12-27",
+  "checkedAt": "2026-12-27T15:38:17.757Z",
+  "origin": "SCHEDULED_SYNC",
   "status": "SUCCESS",
   "stages": {
     "dailyShare": "VERIFIED",
@@ -10,13 +10,17 @@
     "dataValidation": "VERIFIED"
   },
   "counts": {
-    "articles": 61,
-    "questions": 194
+    "articles": 62,
+    "questions": 210
   },
   "pendingCount": 0,
   "errorCodes": [],
   "dataBlobSha": {
-    "knowledge": "56260073d87b9fea0d59a565f5cac86407dd7fba",
-    "questions": "d6ea6d16a23ba368976af8bceb0bb78c1248c71c"
-  }
+    "knowledge": "220a8da587aaf2ff79271fb115b728abc2d7d933",
+    "questions": "9f2c1b5e1bd3d52f709551d0ffc38287631f20e2"
+  },
+  "dailyPendingCount": 0,
+  "historicalPendingCount": 0,
+  "dailyErrorCodes": [],
+  "historicalErrorCodes": []
 }

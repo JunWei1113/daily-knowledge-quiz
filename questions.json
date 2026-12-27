@@ -3059,6 +3059,262 @@
       "detailedExplanation": "飛航與座艙聲音記錄可協助重建事件，但事故分析仍須與其他證據交叉比對，目的是識別影響因素並提升安全。",
       "knowledgeId": "K061",
       "sourceUrl": "https://www.ntsb.gov/news/Pages/cvr_fdr.aspx"
+    },
+    {
+      "id": "q195",
+      "category": "科學、自然與地理",
+      "date": "2026-12-27",
+      "question": "國際公斤原器（IPK）主要由哪兩種金屬製成？",
+      "options": [
+        "鉑與銥",
+        "鋁與鎂",
+        "銅與鋅"
+      ],
+      "correctIndex": 0,
+      "explanation": "IPK 是90%鉑與10%銥的合金。",
+      "detailedExplanation": "原器為約39毫米高、直徑也約39毫米的合金圓柱，從1889年確立為公斤標準，保存在國際度量衡局。",
+      "knowledgeId": "K062",
+      "sourceUrl": "https://www.bipm.org/en/mass-metrology/ipk"
+    },
+    {
+      "id": "q196",
+      "category": "科學、自然與地理",
+      "date": "2026-12-27",
+      "question": "舊公斤標準原器與複製品長期出現質量差異，為何難以只靠比較找出真正改變的物體？",
+      "options": [
+        "因為每次秤重都改變重力常數",
+        "因為比較只能得到相對差值，原器本身就是定義基準",
+        "因為所有複製品必定同時增重"
+      ],
+      "correctIndex": 1,
+      "explanation": "相對差值無法單獨指出哪個物件發生變化。",
+      "detailedExplanation": "若定義本身依賴一件物品，與其他物件比較只能得知兩者差值的變動，不能直接確定哪一件發生變化。表面污染、清潔等都可能影響實體標準的質量。",
+      "knowledgeId": "K062",
+      "sourceUrl": "https://www.bipm.org/en/-/resolution-cgpm-26-1"
+    },
+    {
+      "id": "q197",
+      "category": "科學、自然與地理",
+      "date": "2026-12-27",
+      "question": "新版國際單位制的公斤定義正式於哪一天生效？",
+      "options": [
+        "1889年5月20日",
+        "2000年1月1日",
+        "2019年5月20日"
+      ],
+      "correctIndex": 2,
+      "explanation": "新定義於2019年5月20日生效。",
+      "detailedExplanation": "第26屆國際度量衡大會於2018年通過修訂，2019年5月20日起生效。原器不再作為公斤定義。",
+      "knowledgeId": "K062",
+      "sourceUrl": "https://www.bipm.org/en/-/resolution-cgpm-26-1"
+    },
+    {
+      "id": "q198",
+      "category": "科學、自然與地理",
+      "date": "2026-12-27",
+      "question": "新版 SI 以哪項自然常數固定公斤的定義？",
+      "options": [
+        "普朗克常數",
+        "萬有引力常數",
+        "精細結構常數"
+      ],
+      "correctIndex": 0,
+      "explanation": "以固定的普朗克常數定義公斤。",
+      "detailedExplanation": "普朗克常數 h 的數值固定為6.62607015 × 10⁻³⁴ J·s，結合秒與公尺定義即可建立質量單位，不再需要指定某件物品作為定義。",
+      "knowledgeId": "K062",
+      "sourceUrl": "https://www.nist.gov/pml/special-publication-330/sp-330-section-2"
+    },
+    {
+      "id": "q199",
+      "category": "科學、自然與地理",
+      "date": "2026-12-27",
+      "question": "基布爾天平在力模式中，使用哪種力平衡待測物的重力？",
+      "options": [
+        "氣體浮力",
+        "磁場中通電線圈產生的電磁力",
+        "固體熱膨脹的推力"
+      ],
+      "correctIndex": 1,
+      "explanation": "利用電磁力平衡重力。",
+      "detailedExplanation": "線圈位於磁場中，電流使線圈受到力；調節電流可平衡待測物的重量。另一個速度模式量測感應電壓，兩者結合可求質量。",
+      "knowledgeId": "K062",
+      "sourceUrl": "https://www.nist.gov/si-redefinition/kilogram/kilogram-kibble-balance"
+    },
+    {
+      "id": "q200",
+      "category": "科學、自然與地理",
+      "date": "2026-12-27",
+      "question": "基布爾天平將力模式及速度模式的量測結果合併後，哪個式子代表機械與電學的虛擬功率關係？",
+      "options": [
+        "mg = U/I",
+        "m = U+I",
+        "mgv = UI"
+      ],
+      "correctIndex": 2,
+      "explanation": "兩種模式合併得到 mgv = UI。",
+      "detailedExplanation": "力模式的 mg = BLI 與速度模式的 U = BLv 消去共同因子 BL 後得 mgv = UI。g 為當地重力加速度、v 為線圈速度；電壓與電流可連結至量子電學標準。",
+      "knowledgeId": "K062",
+      "sourceUrl": "https://www.nist.gov/si-redefinition/kilogram/kilogram-kibble-balance"
+    },
+    {
+      "id": "q201",
+      "category": "科學、自然與地理",
+      "date": "2026-12-27",
+      "question": "2019年公斤重新定義後，一台正常校準的家用體重計是否會因此突然顯示明顯不同的數字？",
+      "options": [
+        "通常不會，新定義力求延續原有質量尺度",
+        "會，所有物品的質量都會突然增加一倍",
+        "會，家用體重計會全面改用力的單位"
+      ],
+      "correctIndex": 0,
+      "explanation": "定義更換旨在延續原有尺度。",
+      "detailedExplanation": "新定義提升長期穩定和可重現性，而不是改變一般物體的質量。修訂時以原有公斤的量值為基礎確保連續。",
+      "knowledgeId": "K062",
+      "sourceUrl": "https://www.bipm.org/en/-/resolution-cgpm-26-1"
+    },
+    {
+      "id": "q202",
+      "category": "科學、自然與地理",
+      "date": "2026-12-27",
+      "question": "新版 SI 中，公尺的定義所固定的自然常數為何？",
+      "options": [
+        "真空中的光速",
+        "地球表面重力加速度",
+        "電子的靜止質量"
+      ],
+      "correctIndex": 0,
+      "explanation": "公尺連結固定真空光速。",
+      "detailedExplanation": "真空光速固定為299,792,458 m/s，配合秒的定義，即可建立公尺的長度標準。",
+      "knowledgeId": "K062",
+      "sourceUrl": "https://www.nist.gov/pml/special-publication-330/sp-330-section-2"
+    },
+    {
+      "id": "q203",
+      "category": "科學、自然與地理",
+      "date": "2026-12-27",
+      "question": "新版 SI 中，安培的定義所固定的常數為何？",
+      "options": [
+        "波茲曼常數",
+        "基本電荷",
+        "亞佛加厥常數"
+      ],
+      "correctIndex": 1,
+      "explanation": "安培連結基本電荷。",
+      "detailedExplanation": "基本電荷 e 的數值固定為1.602176634 × 10⁻¹⁹ C；庫侖等於安培乘秒，因此可由電荷與時間定義電流單位。",
+      "knowledgeId": "K062",
+      "sourceUrl": "https://www.nist.gov/pml/special-publication-330/sp-330-section-2"
+    },
+    {
+      "id": "q204",
+      "category": "科學、自然與地理",
+      "date": "2026-12-27",
+      "question": "新版 SI 中，克耳文所依據的固定自然常數是哪一個？",
+      "options": [
+        "真空光速",
+        "亞佛加厥常數",
+        "波茲曼常數"
+      ],
+      "correctIndex": 2,
+      "explanation": "克耳文連結波茲曼常數。",
+      "detailedExplanation": "波茲曼常數將熱力學溫度與能量尺度相連，其精確數值固定為1.380649 × 10⁻²³ J/K。",
+      "knowledgeId": "K062",
+      "sourceUrl": "https://www.nist.gov/pml/special-publication-330/sp-330-section-2"
+    },
+    {
+      "id": "q205",
+      "category": "科學、自然與地理",
+      "date": "2026-12-27",
+      "question": "新版 SI 中，莫耳的定義固定哪個常數以表示基本實體的數量？",
+      "options": [
+        "亞佛加厥常數",
+        "基本電荷",
+        "重力常數"
+      ],
+      "correctIndex": 0,
+      "explanation": "莫耳由固定的亞佛加厥常數定義。",
+      "detailedExplanation": "亞佛加厥常數為6.02214076 × 10²³ mol⁻¹，一莫耳含有恰好此數量的指定基本實體，例如原子或分子。",
+      "knowledgeId": "K062",
+      "sourceUrl": "https://www.nist.gov/pml/special-publication-330/sp-330-section-2"
+    },
+    {
+      "id": "q206",
+      "category": "科學、自然與地理",
+      "date": "2026-12-27",
+      "question": "SI 的燭光（cd）定義與哪種固定量直接相關？",
+      "options": [
+        "純水的密度",
+        "540 THz 單色輻射的發光效能",
+        "聲音在空氣中的速度"
+      ],
+      "correctIndex": 1,
+      "explanation": "燭光連結指定頻率輻射的發光效能。",
+      "detailedExplanation": "SI 將540 THz 單色輻射的發光效能固定為683 lm/W；透過相關單位關係可實現光強度標準。",
+      "knowledgeId": "K062",
+      "sourceUrl": "https://www.nist.gov/pml/special-publication-330/sp-330-section-2"
+    },
+    {
+      "id": "q207",
+      "category": "交通與生活",
+      "date": "2026-11-29",
+      "question": "糖漬與鹽漬食品在控制微生物生長方面，共同利用哪種原理？",
+      "options": [
+        "增加食品可供微生物利用的水分",
+        "降低食品的水活性",
+        "讓所有微生物瞬間死亡"
+      ],
+      "correctIndex": 1,
+      "explanation": "糖與鹽可降低水活性。",
+      "detailedExplanation": "溶解的糖或鹽降低水分的可利用程度，可能抑制微生物生長；保存仍需考慮實際濃度、酸度、溫度等條件，不能單靠添加糖鹽保證安全。",
+      "knowledgeId": "K026",
+      "sourceUrl": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/inspection-technical-guides/water-activity-aw-foods"
+    },
+    {
+      "id": "q208",
+      "category": "人體",
+      "date": "2026-12-02",
+      "question": "鼻週期造成左右鼻孔通氣程度交替變化，主要是什麼生理變化？",
+      "options": [
+        "鼻腔兩側黏膜交替充血與消退",
+        "鼻骨反覆伸長與縮短",
+        "左右肺部交替停止運作"
+      ],
+      "correctIndex": 0,
+      "explanation": "鼻內黏膜交替充血與消退。",
+      "detailedExplanation": "鼻黏膜與鼻甲的血管充血程度改變，使一側氣道阻力增加、另一側相對通暢，之後可能交換。這是常見生理變化，並不必然表示感染。",
+      "knowledgeId": "K044",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/609283/"
+    },
+    {
+      "id": "q209",
+      "category": "文化與語言",
+      "date": "2026-08-29",
+      "question": "若兩種語言中稱呼母親的詞讀起來很像，是否足以證明兩種語言存在共同詞源？",
+      "options": [
+        "足夠，發音相似一定是同源",
+        "足夠，只要是親屬稱呼即可",
+        "不足，還須比對規律音變與其他歷史語言證據"
+      ],
+      "correctIndex": 2,
+      "explanation": "相似的聲音只是線索，並非同源的充分證據。",
+      "detailedExplanation": "相似詞可能源於共同祖先、借詞或獨立產生。歷史語言學須尋找多個規律語音對應及其他可靠的歷史證據。",
+      "knowledgeId": "K031",
+      "sourceUrl": "https://manifold.uhpress.hawaii.edu/read/06b035bc-c060-448d-93c0-b5ebfc97b30a/section/acb8593b-f31a-4a43-9ccb-717b4c6c3de7"
+    },
+    {
+      "id": "q210",
+      "category": "交通與生活",
+      "date": "2026-11-30",
+      "question": "列車輪對偏離直線軌道中心時，錐形踏面除了協助過彎，還可能提供什麼效果？",
+      "options": [
+        "使兩個車輪完全脫離鋼軌",
+        "利用左右有效滾動半徑差協助自我導正",
+        "使兩輪能獨立以任意轉速旋轉"
+      ],
+      "correctIndex": 1,
+      "explanation": "輪對幾何可協助自我導正。",
+      "detailedExplanation": "固定於同一車軸的兩輪橫移後接觸半徑不同，造成每轉一圈前進距離的差異，因而有助輪對朝中心方向運動。實際運行還取決於輪軌形狀、懸吊及速度，並非任何狀態都穩定。",
+      "knowledgeId": "K027",
+      "sourceUrl": "https://www.unlv.edu/sites/default/files/media/document/2024-10/Report-6-Qualitative-Quantitative-Measurement.pdf"
     }
   ]
 }
