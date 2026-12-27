@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-27",
   "questions": [
     {
       "id": "q001",
@@ -2771,6 +2771,294 @@
       "detailedExplanation": "三條半規管大致沿相互垂直的平面排列，能反映不同方向的頭部旋轉。它們不同於主要感知直線加速度與重力的耳石器官。",
       "knowledgeId": "K045",
       "sourceUrl": "https://www.nidcd.nih.gov/health/balance-disorders"
+    },
+    {
+      "id": "q177",
+      "category": "食物與食品科學",
+      "date": "2026-10-05",
+      "question": "新鮮鳳梨中的鳳梨蛋白酶（bromelain）主要會催化哪種類型的分解反應？",
+      "options": [
+        "蛋白質水解",
+        "澱粉轉為葡萄糖的專一反應",
+        "脂肪乳化"
+      ],
+      "correctIndex": 0,
+      "explanation": "鳳梨蛋白酶是一群蛋白水解酵素。",
+      "detailedExplanation": "蛋白酶可切斷蛋白質的肽鍵，將較大的蛋白質分解成較短的片段；這解釋了它對明膠和肉類等含蛋白質材料的影響。",
+      "knowledgeId": "K059",
+      "sourceUrl": "https://www.chp.gov.hk/en/static/90028.html"
+    },
+    {
+      "id": "q178",
+      "category": "食物與食品科學",
+      "date": "2026-10-05",
+      "question": "新鮮鳳梨造成口腔刺刺的感覺，下列哪個敘述最符合科學理解？",
+      "options": [
+        "一定是糖分與唾液結晶",
+        "可能和酸度、蛋白酶及針狀晶體等因素共同有關",
+        "每次刺痛都能證明發生食物過敏"
+      ],
+      "correctIndex": 1,
+      "explanation": "口腔刺激可能由多種因素造成。",
+      "detailedExplanation": "鳳梨的酸性、蛋白酶作用和可能的草酸鈣針晶刺激可共同影響口腔感受，目前不能把所有人的刺痛都歸因於單一因素。",
+      "knowledgeId": "K059",
+      "sourceUrl": "https://www.mcgill.ca/oss/article/student-contributors-health-and-nutrition-did-you-know-general-science/why-does-pineapple-make-your-mouth-tickle"
+    },
+    {
+      "id": "q179",
+      "category": "食物與食品科學",
+      "date": "2026-10-05",
+      "question": "把未加熱的新鮮鳳梨放進明膠果凍時，為什麼果凍可能不易凝固？",
+      "options": [
+        "鳳梨果糖使水全部蒸發",
+        "鳳梨皮會吸收所有明膠",
+        "蛋白酶切斷明膠蛋白鏈，妨礙凝膠網絡形成"
+      ],
+      "correctIndex": 2,
+      "explanation": "明膠需要足夠完整的蛋白鏈建立網絡。",
+      "detailedExplanation": "明膠降溫後會形成能固定水分的網狀結構；活性鳳梨蛋白酶水解其中的蛋白質，削弱形成凝膠的能力，因此新鮮鳳梨可能影響果凍成形。",
+      "knowledgeId": "K059",
+      "sourceUrl": "https://www.mcgill.ca/oss/article/general-science-you-asked/why-cant-i-use-fresh-pineapple-make-jell-o"
+    },
+    {
+      "id": "q180",
+      "category": "食物與食品科學",
+      "date": "2026-10-05",
+      "question": "罐頭鳳梨通常比新鮮鳳梨適合製作明膠果凍，主要原因是什麼？",
+      "options": [
+        "罐頭製程的熱處理降低了鳳梨蛋白酶活性",
+        "罐頭鳳梨不含任何蛋白質",
+        "罐頭鳳梨的糖能永久阻止明膠溶解"
+      ],
+      "correctIndex": 0,
+      "explanation": "充分熱處理能使鳳梨蛋白酶失去部分或大部分活性。",
+      "detailedExplanation": "酵素活性依賴其適當的分子結構；加熱可能使蛋白質變性，減少分解明膠的能力。罐頭製程一般已經過充分加熱，不表示鳳梨的酸被完全去除。",
+      "knowledgeId": "K059",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33415738/"
+    },
+    {
+      "id": "q181",
+      "category": "食物與食品科學",
+      "date": "2026-10-05",
+      "question": "使用新鮮鳳梨汁醃肉時，為什麼不宜認為醃越久一定越好？",
+      "options": [
+        "鳳梨汁只會增加肉中鈣質",
+        "蛋白質過度分解可能造成組織和口感過軟",
+        "酵素會令所有肉類硬化"
+      ],
+      "correctIndex": 1,
+      "explanation": "適度蛋白質分解可嫩肉，過度則可能破壞質地。",
+      "detailedExplanation": "蛋白酶能改變肌肉和結締組織的結構；處理時間、濃度與溫度都會影響結果。過強的酵素處理可能使表面軟爛，並造成感官品質問題。",
+      "knowledgeId": "K059",
+      "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13298935/"
+    },
+    {
+      "id": "q182",
+      "category": "食物與食品科學",
+      "date": "2026-10-05",
+      "question": "除了鳳梨蛋白酶，下列哪組水果與蛋白酶的搭配正確？",
+      "options": [
+        "蘋果—澱粉酶；香蕉—乳糖酶",
+        "木瓜—脂肪酶；奇異果—纖維素酶",
+        "木瓜—papain；奇異果—actinidin"
+      ],
+      "correctIndex": 2,
+      "explanation": "木瓜和奇異果也含可分解蛋白質的酵素。",
+      "detailedExplanation": "木瓜蛋白酶 papain 和奇異果蛋白酶 actinidin 都屬蛋白水解酵素，可對明膠和肉類的蛋白質發揮作用。",
+      "knowledgeId": "K059",
+      "sourceUrl": "https://www.mcgill.ca/oss/article/general-science-you-asked/why-cant-i-use-fresh-pineapple-make-jell-o"
+    },
+    {
+      "id": "q183",
+      "category": "文化與語言",
+      "date": "2026-11-18",
+      "question": "在日文「私はコーヒーを飲みます。」中，私、飲 是哪一種文字？",
+      "options": [
+        "漢字",
+        "平假名",
+        "片假名"
+      ],
+      "correctIndex": 0,
+      "explanation": "私與飲均為漢字。",
+      "detailedExplanation": "日文中漢字常書寫名詞、動詞或形容詞的詞幹，提供詞義資訊。私是代名詞，飲則是動詞詞幹的一部分。",
+      "knowledgeId": "K060",
+      "sourceUrl": "https://www.bunka.go.jp/seisaku/kokugo_nihongo/kyoiku/handbook/pdf/en_04.pdf#page=38"
+    },
+    {
+      "id": "q184",
+      "category": "文化與語言",
+      "date": "2026-11-18",
+      "question": "在日文「私はコーヒーを飲みます。」中，は 和 を 這類文法助詞通常使用哪種文字？",
+      "options": [
+        "片假名",
+        "平假名",
+        "只使用拉丁字母"
+      ],
+      "correctIndex": 1,
+      "explanation": "助詞及動詞活用詞尾常使用平假名。",
+      "detailedExplanation": "平假名表音，常用於助詞、活用語尾及部分日語詞彙；在這個例句中，は 和 を 標示句中詞彙的文法功能。",
+      "knowledgeId": "K060",
+      "sourceUrl": "https://www.bunka.go.jp/seisaku/kokugo_nihongo/kyoiku/handbook/pdf/en_04.pdf#page=38"
+    },
+    {
+      "id": "q185",
+      "category": "文化與語言",
+      "date": "2026-11-18",
+      "question": "日文的「コーヒー」通常以片假名書寫，主要是因為它屬於哪類詞彙？",
+      "options": [
+        "文法助詞",
+        "漢語固有的數字表示",
+        "外來語"
+      ],
+      "correctIndex": 2,
+      "explanation": "片假名常用於來自其他語言的詞彙。",
+      "detailedExplanation": "コーヒー源於外來詞。片假名除了外來語，也常寫擬聲擬態詞、動植物名稱等，並非只限外來語。",
+      "knowledgeId": "K060",
+      "sourceUrl": "https://www.bunka.go.jp/seisaku/kokugo_nihongo/kyoiku/handbook/pdf/en_04.pdf#page=38"
+    },
+    {
+      "id": "q186",
+      "category": "文化與語言",
+      "date": "2026-11-18",
+      "question": "平假名的字形大致由哪一種方式演變而來？",
+      "options": [
+        "把漢字的草書式書寫連寫、簡化",
+        "把英文字母轉成直角",
+        "把阿拉伯數字倒過來"
+      ],
+      "correctIndex": 0,
+      "explanation": "平假名源於漢字草書式書寫的簡化。",
+      "detailedExplanation": "假名在日本引入漢字之後逐漸形成；平假名的較圓滑外形與漢字筆畫的連寫、簡化有關。",
+      "knowledgeId": "K060",
+      "sourceUrl": "https://www.bunka.go.jp/seisaku/kokugo_nihongo/kyoiku/handbook/pdf/en_04.pdf#page=34"
+    },
+    {
+      "id": "q187",
+      "category": "文化與語言",
+      "date": "2026-11-18",
+      "question": "片假名與平假名的歷史字形來源有何差異？",
+      "options": [
+        "片假名完全不是從漢字發展而來",
+        "許多片假名取自漢字的一部分筆畫",
+        "片假名的每個字形都等於完整草書漢字"
+      ],
+      "correctIndex": 1,
+      "explanation": "片假名多截取漢字局部來形成字形。",
+      "detailedExplanation": "兩者都與漢字歷史有關，但片假名常取部分筆畫；例如日本文化廳教材以ウ源自宇字上部說明，與平假名的草書簡化方式不同。",
+      "knowledgeId": "K060",
+      "sourceUrl": "https://www.bunka.go.jp/seisaku/kokugo_nihongo/kyoiku/handbook/pdf/en_04.pdf#page=34"
+    },
+    {
+      "id": "q188",
+      "category": "文化與語言",
+      "date": "2026-11-18",
+      "question": "混合漢字、平假名、片假名的日語句子，對熟悉日文的讀者可以提供什麼線索？",
+      "options": [
+        "每個字都必然是完整單字",
+        "所有詞彙都不再需要語境",
+        "不同字形與排列可協助辨別詞彙和語法結構"
+      ],
+      "correctIndex": 2,
+      "explanation": "不同文字外觀和常見功能能提供閱讀線索。",
+      "detailedExplanation": "不同書寫系統相互補充：漢字傳達詞義，假名提供聲音和語法資訊，片假名等外形常提示某些詞的類型，但仍須透過語境閱讀。",
+      "knowledgeId": "K060",
+      "sourceUrl": "https://kotoba.ninjal.ac.jp/qa/yokuaru/qa-155/"
+    },
+    {
+      "id": "q189",
+      "category": "交通與生活",
+      "date": "2026-11-19",
+      "question": "俗稱飛機「黑盒子」的飛航記錄器，通常使用醒目橘色外殼是為了什麼？",
+      "options": [
+        "在事故後較容易辨識和尋回",
+        "讓駕駛艙溫度降低",
+        "令飛機在夜間更省燃料"
+      ],
+      "correctIndex": 0,
+      "explanation": "亮橘色可增加搜尋時的可辨識性。",
+      "detailedExplanation": "飛航記錄器可能散落在殘骸與複雜地形中；醒目的顏色有助調查人員發現設備，與常見俗稱不一定相同。",
+      "knowledgeId": "K061",
+      "sourceUrl": "https://www.atsb.gov.au/publications/educational-fact-sheet/2022/aviation/black-box-flight-recorders"
+    },
+    {
+      "id": "q190",
+      "category": "交通與生活",
+      "date": "2026-11-19",
+      "question": "飛航資料記錄器（FDR）主要保存哪種資訊？",
+      "options": [
+        "只有乘客姓名",
+        "飛航高度、速度等飛航參數",
+        "只有駕駛艙內的談話錄音"
+      ],
+      "correctIndex": 1,
+      "explanation": "FDR 用於保存飛航相關資料。",
+      "detailedExplanation": "FDR 記錄航空器狀態、操作和其他飛航參數，實際種類與數量取決於設備及法規，可與其他事故資料一起分析。",
+      "knowledgeId": "K061",
+      "sourceUrl": "https://www.ntsb.gov/news/Pages/cvr_fdr.aspx"
+    },
+    {
+      "id": "q191",
+      "category": "交通與生活",
+      "date": "2026-11-19",
+      "question": "座艙語音記錄器（CVR）除了駕駛員談話外，還可能記錄什麼？",
+      "options": [
+        "乘客的銀行帳戶餘額",
+        "機票購買日期",
+        "駕駛艙警報、無線電通訊及其他聲音"
+      ],
+      "correctIndex": 2,
+      "explanation": "CVR 能記錄駕駛艙的聲音環境。",
+      "detailedExplanation": "座艙語音記錄器的用途不止於談話；無線電通訊、警報、部分設備與環境聲音等可幫助調查者理解當時情況。",
+      "knowledgeId": "K061",
+      "sourceUrl": "https://www.atsb.gov.au/publications/educational-fact-sheet/2022/aviation/black-box-flight-recorders"
+    },
+    {
+      "id": "q192",
+      "category": "交通與生活",
+      "date": "2026-11-19",
+      "question": "航空事故防護型飛航記錄器經過撞擊、火災等防護測試，這是否代表任何事故都能完整取回資料？",
+      "options": [
+        "不代表，驗證條件與實際事故環境可能不同",
+        "只要外殼為橘色就一定完整",
+        "代表不需要再分析其他事故證據"
+      ],
+      "correctIndex": 0,
+      "explanation": "符合防護試驗不表示任何事故都能保證資料完好。",
+      "detailedExplanation": "受保護的記憶單元設計用於提升資料生存機率，但實際衝擊、火災和浸水等情況可能超出特定標準或設備能力，因此不能作絕對保證。",
+      "knowledgeId": "K061",
+      "sourceUrl": "https://www.ntsb.gov/news/Pages/cvr_fdr.aspx"
+    },
+    {
+      "id": "q193",
+      "category": "交通與生活",
+      "date": "2026-11-19",
+      "question": "飛航記錄器的水下定位信標（ULB）主要如何協助水下搜尋？",
+      "options": [
+        "使整架飛機立即浮出水面",
+        "浸水後發出可供接收的聲學訊號",
+        "將事故原因自動判定並寄給調查機關"
+      ],
+      "correctIndex": 1,
+      "explanation": "ULB 會在浸水後發出定位所需的聲學訊號。",
+      "detailedExplanation": "搜尋人員可以使用相應的聲學接收設備辨識訊號來源。信標是定位輔助，並非能保證遠距離無限制追蹤或使設備浮出水面。",
+      "knowledgeId": "K061",
+      "sourceUrl": "https://www.ntsb.gov/news/Pages/cvr_fdr.aspx"
+    },
+    {
+      "id": "q194",
+      "category": "交通與生活",
+      "date": "2026-11-19",
+      "question": "飛航記錄器在航空事故調查中最主要扮演什麼角色？",
+      "options": [
+        "獨立判斷所有責任，不需其他資料",
+        "事故前自動控制飛機避免所有故障",
+        "提供可與其他證據交叉分析的飛航資料及聲音"
+      ],
+      "correctIndex": 2,
+      "explanation": "記錄器提供關鍵調查證據。",
+      "detailedExplanation": "飛航與座艙聲音記錄可協助重建事件，但事故分析仍須與其他證據交叉比對，目的是識別影響因素並提升安全。",
+      "knowledgeId": "K061",
+      "sourceUrl": "https://www.ntsb.gov/news/Pages/cvr_fdr.aspx"
     }
   ]
 }
