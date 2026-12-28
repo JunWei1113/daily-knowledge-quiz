@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27",
+  "updatedAt": "2026-12-28",
   "articles": [
     {
       "id": "K001",
@@ -260,6 +260,10 @@
         {
           "title": "題庫原有參考來源",
           "url": "https://developer.mozilla.org/en-US/docs/Web/Security/Defenses/Transport_Layer_Security"
+        },
+        {
+          "title": "IETF｜TLS 1.3 RFC 8446",
+          "url": "https://datatracker.ietf.org/doc/html/rfc8446"
         }
       ]
     },
@@ -1244,6 +1248,37 @@
         {
           "title": "BIPM｜2018 年第26屆國際度量衡大會第1號決議",
           "url": "https://www.bipm.org/en/-/resolution-cgpm-26-1"
+        }
+      ]
+    },
+    {
+      "id": "K063",
+      "title": "為什麼荷蘭的鮮花拍賣，價格反而越喊越低？",
+      "category": "經濟",
+      "date": "2026-12-28",
+      "summary": "荷蘭式拍賣（Dutch auction）從高價逐步降價，典型單件商品由首先接受當前價格的買家得標。等待可降低價格，卻增加被其他買家搶先購得的風險；快速交易尤其適合易腐鮮花。",
+      "content": "一、拍賣鐘如何運作？荷蘭皇家花卉拍賣市場（Royal FloraHolland）使用拍賣鐘顯示逐步下降的價格。典型單件商品拍賣中，第一位接受當前價格的買家取得商品，支付其接受的價格。拍賣鐘也能數位化，買家可在工作站遠端參與；實際市場可依批次、數量、最低購買量等規則運作，而非每場必定只有一位買家。\n\n二、等待的取捨：假設一束玫瑰對你價值500元，從800元開始每次降100元。到500元時接受，商品成交則消費者剩餘為零；等到400元有機會少付100元，但若競爭者先接受，可能失去買花機會。此為預設價格的教學例子而非市場實際交易數據。\n\n三、英式與荷蘭式：典型英式拍賣從低價開始，買家競相加價，通常最後最高出價者得標；荷蘭式從高價逐步下降，首位接受者即成交。前者讓買家決定要不要繼續加價，後者迫使買家權衡等待。\n\n四、鮮花為什麼適用？鮮花容易枯萎，快速銷售、運輸和配送能減少時間成本。降價鐘可迅速處理眾多品種與批次，買家接受當前價格提供市場需求線索。鹿特丹伊拉斯姆斯大學 Wolfgang Ketter 2014年的研究著作描述當時平均每筆交易約3至5秒；此為歷史案例，並非每場拍賣的固定速度。批次若未售罄，依市場規則可重新開鐘。\n\n五、賽局理論與消費者剩餘：商品對買家的價值若為500元，能在300元買到，消費者剩餘是200元（願付價格減實付價格）。但買家同時要考慮對手可能的接受價；在標準單件物品、私人估值等模型中，荷蘭式拍賣與第一價格密封投標（各自秘密出價、最高價得標且支付自己的出價）具有策略等價性：選擇什麼價格停止拍賣鐘，對應選擇密封出價的金額。現實的時間壓力、批次購買等因素可能造成差異，不能保證實際成交價相同。\n\n核心觀念：交易規則會改變參與者的決策方式、競爭壓力及市場交易速度；便宜與能否成交之間存在取捨。",
+      "status": "依正式分享補登／公開整理版",
+      "sources": [
+        {
+          "title": "Royal FloraHolland｜花卉拍賣鐘",
+          "url": "https://www.royalfloraholland.com/en/buying-2/marketplace/auction-clock"
+        },
+        {
+          "title": "Royal FloraHolland｜數位拍賣",
+          "url": "https://www.royalfloraholland.com/en/buying-2/marketplace/auction-clock/rfh-auction"
+        },
+        {
+          "title": "Wolfgang Ketter，2014｜Envisioning and Enabling Sustainable Smart Markets",
+          "url": "https://repub.eur.nl/pub/51584/ERIM-14-Inaugural-Ketter_Envisioning-Enabling-Sustainable-Smart-Markets-14158-20140618_final.pdf"
+        },
+        {
+          "title": "Milgrom 與 Weber｜A Theory of Auctions and Competitive Bidding",
+          "url": "https://web.stanford.edu/~milgrom/publishedarticles/A%20Theory%20of%20Auctions%20and%20Competitive%20Bidding.pdf"
+        },
+        {
+          "title": "OpenStax｜經濟學的消費者剩餘",
+          "url": "https://openstax.org/books/principles-economics-3e/pages/3-key-terms"
         }
       ]
     }

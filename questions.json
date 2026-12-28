@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27",
+  "updatedAt": "2026-12-28",
   "questions": [
     {
       "id": "q001",
@@ -3315,6 +3315,182 @@
       "detailedExplanation": "固定於同一車軸的兩輪橫移後接觸半徑不同，造成每轉一圈前進距離的差異，因而有助輪對朝中心方向運動。實際運行還取決於輪軌形狀、懸吊及速度，並非任何狀態都穩定。",
       "knowledgeId": "K027",
       "sourceUrl": "https://www.unlv.edu/sites/default/files/media/document/2024-10/Report-6-Qualitative-Quantitative-Measurement.pdf"
+    },
+    {
+      "id": "q211",
+      "category": "經濟",
+      "date": "2026-12-28",
+      "question": "典型單件商品的荷蘭式拍賣，成交規則為何？",
+      "options": [
+        "從高價逐步下降，第一位接受當前價格者得標",
+        "從低價逐步上升，最後一人得標",
+        "固定售價，由所有買家抽籤"
+      ],
+      "correctIndex": 0,
+      "explanation": "荷蘭式拍賣採降價鐘，首位接受者成交。",
+      "detailedExplanation": "拍賣鐘開始於較高價格，買家在鐘降到願意支付的價格時接受，得標後支付該價格。實際花卉市場的批量規則可能有所不同。",
+      "knowledgeId": "K063",
+      "sourceUrl": "https://repub.eur.nl/pub/51584/ERIM-14-Inaugural-Ketter_Envisioning-Enabling-Sustainable-Smart-Markets-14158-20140618_final.pdf"
+    },
+    {
+      "id": "q212",
+      "category": "經濟",
+      "date": "2026-12-28",
+      "question": "荷蘭式拍賣中，買家等待價格繼續下降時，主要承擔什麼風險？",
+      "options": [
+        "商品一定會被賣家改成贈品",
+        "其他買家可能先接受價格，使自己失去購買機會",
+        "成交後必須支付比起始價還高的價格"
+      ],
+      "correctIndex": 1,
+      "explanation": "等候更便宜價格可能錯失成交。",
+      "detailedExplanation": "等待可以讓支出降低，但競爭者亦可在任何一個可接受價位出價；若他人搶先成交，單件商品便無法再買到。",
+      "knowledgeId": "K063",
+      "sourceUrl": "https://web.stanford.edu/~milgrom/publishedarticles/A%20Theory%20of%20Auctions%20and%20Competitive%20Bidding.pdf"
+    },
+    {
+      "id": "q213",
+      "category": "經濟",
+      "date": "2026-12-28",
+      "question": "鮮花市場為什麼特別適合快速運作的降價拍賣鐘？",
+      "options": [
+        "鮮花永遠不會腐敗",
+        "可以讓成交後的鮮花不必運送",
+        "鮮花保存期限有限，快速交易有助縮短等待與配送時間"
+      ],
+      "correctIndex": 2,
+      "explanation": "易腐商品重視快速周轉。",
+      "detailedExplanation": "鮮花可能在等待期間失去品質。迅速處理多品種與批次有助於讓商品較早進入後續運輸流程，不代表可以省略冷藏或配送。",
+      "knowledgeId": "K063",
+      "sourceUrl": "https://repub.eur.nl/pub/51584/ERIM-14-Inaugural-Ketter_Envisioning-Enabling-Sustainable-Smart-Markets-14158-20140618_final.pdf"
+    },
+    {
+      "id": "q214",
+      "category": "經濟",
+      "date": "2026-12-28",
+      "question": "依 Wolfgang Ketter 2014 年描述的荷蘭鮮花拍賣歷史案例，平均每筆交易約需多久？",
+      "options": [
+        "約 3 至 5 秒",
+        "約 20 至 30 分鐘",
+        "約 2 至 3 小時"
+      ],
+      "correctIndex": 0,
+      "explanation": "該研究記載平均約 3–5 秒。",
+      "detailedExplanation": "這是2014年研究著作所描述的市場歷史數據，反映當時降價鐘的高速交易。不能把這個數字當成今天所有商品與所有批次的固定速度。",
+      "knowledgeId": "K063",
+      "sourceUrl": "https://repub.eur.nl/pub/51584/ERIM-14-Inaugural-Ketter_Envisioning-Enabling-Sustainable-Smart-Markets-14158-20140618_final.pdf"
+    },
+    {
+      "id": "q215",
+      "category": "經濟",
+      "date": "2026-12-28",
+      "question": "一束花對某位買家的價值為 500 元，若實際支付 300 元，其消費者剩餘是多少？",
+      "options": [
+        "300 元",
+        "200 元",
+        "800 元"
+      ],
+      "correctIndex": 1,
+      "explanation": "消費者剩餘＝願付價格－實付價格＝200 元。",
+      "detailedExplanation": "消費者剩餘衡量買家的額外經濟利益，而不是賣家的獲利。此計算假設已成功購得商品且以500元為其願付價。",
+      "knowledgeId": "K063",
+      "sourceUrl": "https://openstax.org/books/principles-economics-3e/pages/3-key-terms"
+    },
+    {
+      "id": "q216",
+      "category": "經濟",
+      "date": "2026-12-28",
+      "question": "標準單件商品私人估值模型中，荷蘭式拍賣在策略上與何者等價？",
+      "options": [
+        "隨機抽籤",
+        "固定價格先到先得",
+        "第一價格密封投標"
+      ],
+      "correctIndex": 2,
+      "explanation": "標準模型下與第一價格密封投標策略等價。",
+      "detailedExplanation": "密封投標是選擇一個隱藏出價、最高者支付自己的出價；荷蘭式則選擇在相同價格停止拍賣鐘。雙方都權衡出價金額與得標機率；真實市場行為不一定相同。",
+      "knowledgeId": "K063",
+      "sourceUrl": "https://web.stanford.edu/~milgrom/publishedarticles/A%20Theory%20of%20Auctions%20and%20Competitive%20Bidding.pdf"
+    },
+    {
+      "id": "q217",
+      "category": "經濟",
+      "date": "2026-12-28",
+      "question": "荷蘭花卉市場在批次交易中，若第一位得標者只購買部分數量，剩餘的商品可能如何交易？",
+      "options": [
+        "拍賣鐘重新從較高價格運作，繼續出售剩餘批次",
+        "必須把所有剩餘花卉直接送給得標者",
+        "一定要等到隔年才能再拍賣"
+      ],
+      "correctIndex": 0,
+      "explanation": "批次未售罄可重新開鐘。",
+      "detailedExplanation": "研究描述花卉批次交易可由得標買家選擇符合市場設定的最低數量的購買量；剩餘數量可重新進入降價鐘，依市場規則繼續出售。",
+      "knowledgeId": "K063",
+      "sourceUrl": "https://repub.eur.nl/pub/51584/ERIM-14-Inaugural-Ketter_Envisioning-Enabling-Sustainable-Smart-Markets-14158-20140618_final.pdf"
+    },
+    {
+      "id": "q218",
+      "category": "經濟",
+      "date": "2026-12-28",
+      "question": "Royal FloraHolland 的數位拍賣鐘讓買家具有哪項便利？",
+      "options": [
+        "必須親自到每一個花卉拍賣台才能競價",
+        "可透過工作站或網路系統參與拍賣交易",
+        "所有價格皆由買家自行指定且無須競爭"
+      ],
+      "correctIndex": 1,
+      "explanation": "買家可使用數位拍賣系統遠端參與。",
+      "detailedExplanation": "市場將傳統拍賣鐘的價格變化與下單功能數位化，可讓授權買家透過適用系統交易，而不必每次在實體拍賣席操作。",
+      "knowledgeId": "K063",
+      "sourceUrl": "https://www.royalfloraholland.com/en/buying-2/marketplace/auction-clock/rfh-auction"
+    },
+    {
+      "id": "q219",
+      "category": "動物與生態",
+      "date": "2026-09-01",
+      "question": "章魚的血藍蛋白使用哪種金屬元素參與氧氣運輸？",
+      "options": [
+        "銅",
+        "鈉",
+        "鉀"
+      ],
+      "correctIndex": 0,
+      "explanation": "含銅的血藍蛋白可以結合氧氣。",
+      "detailedExplanation": "血藍蛋白在結合氧氣後呈藍色，與人類含鐵的血紅蛋白不同。這解釋章魚血液的顏色，並不是因為血液含有藍色色素。",
+      "knowledgeId": "K008",
+      "sourceUrl": "https://ocean.si.edu/ocean-life/invertebrates/octopuses-squids-and-relatives"
+    },
+    {
+      "id": "q220",
+      "category": "動物與生態",
+      "date": "2026-12-08",
+      "question": "候鳥除了地球磁場，還可能利用哪些自然線索導航？",
+      "options": [
+        "只能靠氣溫高低",
+        "太陽、星光與地形地標",
+        "只能靠鳥群叫聲的音量"
+      ],
+      "correctIndex": 1,
+      "explanation": "候鳥可能綜合多種導航線索。",
+      "detailedExplanation": "不同物種或不同遷徙階段可能參考太陽、星星、地形或其他自然線索。磁感應不是所有候鳥唯一的導航機制。",
+      "knowledgeId": "K010",
+      "sourceUrl": "https://www.allaboutbirds.org/news/the-basics-migration-navigation/"
+    },
+    {
+      "id": "q221",
+      "category": "科技、資訊與工程",
+      "date": "2026-08-18",
+      "question": "TLS 對傳輸資料的完整性保護主要防止什麼情況？",
+      "options": [
+        "網站資料庫空間不足",
+        "網站管理者提供錯誤資訊",
+        "第三方未被察覺地竄改傳輸中的資料"
+      ],
+      "correctIndex": 2,
+      "explanation": "完整性保護可偵測未授權竄改。",
+      "detailedExplanation": "機密性限制第三方讀取內容，完整性則協助偵測傳輸資料遭修改；伺服器身分驗證為另一類安全功能。",
+      "knowledgeId": "K014",
+      "sourceUrl": "https://datatracker.ietf.org/doc/html/rfc8446"
     }
   ]
 }
