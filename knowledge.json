@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28",
+  "updatedAt": "2026-12-29",
   "articles": [
     {
       "id": "K001",
@@ -751,7 +751,7 @@
       "category": "人體",
       "date": "2026-12-14",
       "summary": "內耳的三條半規管感知頭部旋轉。開始或停止旋轉時，內淋巴液因慣性相對管壁移動，刺激感覺毛細胞。",
-      "content": "突然停止時可能產生反方向旋轉的錯覺。橢圓囊及球囊內含碳酸鈣耳石，可感知重力與直線加速度。耳石脫落進入半規管可能引起良性陣發性姿勢性眩暈，與一般轉圈後短暫暈眩不同。",
+      "content": "突然停止時可能產生反方向旋轉的錯覺。橢圓囊及球囊內含碳酸鈣耳石，可感知重力與直線加速度。耳石脫落進入半規管可能引起良性陣發性姿勢性眩暈，與一般轉圈後短暫暈眩不同。 大腦還會整合視覺、內耳前庭與本體感覺（身體各部位位置及運動的感知）等訊息，以維持平衡與姿勢。",
       "status": "公開整理版",
       "sources": [
         {
@@ -1279,6 +1279,45 @@
         {
           "title": "OpenStax｜經濟學的消費者剩餘",
           "url": "https://openstax.org/books/principles-economics-3e/pages/3-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "K064",
+      "title": "為什麼一陣風能讓數百公尺長的大橋扭曲甚至倒塌？氣動彈性顫振",
+      "category": "歷史與建築",
+      "date": "2026-12-29",
+      "summary": "1940 年 11 月 7 日，美國塔科馬海峽大橋通車約四個月後倒塌。當時記錄風速約 42 英里／小時（約 68 公里／小時），遠非極端颶風，卻使柔性的橋面劇烈扭轉；關鍵涉及氣動彈性顫振（Aeroelastic Flutter）。",
+      "content": "一、橋梁也會變形：鋼材有彈性，長跨橋梁的整體結構可上下振動及扭轉。氣流施力使橋面改變姿態，姿態又改變氣流與力；在特定條件下，氣流反過來增強運動，形成自激振動。\n\n二、共振與顫振：典型外力共振是週期外力頻率接近自然頻率，例如按節奏推鞦韆；顫振則是氣流與彈性結構耦合所致的失穩，強風中抖動的布條可作直觀類比。舊橋倒塌不能只用簡單的外力共振解釋，早期垂直振動與最後扭轉失穩的過程並不完全相同。\n\n三、阻尼消耗振動能量，若氣流每個循環輸入的能量超過結構耗散，振幅可能逐步放大（有效阻尼為負的概念）。正常自由振動可逐漸衰減，顫振失穩則可能持續成長；這是理想化示意，不是歷史事故的實測曲線，真實大振幅亦可能進入非線性穩態或其他變化。\n\n四、現代工程：開放式桁架可提升剛性及抗扭能力並允許氣流通過；流線型箱形梁改變橋面空氣動力特性，降低失穩風險；風洞縮尺模型可比較不同形狀、風速及風向下的動態穩定性。舊橋事故讓橋梁設計更重視動態與空氣動力，而非只考慮靜態承載。\n\n五、有趣延伸：飛機機翼、尾翼及控制翼面也可能出現顫振，因此航空設計需要考量氣流和結構運動的耦合。2026 年 7 月 16 日，《Journal of Structural Engineering》發表採用主跨 100 公尺的大型全橋縮尺模型的研究，在天然風中重現舊塔科馬橋的扭轉顫振，顯示此事故至今仍具研究價值。\n\n核心觀念：足夠的材料強度不等於動態穩定；氣流與結構交互作用可能使振動能量累積，設計必須評估力隨時間變化的效果。",
+      "status": "依正式分享補登／公開整理版",
+      "sources": [
+        {
+          "title": "華盛頓州交通部｜塔科馬海峽大橋事故教訓",
+          "url": "https://wsdot.wa.gov/TNBhistory/bridges-failure.htm"
+        },
+        {
+          "title": "華盛頓州交通部｜懸索橋基本原理",
+          "url": "https://wsdot.wa.gov/TNBHistory/suspension-bridges.htm"
+        },
+        {
+          "title": "ASCE｜塔科馬海峽大橋",
+          "url": "https://www.asce.org/about-civil-engineering/history-and-heritage/historic-landmarks/tacoma-narrows-bridges/"
+        },
+        {
+          "title": "Journal of Fluid Mechanics｜舊橋垂直及扭轉振動研究",
+          "url": "https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/vertical-and-torsional-vibrations-before-the-collapse-of-the-tacoma-narrows-bridge-in-1940/C2CFEF100A9D081515C09310070BEEEB"
+        },
+        {
+          "title": "NASA｜Aeroelasticity",
+          "url": "https://ntrs.nasa.gov/citations/20050209974"
+        },
+        {
+          "title": "ASCE｜2026 年天然風全橋模型研究",
+          "url": "https://ascelibrary.org/doi/abs/10.1061/JSENDH.STENG-16153"
+        },
+        {
+          "title": "英國土木工程師學會｜Severn Crossings",
+          "url": "https://www.ice.org.uk/what-is-civil-engineering/infrastructure-projects/severn-crossings"
         }
       ]
     }

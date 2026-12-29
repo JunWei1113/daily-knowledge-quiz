@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28",
+  "updatedAt": "2026-12-29",
   "questions": [
     {
       "id": "q001",
@@ -3491,6 +3491,166 @@
       "detailedExplanation": "機密性限制第三方讀取內容，完整性則協助偵測傳輸資料遭修改；伺服器身分驗證為另一類安全功能。",
       "knowledgeId": "K014",
       "sourceUrl": "https://datatracker.ietf.org/doc/html/rfc8446"
+    },
+    {
+      "id": "q222",
+      "category": "歷史與建築",
+      "date": "2026-12-29",
+      "question": "塔科馬海峽大橋在約每小時多少公里的風速下發生著名倒塌？",
+      "options": [
+        "約 68 公里",
+        "約 250 公里",
+        "約 400 公里"
+      ],
+      "correctIndex": 0,
+      "explanation": "記錄風速約 42 英里／小時，即約 68 公里／小時。",
+      "detailedExplanation": "1940 年 11 月 7 日倒塌時，記錄的風速並非極端颶風等級；橋梁動態不穩定仍可能導致災難，不能只以風速大小判斷安全。",
+      "knowledgeId": "K064",
+      "sourceUrl": "https://wsdot.wa.gov/TNBHistory/suspension-bridges.htm"
+    },
+    {
+      "id": "q223",
+      "category": "歷史與建築",
+      "date": "2026-12-29",
+      "question": "氣動彈性顫振為何可能持續放大橋面運動？",
+      "options": [
+        "風令鋼鐵立即軟化",
+        "氣流與結構運動形成自我增強的交互作用",
+        "橋梁質量隨風速增加"
+      ],
+      "correctIndex": 1,
+      "explanation": "氣流施力造成變形，變形又改變氣流及施力。",
+      "detailedExplanation": "在特定條件下，結構運動與空氣動力形成自激的不穩定振動；這種能量回饋可使振幅逐步放大，並非鋼材受風變軟。",
+      "knowledgeId": "K064",
+      "sourceUrl": "https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/vertical-and-torsional-vibrations-before-the-collapse-of-the-tacoma-narrows-bridge-in-1940/C2CFEF100A9D081515C09310070BEEEB"
+    },
+    {
+      "id": "q224",
+      "category": "歷史與建築",
+      "date": "2026-12-29",
+      "question": "典型外力共振與氣動彈性顫振的主要區別是什麼？",
+      "options": [
+        "共振只發生於液體",
+        "顫振只發生於靜止空氣",
+        "共振涉及接近自然頻率的週期外力，顫振是氣流和結構運動耦合失穩"
+      ],
+      "correctIndex": 2,
+      "explanation": "外力共振及自激顫振的激振機制不同。",
+      "detailedExplanation": "按適當節奏推鞦韆可形成典型外力共振；顫振則由結構運動改變氣流、氣流又影響結構所致。舊塔科馬橋最後劇烈扭轉不能只歸因於簡單的外力共振。",
+      "knowledgeId": "K064",
+      "sourceUrl": "https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/vertical-and-torsional-vibrations-before-the-collapse-of-the-tacoma-narrows-bridge-in-1940/C2CFEF100A9D081515C09310070BEEEB"
+    },
+    {
+      "id": "q225",
+      "category": "歷史與建築",
+      "date": "2026-12-29",
+      "question": "工程上所稱的阻尼（Damping）主要有什麼作用？",
+      "options": [
+        "消耗振動能量",
+        "提高結構靜止時的重量",
+        "使風速永遠維持固定"
+      ],
+      "correctIndex": 0,
+      "explanation": "阻尼可耗散振動能量。",
+      "detailedExplanation": "正常阻尼使自由振動逐漸衰減。若氣流對結構持續提供的能量超過耗散量，可能產生有效負阻尼和振幅增長；實際振動未必無限增長。",
+      "knowledgeId": "K064",
+      "sourceUrl": "https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/vertical-and-torsional-vibrations-before-the-collapse-of-the-tacoma-narrows-bridge-in-1940/C2CFEF100A9D081515C09310070BEEEB"
+    },
+    {
+      "id": "q226",
+      "category": "歷史與建築",
+      "date": "2026-12-29",
+      "question": "開放式桁架用於長跨橋梁，有何與抗風穩定相關的作用？",
+      "options": [
+        "消除橋梁的所有彈性",
+        "提高結構剛性並讓部分空氣通過",
+        "阻擋所有空氣流動"
+      ],
+      "correctIndex": 1,
+      "explanation": "桁架有助於提高剛性，開放結構也能減少實心阻風面。",
+      "detailedExplanation": "舊塔科馬橋採用細長及實心板梁橋面，具有較高的氣動脆弱性。替代設計使用較深的桁架及透風構造，改善結構與空氣動力性能；不是讓橋完全不動。",
+      "knowledgeId": "K064",
+      "sourceUrl": "https://www.asce.org/about-civil-engineering/history-and-heritage/historic-landmarks/tacoma-narrows-bridges/"
+    },
+    {
+      "id": "q227",
+      "category": "歷史與建築",
+      "date": "2026-12-29",
+      "question": "流線型橋面在抗風工程中的主要用途是什麼？",
+      "options": [
+        "讓橋面的質量等於風的質量",
+        "取代所有橋塔與纜索",
+        "改善氣流通過橋面時的空氣動力特性"
+      ],
+      "correctIndex": 2,
+      "explanation": "流線型橋面可以改善氣流與結構的交互作用。",
+      "detailedExplanation": "藉由選擇適當橫截面，可降低氣動失穩風險。英國 Severn Bridge 是利用風洞測試選擇箱梁形狀的工程例子。具體設計仍需測試。",
+      "knowledgeId": "K064",
+      "sourceUrl": "https://www.ice.org.uk/what-is-civil-engineering/infrastructure-projects/severn-crossings"
+    },
+    {
+      "id": "q228",
+      "category": "歷史與建築",
+      "date": "2026-12-29",
+      "question": "為什麼現代長跨橋梁設計會使用風洞模型？",
+      "options": [
+        "比較不同風速、風向及結構形狀的動態穩定性",
+        "讓模型使用與真橋相同的車流量",
+        "只測量橋梁油漆的顏色"
+      ],
+      "correctIndex": 0,
+      "explanation": "模型可在受控氣流條件下測試橋梁的空氣動力行為。",
+      "detailedExplanation": "塔科馬大橋倒塌後，工程師更重視以縮尺模型研究橋面運動及不同設計的穩定性；風洞測試可提供設計取捨的證據，而非只檢查靜態荷載。",
+      "knowledgeId": "K064",
+      "sourceUrl": "https://www.asce.org/about-civil-engineering/history-and-heritage/historic-landmarks/tacoma-narrows-bridges/"
+    },
+    {
+      "id": "q229",
+      "category": "歷史與建築",
+      "date": "2026-12-29",
+      "question": "除了橋梁，哪一種結構也可能受氣動彈性顫振影響？",
+      "options": [
+        "完全密封且靜止的玻璃水杯",
+        "飛機的機翼及尾翼",
+        "沒有氣流的靜置石塊"
+      ],
+      "correctIndex": 1,
+      "explanation": "飛機的彈性結構與氣流也可能發生動態耦合。",
+      "detailedExplanation": "航空結構與空氣動力之間的相互作用可能引發不穩定振動，因此航空工程也重視顫振相關分析和測試。",
+      "knowledgeId": "K064",
+      "sourceUrl": "https://ntrs.nasa.gov/citations/20050209974"
+    },
+    {
+      "id": "q230",
+      "category": "歷史與建築",
+      "date": "2026-12-29",
+      "question": "2026 年研究人員以什麼方式重現舊塔科馬大橋的扭轉顫振？",
+      "options": [
+        "只播放 1940 年紀錄影片",
+        "使用靜態照片計算風速",
+        "在天然風中測試主跨 100 公尺的大型縮尺模型"
+      ],
+      "correctIndex": 2,
+      "explanation": "研究使用主跨 100 公尺的全橋氣動彈性模型。",
+      "detailedExplanation": "2026 年 7 月發表的研究在自然風環境中觀察大型縮尺模型的扭轉顫振；研究目的在於了解舊橋失穩及天然風中的動態反應，而不是重建原橋。",
+      "knowledgeId": "K064",
+      "sourceUrl": "https://ascelibrary.org/doi/abs/10.1061/JSENDH.STENG-16153"
+    },
+    {
+      "id": "q231",
+      "category": "人體",
+      "date": "2026-12-14",
+      "question": "大腦維持身體平衡時，主要會整合哪些感覺訊號？",
+      "options": [
+        "只使用嗅覺與味覺",
+        "只使用聽覺的音高",
+        "視覺、前庭與本體感覺"
+      ],
+      "correctIndex": 2,
+      "explanation": "正常平衡依靠視覺、內耳前庭及身體位置感知等資訊。",
+      "detailedExplanation": "眼睛提供環境與運動的線索，前庭感知頭部運動及重力，本體感覺提供身體部位的位置與動作資訊。大腦整合這些訊息來調整姿勢，並非僅靠半規管。",
+      "knowledgeId": "K045",
+      "sourceUrl": "https://www.nidcd.nih.gov/health/balance-disorders"
     }
   ]
 }
