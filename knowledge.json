@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29",
+  "updatedAt": "2026-12-30",
   "articles": [
     {
       "id": "K001",
@@ -305,7 +305,12 @@
       "summary": "一般檔案刪除可能只移除檔案索引，而非立即抹除所有資料。",
       "content": "一、按下刪除不一定立即清除所有資料\n檔案系統除了保存檔案內容，也維護檔案名稱、位置與空間分配等資訊。某些刪除操作會先解除檔案與其儲存位置的關聯，並將空間標記為可再利用。\n\n二、為什麼有時能復原？\n如果原始資料仍保留且沒有被覆寫，復原工具可能辨認殘留資訊。但不同檔案系統、SSD的TRIM、加密及後續寫入都會影響復原結果，不能保證成功。\n\n三、重要觀念\n刪除檔案與安全抹除不是同一件事。重要資料應事先備份；若需清除敏感資料，應採用符合儲存裝置特性的安全清除方式。",
       "status": "歷史摘要／延伸重建版",
-      "sources": []
+      "sources": [
+        {
+          "title": "Microsoft Support｜Windows 檔案修復",
+          "url": "https://support.microsoft.com/zh-tw/windows/experience/backup-recovery/windows-file-recovery"
+        }
+      ]
     },
     {
       "id": "K018",
@@ -561,6 +566,10 @@
         {
           "title": "題庫原有參考來源",
           "url": "https://pubmed.ncbi.nlm.nih.gov/16719566/"
+        },
+        {
+          "title": "Roediger 與 Karpicke（2006）｜提取練習原始研究",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16507066/"
         }
       ]
     },
@@ -1318,6 +1327,45 @@
         {
           "title": "英國土木工程師學會｜Severn Crossings",
           "url": "https://www.ice.org.uk/what-is-civil-engineering/infrastructure-projects/severn-crossings"
+        }
+      ]
+    },
+    {
+      "id": "K065",
+      "title": "被抹去近千年的文字，竟然可以重新閱讀？重寫本與多光譜成像",
+      "category": "歷史與建築",
+      "date": "2026-12-30",
+      "summary": "重寫本（Palimpsest）是把早期文字刮除或洗去，再利用原書寫材料製作的新文獻。早期字跡殘留的墨水或材料變化，可能透過現代成像技術變得易於辨認。",
+      "content": "一、為什麼重複使用羊皮紙？羊皮紙由加工動物皮製成，製作需要時間，過去相當珍貴。書籍不再需要時，抄寫員有時拆開舊書、刮去原字重新書寫。墨水的殘留成分可能仍與皮張膠原及蛋白質結合，肉眼看不見不等於所有痕跡都消失。\n\n二、多光譜成像（Multispectral Imaging，MSI）：皮張及不同墨水、顏料的反射、吸收與螢光特性會隨波長改變。對同一頁使用多個波長拍攝，對齊並組合影像，可抑制較新字跡的干擾，使舊字的反差增加。有些殘留墨水會抑制羊皮紙在紫外光下的螢光，因而有助辨識；技術只是增強仍存在的訊號，不會重新生成已完全消失的墨水。處理可能引入影像雜訊或假影，仍需學者判讀。\n\n三、西奈山重寫本研究：研究團隊用窄頻 LED 照明，每頁使用 12 種波長，從紫外光 365 奈米到近紅外光 940 奈米。不同波長的影像可凸顯底層字跡、上層字跡和皮張的差異；必要時也採透射或其他照明方式。\n\n四、阿基米德重寫本：10 世紀抄寫員將古希臘數學家阿基米德著作抄於羊皮紙；1229 年有記載的祈禱書重新利用多份舊手稿，原有頁面曾被轉向及重新編排。1906 年丹麥學者 Johan Ludvig Heiberg 辨識並研究底層阿基米德著作。1999 年沃爾特斯藝術博物館開始跨領域研究與修復，2000 年起利用可見、紫外及紅外等多光譜影像恢復文字；難以用光學手段讀出的部分也使用 X 射線螢光成像，藉鐵元素訊號定位含鐵墨水。\n\n五、有趣延伸：重寫本保存了《力學定理的方法》等少有其他傳世抄本的珍貴作品，其中討論無限概念及數學方法，和後來微積分發展的部分思想相近，但不等於阿基米德已發明現代微積分。\n\n六、影像技術也適用於古地圖、歷史畫作及其他文物：可辨識模糊線條、部分底層圖案或顏料與材料特徵。這類非侵入式研究不必刮除文物表層以顯露原字；文物狀況仍需評估，並不保證每份文獻都能完整恢復。\n\n核心觀念：人眼可辨識的光譜很有限，利用物理、材料科學與影像處理能增強原本難以辨識的殘留資訊。舊紙張再利用雖破壞原字，卻意外保存了部分古代文獻。",
+      "status": "依正式分享補登／公開整理版",
+      "sources": [
+        {
+          "title": "沃爾特斯藝術博物館｜阿基米德重寫本",
+          "url": "https://thewalters.org/news/lost-and-found-the-secrets-of-archimedes/"
+        },
+        {
+          "title": "阿基米德重寫本研究計畫｜多光譜成像",
+          "url": "https://archimedespalimpsest.org/about/imaging/"
+        },
+        {
+          "title": "UCLA｜西奈山重寫本成像技術",
+          "url": "https://sinaied.library.ucla.edu/technologies/index.html"
+        },
+        {
+          "title": "HMML｜手稿多光譜成像",
+          "url": "https://hmml.org/stories/seeing-invisible-multispectral-imaging-ancient-medieval-manuscripts/"
+        },
+        {
+          "title": "阿基米德重寫本計畫｜手稿歷史",
+          "url": "https://archimedespalimpsest.org/about/history/"
+        },
+        {
+          "title": "Uwe Bergmann｜阿基米德重寫本 X 射線螢光研究",
+          "url": "https://archimedespalimpsest.org/about/news/physics-world-3-11-08.html"
+        },
+        {
+          "title": "史密森學會｜多光譜及高光譜成像",
+          "url": "https://mci.si.edu/multispectral-and-hyperspectral-imaging"
         }
       ]
     }

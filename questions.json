@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29",
+  "updatedAt": "2026-12-30",
   "questions": [
     {
       "id": "q001",
@@ -3651,6 +3651,214 @@
       "detailedExplanation": "眼睛提供環境與運動的線索，前庭感知頭部運動及重力，本體感覺提供身體部位的位置與動作資訊。大腦整合這些訊息來調整姿勢，並非僅靠半規管。",
       "knowledgeId": "K045",
       "sourceUrl": "https://www.nidcd.nih.gov/health/balance-disorders"
+    },
+    {
+      "id": "q232",
+      "category": "歷史與建築",
+      "date": "2026-12-30",
+      "question": "古代手稿中所謂的重寫本（Palimpsest）是什麼？",
+      "options": [
+        "抹除舊字後重新利用書寫材料的文獻",
+        "同一手稿的現代翻譯版本",
+        "將原書逐字抄寫的新副本"
+      ],
+      "correctIndex": 0,
+      "explanation": "重寫本是在原有書寫材料上清除舊文再寫新文。",
+      "detailedExplanation": "中古時期羊皮紙可經刮除或洗去文字再利用，早期文字可能仍有痕跡，形成多層書寫記錄。",
+      "knowledgeId": "K065",
+      "sourceUrl": "https://hmml.org/stories/seeing-invisible-multispectral-imaging-ancient-medieval-manuscripts/"
+    },
+    {
+      "id": "q233",
+      "category": "歷史與建築",
+      "date": "2026-12-30",
+      "question": "古人為何有時會刮掉羊皮紙上的舊文字再書寫？",
+      "options": [
+        "所有宗教文獻都必須使用舊紙",
+        "經加工的動物皮製作費時、成本較高",
+        "羊皮紙無法保存超過一年"
+      ],
+      "correctIndex": 1,
+      "explanation": "羊皮紙是相當珍貴的材料，舊頁可重新使用。",
+      "detailedExplanation": "當書籍不再有使用需求時，重複利用原本的羊皮紙可節省取得及製作新材料的成本，並非所有文獻都必須如此。",
+      "knowledgeId": "K065",
+      "sourceUrl": "https://hmml.org/stories/seeing-invisible-multispectral-imaging-ancient-medieval-manuscripts/"
+    },
+    {
+      "id": "q234",
+      "category": "歷史與建築",
+      "date": "2026-12-30",
+      "question": "為何被刮去的文字有時仍留有可偵測的痕跡？",
+      "options": [
+        "舊字會自己長回表面",
+        "皮張能自動儲存完整文字的電子資訊",
+        "墨水成分可能仍殘留於皮張組織"
+      ],
+      "correctIndex": 2,
+      "explanation": "墨水殘留可與皮張中的膠原、蛋白質結合。",
+      "detailedExplanation": "刮除表面墨水不一定清除深入羊皮紙的材料痕跡。這些殘留訊號是後續成像的物理依據；完全消失的訊號不會憑空恢復。",
+      "knowledgeId": "K065",
+      "sourceUrl": "https://hmml.org/stories/seeing-invisible-multispectral-imaging-ancient-medieval-manuscripts/"
+    },
+    {
+      "id": "q235",
+      "category": "歷史與建築",
+      "date": "2026-12-30",
+      "question": "多光譜成像辨識隱藏文字主要利用什麼原理？",
+      "options": [
+        "墨水與羊皮紙對不同波長光線的反應有所差異",
+        "將羊皮紙的全部文字依語法猜出",
+        "提升拍攝照明強度使所有墨水反應相同"
+      ],
+      "correctIndex": 0,
+      "explanation": "材質的光譜反射、吸收和螢光特徵可以不同。",
+      "detailedExplanation": "研究者對同一頁拍攝多個波長的影像，再對齊、組合及處理，增強底層字跡與背景的反差，而非重新寫出舊字。",
+      "knowledgeId": "K065",
+      "sourceUrl": "https://archimedespalimpsest.org/about/imaging/"
+    },
+    {
+      "id": "q236",
+      "category": "歷史與建築",
+      "date": "2026-12-30",
+      "question": "在部分重寫本的紫外光螢光影像中，舊墨水為何可能變得清楚？",
+      "options": [
+        "紫外光使墨水增加體積",
+        "殘留墨水可抑制羊皮紙的螢光，形成反差",
+        "紫外光會溶解表層所有新墨水"
+      ],
+      "correctIndex": 1,
+      "explanation": "皮張可產生螢光，殘留墨水可能減弱該處螢光。",
+      "detailedExplanation": "西奈山研究利用紫外及短波藍光照明，讓皮張與墨水反應不同，微弱舊字便有機會呈現較明顯的輪廓。並非利用紫外光刮除新墨水。",
+      "knowledgeId": "K065",
+      "sourceUrl": "https://sinaied.library.ucla.edu/technologies/index.html"
+    },
+    {
+      "id": "q237",
+      "category": "歷史與建築",
+      "date": "2026-12-30",
+      "question": "西奈山重寫本研究計畫的 12 種照明波長，大致涵蓋什麼範圍？",
+      "options": [
+        "僅可見光中的紅色",
+        "無線電波至微波",
+        "紫外光（365 nm）至近紅外光（940 nm）"
+      ],
+      "correctIndex": 2,
+      "explanation": "研究用窄頻 LED 提供 365 至 940 奈米的多波段照明。",
+      "detailedExplanation": "多個波長可呈現不同皮張和墨水的光譜特徵，使研究者辨別肉眼不易看見的細節；這是該專案的具體配置，不是所有成像系統的固定規格。",
+      "knowledgeId": "K065",
+      "sourceUrl": "https://sinaied.library.ucla.edu/technologies/index.html"
+    },
+    {
+      "id": "q238",
+      "category": "歷史與建築",
+      "date": "2026-12-30",
+      "question": "阿基米德重寫本的早期數學手稿後來被改作什麼文獻？",
+      "options": [
+        "希臘文宗教祈禱書",
+        "古代天文儀器操作手冊",
+        "商業貿易帳冊"
+      ],
+      "correctIndex": 0,
+      "explanation": "1229 年的祈禱書利用較早的羊皮紙手稿。",
+      "detailedExplanation": "10 世紀的阿基米德著作抄本與其他文獻被刮除後重新編排用作祈禱書；這次再利用也意外保存一些古代數學資訊。",
+      "knowledgeId": "K065",
+      "sourceUrl": "https://archimedespalimpsest.org/about/news/physics-world-3-11-08.html"
+    },
+    {
+      "id": "q239",
+      "category": "歷史與建築",
+      "date": "2026-12-30",
+      "question": "丹麥學者 Johan Ludvig Heiberg 在 1906 年研究阿基米德重寫本時，有什麼重要成果？",
+      "options": [
+        "建立現代多光譜 LED 成像系統",
+        "辨認底層字跡中的阿基米德著作",
+        "親手製作該祈禱書"
+      ],
+      "correctIndex": 1,
+      "explanation": "Heiberg 辨認出底層阿基米德著作並研究手稿。",
+      "detailedExplanation": "他在現代影像研究之前已辨認與轉錄部分文字；後續成像及文物修復技術使學者能更深入閱讀難以辨識的內容。",
+      "knowledgeId": "K065",
+      "sourceUrl": "https://archimedespalimpsest.org/about/history/"
+    },
+    {
+      "id": "q240",
+      "category": "歷史與建築",
+      "date": "2026-12-30",
+      "question": "對於光學影像仍難以辨識的阿基米德重寫本區域，X 射線螢光成像可以利用什麼線索？",
+      "options": [
+        "墨水書寫時留下的聲音",
+        "羊皮紙存有的磁性錄音",
+        "含鐵墨水的鐵元素訊號"
+      ],
+      "correctIndex": 2,
+      "explanation": "X 射線螢光可偵測鐵元素分布，提供字跡線索。",
+      "detailedExplanation": "含鐵墨水在不同位置留下特徵元素；偵測其 X 射線螢光訊號能建立分布影像，作為輔助辨識底層字跡的方法。",
+      "knowledgeId": "K065",
+      "sourceUrl": "https://archimedespalimpsest.org/about/news/physics-world-3-11-08.html"
+    },
+    {
+      "id": "q241",
+      "category": "歷史與建築",
+      "date": "2026-12-30",
+      "question": "阿基米德重寫本保存的《力學定理的方法》，有什麼重要的數學史意義？",
+      "options": [
+        "其中的無限概念與後來微積分的部分思想相近",
+        "它是現代數位電腦的原始程式碼",
+        "它證明古希臘人已建立現代微積分的正式定義"
+      ],
+      "correctIndex": 0,
+      "explanation": "作品包含無限概念等古代數學思想。",
+      "detailedExplanation": "作者以力學與數學推理探討問題，其中部分思想與後世微積分發展相近；不能因此認定阿基米德已建立現代微積分。",
+      "knowledgeId": "K065",
+      "sourceUrl": "https://thewalters.org/news/lost-and-found-the-secrets-of-archimedes/"
+    },
+    {
+      "id": "q242",
+      "category": "歷史與建築",
+      "date": "2026-12-30",
+      "question": "多光譜影像研究除了手稿，還有什麼文物保存用途？",
+      "options": [
+        "強制移除畫作所有表層顏料",
+        "輔助辨識畫作的顏料分布或隱藏底稿",
+        "在古地圖上自動生成從未存在的地名"
+      ],
+      "correctIndex": 1,
+      "explanation": "不同材料的光譜特性可協助辨識部分隱藏圖案與顏料。",
+      "detailedExplanation": "非侵入式成像也運用於地圖、繪畫及其他文物，能補充肉眼觀察，減少直接刮取表面的需求，但效果受材料與保存狀況限制。",
+      "knowledgeId": "K065",
+      "sourceUrl": "https://mci.si.edu/multispectral-and-hyperspectral-imaging"
+    },
+    {
+      "id": "q243",
+      "category": "心理學",
+      "date": "2026-12-11",
+      "question": "想提高長期記憶，在相同複習間隔下哪種方法屬於主動提取練習？",
+      "options": [
+        "把答案一直放在眼前重讀",
+        "只看單字的字形是否熟悉",
+        "先不看答案，嘗試從記憶中回想再核對"
+      ],
+      "correctIndex": 2,
+      "explanation": "提取練習是主動嘗試回想所學，而非只重讀。",
+      "detailedExplanation": "間隔效應著重學習時段的分布，提取練習則著重從記憶取回內容的活動。研究顯示主動回想可增進延後的記憶保留；核對答案有助發現未理解的部分。",
+      "knowledgeId": "K034",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/16507066/"
+    },
+    {
+      "id": "q244",
+      "category": "動物與生態",
+      "date": "2026-09-01",
+      "question": "章魚的體心（systemic heart）主要把血液送往何處？",
+      "options": [
+        "將含氧血液送到身體各部位",
+        "只將缺氧血液送進兩側鰓",
+        "只將血液保留在心臟內部"
+      ],
+      "correctIndex": 0,
+      "explanation": "體心負責將經鰓換氣的含氧血液送往全身。",
+      "detailedExplanation": "章魚的兩顆鰓心負責將血液推往鰓交換氣體，體心則負責全身循環。兩者彼此配合而非三顆心臟各自獨立供應全身。",
+      "knowledgeId": "K008",
+      "sourceUrl": "https://ocean.si.edu/ocean-life/invertebrates/octopuses-squids-and-relatives"
     }
   ]
 }
