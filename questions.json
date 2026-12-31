@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30",
+  "updatedAt": "2026-12-31",
   "questions": [
     {
       "id": "q001",
@@ -3859,6 +3859,214 @@
       "detailedExplanation": "章魚的兩顆鰓心負責將血液推往鰓交換氣體，體心則負責全身循環。兩者彼此配合而非三顆心臟各自獨立供應全身。",
       "knowledgeId": "K008",
       "sourceUrl": "https://ocean.si.edu/ocean-life/invertebrates/octopuses-squids-and-relatives"
+    },
+    {
+      "id": "q245",
+      "category": "動物與生態",
+      "date": "2026-12-31",
+      "question": "羊的瞳孔常呈橫向長方形，最主要的視覺優勢是什麼？",
+      "options": [
+        "擴大地面方向的有效視野",
+        "主要用來看正上方的星星",
+        "讓視線只聚焦在鼻子前方"
+      ],
+      "correctIndex": 0,
+      "explanation": "有利於廣角觀察地面及發現天敵。",
+      "detailedExplanation": "羊的眼睛位於頭部兩側，橫向瞳孔能強化水平方向的觀察能力，兼顧警戒與移動時辨識地面。",
+      "knowledgeId": "K066",
+      "sourceUrl": "https://doi.org/10.1126/sciadv.1500391"
+    },
+    {
+      "id": "q246",
+      "category": "動物與生態",
+      "date": "2026-12-31",
+      "question": "羊低頭吃草時，瞳孔如何維持與地面大致平行？",
+      "options": [
+        "瞳孔會改由縱向變成圓形",
+        "左右眼球做方向相反的補償性旋轉",
+        "眼球完全停止運動"
+      ],
+      "correctIndex": 1,
+      "explanation": "兩眼的補償性旋轉維持水平對齊。",
+      "detailedExplanation": "當頭部向下傾斜，兩側眼球沿視線軸反向轉動，使橫向長軸維持接近地面水平，低頭時也能警戒。",
+      "knowledgeId": "K066",
+      "sourceUrl": "https://doi.org/10.1126/sciadv.1500391"
+    },
+    {
+      "id": "q247",
+      "category": "動物與生態",
+      "date": "2026-12-31",
+      "question": "2015 年的研究指出，羊等草食動物的補償性眼球旋轉幅度可以大約達到多少？",
+      "options": [
+        "5 度",
+        "15 度",
+        "50 度或更多"
+      ],
+      "correctIndex": 2,
+      "explanation": "觀察到每眼可旋轉約 50 度或更多。",
+      "detailedExplanation": "研究團隊觀察羊、馬等動物在低頭時的眼球運動，報告每眼的轉動範圍可達約 50 度以上；這是觀察範圍，不是每次頭部運動都固定旋轉的角度。",
+      "knowledgeId": "K066",
+      "sourceUrl": "https://news.berkeley.edu/2015/08/07/pupil-shape-and-ecological-niche/"
+    },
+    {
+      "id": "q248",
+      "category": "動物與生態",
+      "date": "2026-12-31",
+      "question": "橫向狹長瞳孔除了有利於觀察地面，也可能帶來哪一項好處？",
+      "options": [
+        "減少頭頂強光造成的眩光",
+        "讓眼睛在黑暗中自行發光",
+        "消除眼睛所有光學像差"
+      ],
+      "correctIndex": 0,
+      "explanation": "較窄的垂直方向有助限制上方強光。",
+      "detailedExplanation": "研究的光學模型顯示，橫向瞳孔有利於接收沿水平方向的光，並限制可能造成眩光的上方光線，有助看清周圍地面。",
+      "knowledgeId": "K066",
+      "sourceUrl": "https://news.berkeley.edu/2015/08/07/pupil-shape-and-ecological-niche/"
+    },
+    {
+      "id": "q249",
+      "category": "動物與生態",
+      "date": "2026-12-31",
+      "question": "家貓常見的垂直狹長瞳孔，與哪種視覺需求較有關聯？",
+      "options": [
+        "辨認不同波長的紫外線",
+        "用超廣角視野觀察地平線",
+        "伏擊獵物時判斷距離"
+      ],
+      "correctIndex": 2,
+      "explanation": "垂直瞳孔與伏擊時的距離判斷有關。",
+      "detailedExplanation": "研究提出，垂直瞳孔配合前向雙眼，有利於利用雙眼視差和不同方向輪廓的模糊程度估算距離；這是生態適應關聯，不代表所有掠食者都有相同瞳孔。",
+      "knowledgeId": "K066",
+      "sourceUrl": "https://doi.org/10.1126/sciadv.1500391"
+    },
+    {
+      "id": "q250",
+      "category": "動物與生態",
+      "date": "2026-12-31",
+      "question": "根據動物瞳孔形狀與生態的研究，下列何者較準確？",
+      "options": [
+        "所有草食動物都一定有長方形瞳孔",
+        "瞳孔形狀與覓食方式有關，但並非無例外的規則",
+        "只要瞳孔是圓形就一定不是掠食者"
+      ],
+      "correctIndex": 1,
+      "explanation": "生態角色和瞳孔形狀具有統計關聯，並非絕對。",
+      "detailedExplanation": "研究比較許多陸地動物，發現瞳孔形狀與覓食方式、活動時間及眼睛位置相關；單看瞳孔不足以判斷所有動物的生態角色。",
+      "knowledgeId": "K066",
+      "sourceUrl": "https://doi.org/10.1126/sciadv.1500391"
+    },
+    {
+      "id": "q251",
+      "category": "科學、自然與地理",
+      "date": "2026-12-31",
+      "question": "原子受到能量激發後，哪種變化可能發出光子？",
+      "options": [
+        "電子由較高能階躍遷至較低能階",
+        "原子核必然分裂",
+        "電子停止帶有電荷"
+      ],
+      "correctIndex": 0,
+      "explanation": "輻射躍遷可讓能階差以光子形式釋放。",
+      "detailedExplanation": "電子先取得能量進入激發態；向較低能階作輻射躍遷時，光子的能量對應兩能階差。光子並不是電子本身。",
+      "knowledgeId": "K067",
+      "sourceUrl": "https://science.nasa.gov/mission/webb/science-overview/science-explainers/spectroscopy-101-how-absorption-and-emission-spectra-work/"
+    },
+    {
+      "id": "q252",
+      "category": "科學、自然與地理",
+      "date": "2026-12-31",
+      "question": "不同元素的發射光譜為什麼具有不同的特徵線？",
+      "options": [
+        "所有元素只發出同一波長，亮度不同",
+        "元素的電子能階結構不同",
+        "光譜只由觀察者眼睛顏色決定"
+      ],
+      "correctIndex": 1,
+      "explanation": "不同的能階差對應不同光子能量與波長。",
+      "detailedExplanation": "各元素的原子結構不一，相應允許的能量躍遷也不相同，因此發射或吸收光譜可具有特徵性的波長分布。",
+      "knowledgeId": "K067",
+      "sourceUrl": "https://science.nasa.gov/mission/webb/science-overview/science-explainers/spectroscopy-101-how-absorption-and-emission-spectra-work/"
+    },
+    {
+      "id": "q253",
+      "category": "科學、自然與地理",
+      "date": "2026-12-31",
+      "question": "天文學家如何不用直接採集恆星物質，就推斷恆星含有哪些元素？",
+      "options": [
+        "只比較恆星在照片中的直徑",
+        "計算恆星名稱的字母數",
+        "比對恆星光譜的特徵線"
+      ],
+      "correctIndex": 2,
+      "explanation": "特徵吸收或發射光譜能提供元素識別資訊。",
+      "detailedExplanation": "不同原子具有可辨識的光譜特徵。天文學家分析恆星光線的強度隨波長變化的方式，與已知光譜比較，便可推斷物質成分。",
+      "knowledgeId": "K067",
+      "sourceUrl": "https://science.nasa.gov/mission/webb/science-overview/science-explainers/spectroscopy-101-how-absorption-and-emission-spectra-work/"
+    },
+    {
+      "id": "q254",
+      "category": "科學、自然與地理",
+      "date": "2026-12-31",
+      "question": "傳統鈉蒸氣路燈為何常呈黃橙色？",
+      "options": [
+        "鈉具有顯著的黃色特徵發光",
+        "只有燈罩染成橙色才會發光",
+        "因為電流本身是黃色的"
+      ],
+      "correctIndex": 0,
+      "explanation": "所見的光色與鈉的特徵發光有關。",
+      "detailedExplanation": "鈉蒸氣燈利用受激發的鈉發光，黃色波段十分顯著。不同燈具的實際光譜仍受到工作條件與燈種影響。",
+      "knowledgeId": "K067",
+      "sourceUrl": "https://www1.eere.energy.gov/buildings/publications/pdfs/ssl/nichefinalreport_october2008.pdf"
+    },
+    {
+      "id": "q255",
+      "category": "科學、自然與地理",
+      "date": "2026-12-31",
+      "question": "紅色光與藍色光同時進入眼睛時，可能形成哪種混合色的視覺感受？",
+      "options": [
+        "純綠色",
+        "紫紅色系",
+        "一定是黑色"
+      ],
+      "correctIndex": 1,
+      "explanation": "紅、藍光的加色混合可呈現紫紅色系。",
+      "detailedExplanation": "光的综合色彩取決於人眼感光細胞接收到的光譜分布；紅與藍光同時被感知時可產生紫紅色系，不是生成單一新的光譜波長。",
+      "knowledgeId": "K067",
+      "sourceUrl": "https://inchemistry.acs.org/atomic-news/the-boom-in-fireworks.html"
+    },
+    {
+      "id": "q256",
+      "category": "科學、自然與地理",
+      "date": "2026-12-31",
+      "question": "觀察發光物質的顏色時，哪項說法較準確？",
+      "options": [
+        "只要元素相同，任何條件下的顏色及亮度必定完全一致",
+        "光色只取決於物體大小",
+        "發光物種與環境條件都可能影響光色"
+      ],
+      "correctIndex": 2,
+      "explanation": "實際光色並不只由元素名稱決定。",
+      "detailedExplanation": "原子、分子及受熱物質的發光機制可能不同，觀察到的色彩可包含多種光譜成分，不能僅由元素名稱推定所有條件下的顏色。",
+      "knowledgeId": "K067",
+      "sourceUrl": "https://science.nasa.gov/mission/webb/science-overview/science-explainers/spectroscopy-101-how-absorption-and-emission-spectra-work/"
+    },
+    {
+      "id": "q257",
+      "category": "科學、自然與地理",
+      "date": "2026-12-31",
+      "question": "化學光譜中，熱固體發出的連續光譜與原子特徵發射線有何不同？",
+      "options": [
+        "前者通常跨越一段波長，後者具有離散特徵線",
+        "兩者都必須只有一條光譜線",
+        "兩者無法透過波長分布區分"
+      ],
+      "correctIndex": 0,
+      "explanation": "連續熱輻射與離散能階躍遷的光譜型態不同。",
+      "detailedExplanation": "熱固體可產生廣泛波長的熱輻射，而原子的特定能階差可能形成離散發射線。分析光譜形狀有助區別不同發光過程。",
+      "knowledgeId": "K067",
+      "sourceUrl": "https://science.nasa.gov/mission/webb/science-overview/science-explainers/spectroscopy-101-how-absorption-and-emission-spectra-work/"
     }
   ]
 }
