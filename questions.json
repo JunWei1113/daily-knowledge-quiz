@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31",
+  "updatedAt": "2027-01-01",
   "questions": [
     {
       "id": "q001",
@@ -4067,6 +4067,166 @@
       "detailedExplanation": "熱固體可產生廣泛波長的熱輻射，而原子的特定能階差可能形成離散發射線。分析光譜形狀有助區別不同發光過程。",
       "knowledgeId": "K067",
       "sourceUrl": "https://science.nasa.gov/mission/webb/science-overview/science-explainers/spectroscopy-101-how-absorption-and-emission-spectra-work/"
+    },
+    {
+      "id": "q258",
+      "category": "科學、自然與地理",
+      "date": "2027-01-01",
+      "question": "公曆增加閏日的主要目的為何？",
+      "options": [
+        "讓曆年長度更接近季節循環",
+        "讓每個月份都有相同日數",
+        "使地球自轉速度變得固定"
+      ],
+      "correctIndex": 0,
+      "explanation": "閏日用來補償公曆整日計算與回歸年的落差。",
+      "detailedExplanation": "回歸年不是整數天，而公曆年必須由整數日組成。以適當間隔加一天，可以避免曆法日期長期偏離季節，和以秒為單位的閏秒調整不同。",
+      "knowledgeId": "K068",
+      "sourceUrl": "https://aa.usno.navy.mil/faq/leap_years"
+    },
+    {
+      "id": "q259",
+      "category": "科學、自然與地理",
+      "date": "2027-01-01",
+      "question": "地球季節循環所對應的平均回歸年，約有多少天？",
+      "options": [
+        "365.0000 天",
+        "365.2422 天",
+        "366.0000 天"
+      ],
+      "correctIndex": 1,
+      "explanation": "平均回歸年約 365.2422 天。",
+      "detailedExplanation": "這比 365 天多約 5 小時 49 分鐘；此近似值用於說明為何需要置閏，而實際回歸年長度會有細微變化。",
+      "knowledgeId": "K068",
+      "sourceUrl": "https://www.hko.gov.hk/en/gts/time/calendarinfo.htm"
+    },
+    {
+      "id": "q260",
+      "category": "科學、自然與地理",
+      "date": "2027-01-01",
+      "question": "若每年都固定為365日而不置閏，100年後日曆與季節大約會相差幾天？",
+      "options": [
+        "約 3 天",
+        "約 1 天",
+        "約 24 天"
+      ],
+      "correctIndex": 2,
+      "explanation": "0.2422 × 100 約為 24.22 天。",
+      "detailedExplanation": "若每個曆年都比回歸年短約 0.2422 天，差距會逐年累積。經過一百年約相差二十四天，因此需要透過日期規則修正。",
+      "knowledgeId": "K068",
+      "sourceUrl": "https://aa.usno.navy.mil/faq/leap_years"
+    },
+    {
+      "id": "q261",
+      "category": "科學、自然與地理",
+      "date": "2027-01-01",
+      "question": "儒略曆每四年固定加入一個閏日，平均曆年為何仍有偏差？",
+      "options": [
+        "平均為365.25天，略長於平均回歸年",
+        "平均為366.25天，遠長於回歸年",
+        "平均為365天，與回歸年完全一致"
+      ],
+      "correctIndex": 0,
+      "explanation": "四年一閏平均 365.25 天，仍略長於 365.2422 天。",
+      "detailedExplanation": "四個曆年中共多加入一天，平均增加 0.25 日。與回歸年的約 0.2422 日相比，平均每年多約 0.0078 日，經數百年就能累積可見偏差。",
+      "knowledgeId": "K068",
+      "sourceUrl": "https://www.hko.gov.hk/tc/gts/time/basicterms-leapyear.htm"
+    },
+    {
+      "id": "q262",
+      "category": "科學、自然與地理",
+      "date": "2027-01-01",
+      "question": "依現行公曆規則，2100年與2400年分別是否為閏年？",
+      "options": [
+        "兩年都是閏年",
+        "2100年是平年，2400年是閏年",
+        "2100年是閏年，2400年是平年"
+      ],
+      "correctIndex": 1,
+      "explanation": "整百年若不能被400整除就是平年。",
+      "detailedExplanation": "2100 與 2400 都能被 4 和 100 整除，但只有 2400 能被 400 整除。現行格里曆以此例外避免單純四年一閏的長期偏差。",
+      "knowledgeId": "K068",
+      "sourceUrl": "https://aa.usno.navy.mil/faq/leap_years"
+    },
+    {
+      "id": "q263",
+      "category": "科學、自然與地理",
+      "date": "2027-01-01",
+      "question": "格里曆每400年共有多少個閏年？",
+      "options": [
+        "100 個",
+        "96 個",
+        "97 個"
+      ],
+      "correctIndex": 2,
+      "explanation": "100 個四年倍數中，去掉三個不符合400整除的整百年。",
+      "detailedExplanation": "一個完整的 400 年循環有 100 個可被 4 整除的年分，其中四個是整百年；只有一個可被 400 整除，因此總計有 97 個閏年及 303 個平年。",
+      "knowledgeId": "K068",
+      "sourceUrl": "https://www.hko.gov.hk/tc/gts/time/basicterms-leapyear.htm"
+    },
+    {
+      "id": "q264",
+      "category": "科學、自然與地理",
+      "date": "2027-01-01",
+      "question": "現行格里曆的平均曆年長度約為多少天？",
+      "options": [
+        "365.2425 天",
+        "365.2500 天",
+        "365.0000 天"
+      ],
+      "correctIndex": 0,
+      "explanation": "每400年多97日，平均為365 + 97/400。",
+      "detailedExplanation": "依置閏規則，400 年中共有 146097 日，除以 400 得到 365.2425 日，比儒略曆的 365.25 日更接近平均回歸年，但並不完全相等。",
+      "knowledgeId": "K068",
+      "sourceUrl": "https://www.hko.gov.hk/tc/gts/time/basicterms-leapyear.htm"
+    },
+    {
+      "id": "q265",
+      "category": "科學、自然與地理",
+      "date": "2027-01-01",
+      "question": "1582年率先採用格里曆的部分地區，10月4日的隔天改標為哪一天？",
+      "options": [
+        "10月14日",
+        "10月15日",
+        "10月24日"
+      ],
+      "correctIndex": 1,
+      "explanation": "改曆時省略 10 月 5 日至 14 日的日期標記。",
+      "detailedExplanation": "改曆為了修正儒略曆累積的季節偏差。先採新制的地區由原曆 10 月 4 日接到新曆 10 月 15 日，但其他地區採用新制的時間不一。",
+      "knowledgeId": "K068",
+      "sourceUrl": "https://aa.usno.navy.mil/data/JulianDate"
+    },
+    {
+      "id": "q266",
+      "category": "科學、自然與地理",
+      "date": "2027-01-01",
+      "question": "1582年改曆略去十個日期時，星期的連續順序發生了什麼？",
+      "options": [
+        "從星期四跳到下個星期日",
+        "重新從星期一開始",
+        "仍正常由星期四接到星期五"
+      ],
+      "correctIndex": 2,
+      "explanation": "日期標記跳過十天，星期與實際時間仍連續。",
+      "detailedExplanation": "十日的調整發生在曆法日期序列上，而非讓物理時間消失。10 月 4 日星期四的下一日是 10 月 15 日星期五。",
+      "knowledgeId": "K068",
+      "sourceUrl": "https://aa.usno.navy.mil/data/JulianDate"
+    },
+    {
+      "id": "q267",
+      "category": "科學、自然與地理",
+      "date": "2027-01-01",
+      "question": "1582年格里曆改革是否同時在全世界實施？",
+      "options": [
+        "沒有，各地採用年份不同",
+        "是，所有地區同一天改曆",
+        "是，但只有閏年才採用"
+      ],
+      "correctIndex": 0,
+      "explanation": "各國或地區採納新曆的時間不同。",
+      "detailedExplanation": "格里曆在 1582 年開始施行，其他地區逐步改用。例如英國及其殖民地到 1752 年才改制；因此查閱歷史日期時必須注意當地所用曆法。",
+      "knowledgeId": "K068",
+      "sourceUrl": "https://aa.usno.navy.mil/data/JulianDate"
     }
   ]
 }
